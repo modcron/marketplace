@@ -1,0 +1,64 @@
+{
+  "id": "modcron-nodes-microsoft",
+  "name": "Microsoft 365",
+  "description": "Mail, calendar, contacts, files, Excel, Teams, To Do, Planner and Graph requests, over Microsoft Graph.",
+  "family": "microsoft",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-microsoft",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "ms-calendar",
+    "ms-calendar-in",
+    "ms-contacts",
+    "ms-contacts-in",
+    "ms-excel",
+    "ms-files",
+    "ms-files-in",
+    "ms-graph",
+    "ms-mail",
+    "ms-mail-in",
+    "ms-planner",
+    "ms-teams",
+    "ms-todo",
+    "ms-todo-in",
+    "ms-users"
+  ],
+  "serviceTypes": [
+    "microsoft-365"
+  ],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "tag": "v0.3.0",
+      "published": "2026-12-06",
+      "notes": "First public release.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.3",
+          "min": "0.3",
+          "testedUpTo": "0.3",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": [
+            "0.3.0-edge.fcf25e1"
+          ]
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.3.0/modcron-nodes-microsoft-0.3.0.jar",
+          "sha256": "158ec9891df86669886827e73c5f1c993f57ca04182bcd59facc13b9bbd9f243",
+          "size": 195858
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

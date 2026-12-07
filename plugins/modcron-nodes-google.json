@@ -1,0 +1,59 @@
+{
+  "id": "modcron-nodes-google",
+  "name": "Google",
+  "description": "Gmail, Calendar, Drive, Sheets, Contacts, Tasks and any Google API request.",
+  "family": "google",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-google",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "gmail",
+    "gmail-in",
+    "google-api-request",
+    "google-calendar",
+    "google-calendar-in",
+    "google-contacts",
+    "google-drive",
+    "google-drive-in",
+    "google-sheets",
+    "google-tasks"
+  ],
+  "serviceTypes": [
+    "google-account"
+  ],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "tag": "v0.3.0",
+      "published": "2026-12-06",
+      "notes": "First public release.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.3",
+          "min": "0.3",
+          "testedUpTo": "0.3",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": [
+            "0.3.0-edge.fcf25e1"
+          ]
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.3.0/modcron-nodes-google-0.3.0.jar",
+          "sha256": "3c6ffff057f2c5189df695e071af8e4e84de30a5e5a0c42e9c014a622aede93e",
+          "size": 176915
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}
