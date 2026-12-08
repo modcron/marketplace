@@ -54,6 +54,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.4.0",
+      "tag": "v0.4.0",
+      "published": "2026-12-08",
+      "notes": "",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.5",
+          "min": "0.5",
+          "testedUpTo": "0.5",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.4.0/modcron-nodes-google-0.4.0.jar",
+          "sha256": "4071acdae70a58f82368dae3dda750cd3960a2226d89d3c1f2b0d3cfc0c556fb",
+          "size": 177184
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
