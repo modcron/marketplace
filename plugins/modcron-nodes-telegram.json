@@ -44,6 +44,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "modcron-nodes-telegram/v0.1.1",
+      "published": "2026-12-08",
+      "notes": "A bot token changed on the running service is used from the next poll or message on, with no reset. Going back to 0.1.0 can deliver one update twice (at-least-once).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.5",
+          "min": "0.5",
+          "testedUpTo": "0.5",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-telegram/v0.1.1/modcron-nodes-telegram-0.1.1.jar",
+          "sha256": "7ab3a0647d23418656f57baccead445658e1240489090dbb096f7c27a67dc08e",
+          "size": 122689
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
