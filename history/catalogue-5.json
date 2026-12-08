@@ -1,0 +1,476 @@
+{
+  "format": 1,
+  "generated": "2026-12-08T05:44:18Z",
+  "sequence": 5,
+  "expires": "2026-12-22T05:44:18Z",
+  "signedBy": "ede27e7571ab6839",
+  "plugins": [
+    {
+      "id": "modcron-nodes-google",
+      "name": "Google",
+      "description": "Gmail, Calendar, Drive, Sheets, Contacts, Tasks and any Google API request.",
+      "family": "google",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-google",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "gmail",
+        "gmail-in",
+        "google-api-request",
+        "google-calendar",
+        "google-calendar-in",
+        "google-contacts",
+        "google-drive",
+        "google-drive-in",
+        "google-sheets",
+        "google-tasks"
+      ],
+      "serviceTypes": [
+        "google-account"
+      ],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "published": "2026-12-08",
+          "notes": "",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.4.0/modcron-nodes-google-0.4.0.jar",
+              "sha256": "4071acdae70a58f82368dae3dda750cd3960a2226d89d3c1f2b0d3cfc0c556fb",
+              "size": 177184
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.3.0",
+          "tag": "v0.3.0",
+          "published": "2026-12-06",
+          "notes": "First public release.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.3",
+              "min": "0.3",
+              "testedUpTo": "0.3",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": [
+                "0.3.0-edge.fcf25e1"
+              ]
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.3.0/modcron-nodes-google-0.3.0.jar",
+              "sha256": "3c6ffff057f2c5189df695e071af8e4e84de30a5e5a0c42e9c014a622aede93e",
+              "size": 176915
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-gowa",
+      "name": "WhatsApp (GOWA)",
+      "description": "WhatsApp nodes over a self-hosted GOWA server (go-whatsapp-web-multidevice).",
+      "family": "messaging",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-gowa",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "gowa-request",
+        "whatsapp-chats",
+        "whatsapp-groups",
+        "whatsapp-in",
+        "whatsapp-message",
+        "whatsapp-send",
+        "whatsapp-users"
+      ],
+      "serviceTypes": [
+        "gowa"
+      ],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "published": "2026-12-08",
+          "notes": "",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-gowa/releases/download/v0.4.0/modcron-nodes-gowa-0.4.0.jar",
+              "sha256": "415407d3df8410d041b3b74972d0710c762f42d9de5580ca3994a02ae00279da",
+              "size": 102863
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.3.0",
+          "tag": "v0.3.0",
+          "published": "2026-12-06",
+          "notes": "First public release.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.3",
+              "min": "0.3",
+              "testedUpTo": "0.3",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": [
+                "0.3.0-edge.fcf25e1"
+              ]
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-gowa/releases/download/v0.3.0/modcron-nodes-gowa-0.3.0.jar",
+              "sha256": "3a1b4a55e15850b3c9b1efc748f2a6a74d19c3d681dc0acbdbce9d4d59ea32ec",
+              "size": 102683
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-microsoft",
+      "name": "Microsoft 365",
+      "description": "Mail, calendar, contacts, files, Excel, Teams, To Do, Planner and Graph requests, over Microsoft Graph.",
+      "family": "microsoft",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-microsoft",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "published": "2026-12-08",
+          "notes": "",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.4.0/modcron-nodes-microsoft-0.4.0.jar",
+              "sha256": "a5caa682e8f76145c446c26ae8358f65c29ec2008141dbefc649450a6ae60a44",
+              "size": 196084
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.3.0",
+          "tag": "v0.3.0",
+          "published": "2026-12-06",
+          "notes": "First public release.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.3",
+              "min": "0.3",
+              "testedUpTo": "0.3",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": [
+                "0.3.0-edge.fcf25e1"
+              ]
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.3.0/modcron-nodes-microsoft-0.3.0.jar",
+              "sha256": "158ec9891df86669886827e73c5f1c993f57ca04182bcd59facc13b9bbd9f243",
+              "size": 195858
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-postgresql",
+      "name": "PostgreSQL (beta)",
+      "description": "PostgreSQL Query runs your SQL with bound parameters; PostgreSQL Listen sends a message for each NOTIFY. Beta: not used in production yet.",
+      "family": "databases",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-databases",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "postgresql-listen",
+        "postgresql-query"
+      ],
+      "serviceTypes": [
+        "postgresql"
+      ],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "tag": "modcron-nodes-postgresql/v0.1.1",
+          "published": "2026-12-08",
+          "notes": "First public release (beta).",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-postgresql/v0.1.1/modcron-nodes-postgresql-0.1.1.jar",
+              "sha256": "6d5a1ab92e03cd889717837127812bc215fcc3ed7b9a66f4aa28ac40bafd1848",
+              "size": 1561071
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-soar",
+      "name": "SOAR (beta)",
+      "description": "Nodes for SOAR, a separate Luumo platform where AI bots work with people: send to a bot, post to a group, run SOAR actions. Needs SOAR 1.1.0 or later. Beta.",
+      "family": "soar",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-soar",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar",
+        "soar-integration"
+      ],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "published": "2026-12-08",
+          "notes": "First public release (beta).",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.4.0/modcron-nodes-soar-0.4.0.jar",
+              "sha256": "1c456829a665707ec95cd15e4076db2b5ae3826ebc9a21a002ed7a1347e0854c",
+              "size": 229616
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-ssh",
+      "name": "SSH (beta)",
+      "description": "SSH Command runs a command on an SSH server; SFTP reads, writes, lists, deletes, renames and makes files and folders. Beta: tried against OpenSSH only.",
+      "family": "ssh",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-ssh",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "sftp",
+        "ssh-command"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "tag": "v0.1.1",
+          "published": "2026-12-08",
+          "notes": "First public release (beta).",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.4",
+              "min": "0.4",
+              "testedUpTo": "0.4",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": [
+                "0.3.0-rc1"
+              ]
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.1.1/modcron-nodes-ssh-0.1.1.jar",
+              "sha256": "fa3264c8edb72d9c0a8f3bf61e8f11f47c25a3532a011408f351b6cc34ee6b57",
+              "size": 2503035
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-telegram",
+      "name": "Telegram (beta)",
+      "description": "Telegram In receives what people send your bot; Telegram sends, edits and deletes messages and files. Beta: never tried against the real Telegram yet.",
+      "family": "messaging",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-messaging",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "telegram",
+        "telegram-in"
+      ],
+      "serviceTypes": [
+        "telegram-bot"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "modcron-nodes-telegram/v0.1.0",
+          "published": "2026-12-08",
+          "notes": "First public release (beta).",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-telegram/v0.1.0/modcron-nodes-telegram-0.1.0.jar",
+              "sha256": "46cbe7ceeedbf512072d6eecc39355431fb233fad314677aeb8e8949717eee41",
+              "size": 119547
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    }
+  ]
+}
