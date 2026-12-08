@@ -51,6 +51,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.4.0",
+      "tag": "v0.4.0",
+      "published": "2026-12-08",
+      "notes": "",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.5",
+          "min": "0.5",
+          "testedUpTo": "0.5",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-gowa/releases/download/v0.4.0/modcron-nodes-gowa-0.4.0.jar",
+          "sha256": "415407d3df8410d041b3b74972d0710c762f42d9de5580ca3994a02ae00279da",
+          "size": 102863
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
