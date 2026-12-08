@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-postgresql",
+  "name": "PostgreSQL (beta)",
+  "description": "PostgreSQL Query runs your SQL with bound parameters; PostgreSQL Listen sends a message for each NOTIFY. Beta: not used in production yet.",
+  "family": "databases",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-databases",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "postgresql-listen",
+    "postgresql-query"
+  ],
+  "serviceTypes": [
+    "postgresql"
+  ],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "tag": "modcron-nodes-postgresql/v0.1.1",
+      "published": "2026-12-08",
+      "notes": "First public release (beta).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.5",
+          "min": "0.5",
+          "testedUpTo": "0.5",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-postgresql/v0.1.1/modcron-nodes-postgresql-0.1.1.jar",
+          "sha256": "6d5a1ab92e03cd889717837127812bc215fcc3ed7b9a66f4aa28ac40bafd1848",
+          "size": 1561071
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-telegram",
+  "name": "Telegram (beta)",
+  "description": "Telegram In receives what people send your bot; Telegram sends, edits and deletes messages and files. Beta: never tried against the real Telegram yet.",
+  "family": "messaging",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-messaging",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "telegram",
+    "telegram-in"
+  ],
+  "serviceTypes": [
+    "telegram-bot"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "modcron-nodes-telegram/v0.1.0",
+      "published": "2026-12-08",
+      "notes": "First public release (beta).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.5",
+          "min": "0.5",
+          "testedUpTo": "0.5",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-telegram/v0.1.0/modcron-nodes-telegram-0.1.0.jar",
+          "sha256": "46cbe7ceeedbf512072d6eecc39355431fb233fad314677aeb8e8949717eee41",
+          "size": 119547
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

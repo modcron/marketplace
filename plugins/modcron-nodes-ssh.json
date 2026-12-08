@@ -1,0 +1,51 @@
+{
+  "id": "modcron-nodes-ssh",
+  "name": "SSH (beta)",
+  "description": "SSH Command runs a command on an SSH server; SFTP reads, writes, lists, deletes, renames and makes files and folders. Beta: tried against OpenSSH only.",
+  "family": "ssh",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-ssh",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "sftp",
+    "ssh-command"
+  ],
+  "serviceTypes": [
+    "ssh"
+  ],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "tag": "v0.1.1",
+      "published": "2026-12-08",
+      "notes": "First public release (beta).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.4",
+          "min": "0.4",
+          "testedUpTo": "0.4",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": [
+            "0.3.0-rc1"
+          ]
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.1.1/modcron-nodes-ssh-0.1.1.jar",
+          "sha256": "fa3264c8edb72d9c0a8f3bf61e8f11f47c25a3532a011408f351b6cc34ee6b57",
+          "size": 2503035
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

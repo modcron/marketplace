@@ -1,0 +1,58 @@
+{
+  "id": "modcron-nodes-soar",
+  "name": "SOAR (beta)",
+  "description": "Nodes for SOAR, a separate Luumo platform where AI bots work with people: send to a bot, post to a group, run SOAR actions. Needs SOAR 1.1.0 or later. Beta.",
+  "family": "soar",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-soar",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "soar-bot",
+    "soar-bot-in",
+    "soar-datatable",
+    "soar-datatable-in",
+    "soar-integration-action",
+    "soar-integration-bot",
+    "soar-integration-group",
+    "soar-message-in",
+    "soar-messages",
+    "soar-request"
+  ],
+  "serviceTypes": [
+    "soar",
+    "soar-integration"
+  ],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "tag": "v0.4.0",
+      "published": "2026-12-08",
+      "notes": "First public release (beta).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.5",
+          "min": "0.5",
+          "testedUpTo": "0.5",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.4.0/modcron-nodes-soar-0.4.0.jar",
+          "sha256": "1c456829a665707ec95cd15e4076db2b5ae3826ebc9a21a002ed7a1347e0854c",
+          "size": 229616
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}
