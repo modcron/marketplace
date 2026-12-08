@@ -1,0 +1,215 @@
+{
+  "format": 1,
+  "generated": "2026-12-08T05:31:13Z",
+  "sequence": 2,
+  "expires": "2026-12-22T05:31:13Z",
+  "signedBy": "ede27e7571ab6839",
+  "plugins": [
+    {
+      "id": "modcron-nodes-google",
+      "name": "Google",
+      "description": "Gmail, Calendar, Drive, Sheets, Contacts, Tasks and any Google API request.",
+      "family": "google",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-google",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "gmail",
+        "gmail-in",
+        "google-api-request",
+        "google-calendar",
+        "google-calendar-in",
+        "google-contacts",
+        "google-drive",
+        "google-drive-in",
+        "google-sheets",
+        "google-tasks"
+      ],
+      "serviceTypes": [
+        "google-account"
+      ],
+      "versions": [
+        {
+          "version": "0.3.0",
+          "tag": "v0.3.0",
+          "published": "2026-12-06",
+          "notes": "First public release.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.3",
+              "min": "0.3",
+              "testedUpTo": "0.3",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": [
+                "0.3.0-edge.fcf25e1"
+              ]
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.3.0/modcron-nodes-google-0.3.0.jar",
+              "sha256": "3c6ffff057f2c5189df695e071af8e4e84de30a5e5a0c42e9c014a622aede93e",
+              "size": 176915
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-gowa",
+      "name": "WhatsApp (GOWA)",
+      "description": "WhatsApp nodes over a self-hosted GOWA server (go-whatsapp-web-multidevice).",
+      "family": "messaging",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-gowa",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "gowa-request",
+        "whatsapp-chats",
+        "whatsapp-groups",
+        "whatsapp-in",
+        "whatsapp-message",
+        "whatsapp-send",
+        "whatsapp-users"
+      ],
+      "serviceTypes": [
+        "gowa"
+      ],
+      "versions": [
+        {
+          "version": "0.3.0",
+          "tag": "v0.3.0",
+          "published": "2026-12-06",
+          "notes": "First public release.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.3",
+              "min": "0.3",
+              "testedUpTo": "0.3",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": [
+                "0.3.0-edge.fcf25e1"
+              ]
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-gowa/releases/download/v0.3.0/modcron-nodes-gowa-0.3.0.jar",
+              "sha256": "3a1b4a55e15850b3c9b1efc748f2a6a74d19c3d681dc0acbdbce9d4d59ea32ec",
+              "size": 102683
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-microsoft",
+      "name": "Microsoft 365",
+      "description": "Mail, calendar, contacts, files, Excel, Teams, To Do, Planner and Graph requests, over Microsoft Graph.",
+      "family": "microsoft",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-microsoft",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "published": "2026-12-08",
+          "notes": "",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.4.0/modcron-nodes-microsoft-0.4.0.jar",
+              "sha256": "a5caa682e8f76145c446c26ae8358f65c29ec2008141dbefc649450a6ae60a44",
+              "size": 196084
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.3.0",
+          "tag": "v0.3.0",
+          "published": "2026-12-06",
+          "notes": "First public release.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.3",
+              "min": "0.3",
+              "testedUpTo": "0.3",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": [
+                "0.3.0-edge.fcf25e1"
+              ]
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.3.0/modcron-nodes-microsoft-0.3.0.jar",
+              "sha256": "158ec9891df86669886827e73c5f1c993f57ca04182bcd59facc13b9bbd9f243",
+              "size": 195858
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    }
+  ]
+}
