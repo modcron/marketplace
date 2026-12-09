@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-notion",
+  "name": "Notion (beta)",
+  "description": "Notion In (new and edited pages of a database, by polling), and a Notion node to query a database, get, create, update and archive a page, append blocks and search, with an integration token. Beta: not tried against the real Notion.",
+  "family": "notion",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-notion",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "notion",
+    "notion-in"
+  ],
+  "serviceTypes": [
+    "notion-account"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-notion/releases/download/v0.1.0/modcron-nodes-notion-0.1.0.jar",
+          "sha256": "34b8d4b18ac4216e987b00b125623fc2c0d9dc6ba275169cbcb8935bc848f550",
+          "size": 149410
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

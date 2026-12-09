@@ -1,7 +1,7 @@
 {
   "id": "modcron-nodes-ssh",
   "name": "SSH (beta)",
-  "description": "SSH Command runs a command on an SSH server; SFTP reads, writes, lists, deletes, renames and makes files and folders. Beta: tried against OpenSSH only.",
+  "description": "SSH Command runs a command on an SSH server; SFTP reads, writes, lists, deletes, renames and makes files and folders there. From 0.2.0 Modcron can also be an SSH server: SFTP In (uploads start flows), SSH In and SSH Response. Beta: tried against OpenSSH only.",
   "family": "ssh",
   "maintainer": {
     "github": "modcron",
@@ -12,7 +12,10 @@
   "licence": "Apache-2.0",
   "nodeTypes": [
     "sftp",
-    "ssh-command"
+    "sftp-in",
+    "ssh-command",
+    "ssh-in",
+    "ssh-response"
   ],
   "serviceTypes": [
     "ssh"
@@ -43,6 +46,33 @@
           "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.1.1/modcron-nodes-ssh-0.1.1.jar",
           "sha256": "fa3264c8edb72d9c0a8f3bf61e8f11f47c25a3532a011408f351b6cc34ee6b57",
           "size": 2503035
+        }
+      ],
+      "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "published": "2026-12-09",
+      "notes": "Modcron as an SSH server: SFTP In, SSH In and SSH Response. Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.2.0/modcron-nodes-ssh-0.2.0.jar",
+          "sha256": "002ccbf9c08ad49f1e5925779d3f27373e5da3aa9a83ed28f599747d0923843d",
+          "size": 2574627
         }
       ],
       "withdrawn": null

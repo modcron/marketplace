@@ -1,0 +1,48 @@
+{
+  "id": "modcron-nodes-openweathermap",
+  "name": "OpenWeatherMap (beta)",
+  "description": "Current weather and forecast for a city name, a city id or coordinates, in the units and language you choose. Uses One Call 3.0 where the API key allows it, else the free endpoints, in one result shape; identical requests are cached briefly. Beta: not tried against the real OpenWeatherMap.",
+  "family": "openweathermap",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-openweathermap",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "openweathermap"
+  ],
+  "serviceTypes": [
+    "openweathermap"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-openweathermap/releases/download/v0.1.0/modcron-nodes-openweathermap-0.1.0.jar",
+          "sha256": "e2dfb026490962c9591c20ca4c2097bde65fe78a6ff20353a3ab41aa9b05f9b8",
+          "size": 129691
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

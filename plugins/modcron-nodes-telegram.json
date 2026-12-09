@@ -71,6 +71,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "modcron-nodes-telegram/v0.2.0",
+      "published": "2026-12-09",
+      "notes": "A client replaced after a token change is closed only when no call uses it. Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-telegram/v0.2.0/modcron-nodes-telegram-0.2.0.jar",
+          "sha256": "13757de16d3e1137ff5163a81f037eb90409ccfaec4942dadfad217dac5349c9",
+          "size": 133683
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

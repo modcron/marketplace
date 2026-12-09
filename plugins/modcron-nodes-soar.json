@@ -53,6 +53,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.0",
+      "tag": "v0.5.0",
+      "published": "2026-12-09",
+      "notes": "Live choices for bots, groups and actions with a parameter form. Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.5.0/modcron-nodes-soar-0.5.0.jar",
+          "sha256": "51a9c57c66e367dfce3d0f06577ade2bee800ae80007249c5c97c86cb53d88a2",
+          "size": 253597
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

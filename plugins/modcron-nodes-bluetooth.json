@@ -1,0 +1,50 @@
+{
+  "id": "modcron-nodes-bluetooth",
+  "name": "Bluetooth Linux (beta)",
+  "description": "Bluetooth Low Energy on Linux through the host's BlueZ: BLE In (adverts), BLE Presence (phones and beacons arriving and leaving) and BLE Decode (BTHome v2 and Victron Instant Readout). Needs a Linux host with BlueZ. Beta: BLE In tested on a Raspberry Pi 5 with real devices, Presence and Decode against stand-ins only. Contains dbus-java and SLF4J (MIT).",
+  "family": "bluetooth",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-bluetooth",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "ble-decode",
+    "ble-in",
+    "ble-presence"
+  ],
+  "serviceTypes": [
+    "bluetooth-adapter"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bluetooth/releases/download/v0.1.0/modcron-nodes-bluetooth-0.1.0.jar",
+          "sha256": "c83c76ec84b2062a4c4759880052d495795f57b53efd4cb25d8fbba6d52a7ab3",
+          "size": 611543
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

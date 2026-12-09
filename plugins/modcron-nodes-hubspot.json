@@ -1,0 +1,54 @@
+{
+  "id": "modcron-nodes-hubspot",
+  "name": "HubSpot (beta)",
+  "description": "HubSpot CRM records (contacts, companies, deals, tickets, custom objects) through a private app's access token: HubSpot In for new and changed records, and Get, Search, Create, Update, Delete and Associate. Beta: not tried against the real HubSpot; no OAuth in this version.",
+  "family": "hubspot",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-hubspot",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "hubspot-associate",
+    "hubspot-create",
+    "hubspot-delete",
+    "hubspot-get",
+    "hubspot-in",
+    "hubspot-search",
+    "hubspot-update"
+  ],
+  "serviceTypes": [
+    "hubspot-account"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-hubspot/releases/download/v0.1.0/modcron-nodes-hubspot-0.1.0.jar",
+          "sha256": "6aaa2e8b7cef58a6390ecd27688ce56f8d476ac862ea753325e68e3aa1866c1e",
+          "size": 178135
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

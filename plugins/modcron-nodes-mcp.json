@@ -1,0 +1,48 @@
+{
+  "id": "modcron-nodes-mcp",
+  "name": "MCP client (beta)",
+  "description": "MCP Call calls a tool of any MCP (Model Context Protocol) server from a flow (stateless 2026-07-28 revision, falling back to initialize). Flows as tools for agents is not offered yet. Beta: tried only against the MCP Java SDK test servers.",
+  "family": "mcp",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-mcp",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "mcp-call"
+  ],
+  "serviceTypes": [
+    "mcp-server"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-mcp/releases/download/v0.1.0/modcron-nodes-mcp-0.1.0.jar",
+          "sha256": "c075226fbff8011727fc1d11d484becb1cdbc1949e681aa22ba38b69e9a3b0c5",
+          "size": 170803
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

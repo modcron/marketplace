@@ -1,0 +1,51 @@
+{
+  "id": "modcron-nodes-discord",
+  "name": "Discord (beta)",
+  "description": "Discord In receives slash commands, buttons, menus and forms through Discord's interactions endpoint, with every request's Ed25519 signature checked; Discord sends, edits and deletes messages (text, embeds, one file) by webhook, as a bot, or as the answer to an interaction. No Gateway: not ordinary chat. Beta: not tried against the real Discord.",
+  "family": "messaging",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-messaging",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "discord",
+    "discord-in"
+  ],
+  "serviceTypes": [
+    "discord-app",
+    "discord-bot",
+    "discord-webhook"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "modcron-nodes-discord/v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-discord/v0.1.0/modcron-nodes-discord-0.1.0.jar",
+          "sha256": "ba47a6dcdef6c0832a820c9e0868f6a9e27a987cb7d82452ec85c9846beebfbd",
+          "size": 141795
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

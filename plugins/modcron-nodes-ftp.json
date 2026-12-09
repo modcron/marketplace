@@ -1,0 +1,52 @@
+{
+  "id": "modcron-nodes-ftp",
+  "name": "FTP (beta)",
+  "description": "Get, put, list, delete, rename and watch files on FTP and FTPS servers, with streams for large files. Passive mode only. Plain FTP sends the password and files unencrypted; FTPS trusts the JDK's authorities or one certificate by fingerprint. Contains Apache Commons Net and Commons IO (Apache-2.0). Beta: tested against Apache FtpServer and stand-ins, not a real vsftpd, ProFTPD or provider.",
+  "family": "ftp",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-ftp",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "ftp-delete-rename",
+    "ftp-get",
+    "ftp-in",
+    "ftp-list",
+    "ftp-put"
+  ],
+  "serviceTypes": [
+    "ftp-server"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ftp/releases/download/v0.1.0/modcron-nodes-ftp-0.1.0.jar",
+          "sha256": "e421704b9ddbaf93e8636989847e53f30e37b66c304a7ca8e7af46610ef85191",
+          "size": 1066615
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

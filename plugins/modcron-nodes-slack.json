@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-slack",
+  "name": "Slack (beta)",
+  "description": "Slack In (Events API: signed requests only, answers url_verification, sends message and app_mention events as Modcron messages; a repeat is not sent twice; a mention is sent once, with mentioned true) and Slack Send (post messages with text, Block Kit blocks and threads; upload files, streamed). Needs a Slack app bot token and signing secret, and a server reachable from the internet. Beta: not tried against a real Slack workspace.",
+  "family": "messaging",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-messaging",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "slack-in",
+    "slack-send"
+  ],
+  "serviceTypes": [
+    "slack-bot"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "modcron-nodes-slack/v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-slack/v0.1.0/modcron-nodes-slack-0.1.0.jar",
+          "sha256": "5ba8967182d7cb12b87d52d8ea467ca23d97b51b631d5908de61e1dfb6a63e17",
+          "size": 127216
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

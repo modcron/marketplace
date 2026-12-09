@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-rss",
+  "name": "RSS and Atom (beta)",
+  "description": "New items of an RSS 2.0, Atom or RSS 1.0 feed, each sent once (Feed In), and a feed read once (Feed Read); optional sign-in for feeds that need one. Contains Rome, JDOM and SLF4J (Apache-2.0 and MIT). Beta: not tried against real feeds.",
+  "family": "rss",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-rss",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "feed-in",
+    "feed-read"
+  ],
+  "serviceTypes": [
+    "feed-sign-in"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-rss/releases/download/v0.1.0/modcron-nodes-rss-0.1.0.jar",
+          "sha256": "e3e0546f6421dab8a1e3e2013f7abc7f7a94f564ca5c5d9ad846d31a35244b2b",
+          "size": 809229
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

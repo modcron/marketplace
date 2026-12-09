@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-redis",
+  "name": "Redis (beta)",
+  "description": "A Redis node (get, set with expiry and only-if conditions, delete, incr, hash operations, raw commands) and Redis In (subscribe to channels and patterns); its own bounded RESP2 client, TLS supported. Not supported: Cluster, Sentinel, RESP3 client-side caching. Beta: tested against real Redis 6.2 servers only.",
+  "family": "databases",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-databases",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "redis",
+    "redis-in"
+  ],
+  "serviceTypes": [
+    "redis"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "modcron-nodes-redis/v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-redis/v0.1.0/modcron-nodes-redis-0.1.0.jar",
+          "sha256": "3940810f4492717740957e24c94425d836268f866c9e2008408ea0e6e263033d",
+          "size": 84435
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

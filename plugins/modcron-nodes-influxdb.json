@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-influxdb",
+  "name": "InfluxDB (beta)",
+  "description": "Write points to InfluxDB (line protocol, in batches) and query it (Flux on version 2, SQL on version 3) over its HTTP APIs. Beta: tried against a real InfluxDB 2.7; InfluxDB 3 only against a stand-in of its API.",
+  "family": "databases",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-databases",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "influxdb-query",
+    "influxdb-write"
+  ],
+  "serviceTypes": [
+    "influxdb"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "modcron-nodes-influxdb/v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-influxdb/v0.1.0/modcron-nodes-influxdb-0.1.0.jar",
+          "sha256": "863c98669362057ac3f9b9dac29cc7d784790e12f14c981ded47ddb377f8e535",
+          "size": 139678
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

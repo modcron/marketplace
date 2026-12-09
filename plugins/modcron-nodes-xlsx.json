@@ -1,0 +1,47 @@
+{
+  "id": "modcron-nodes-xlsx",
+  "name": "XLSX (beta)",
+  "description": "Read Excel workbooks (sheet, range, header row, ISO dates; one message per row or a table; bounded in size and refused in words) and write rows into a one-sheet workbook. Contains fastexcel, Aalto XML and Apache Commons (Apache-2.0, BSD-2). Beta: tested on generated workbooks, not on real company files.",
+  "family": "xlsx",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-xlsx",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "xlsx-read",
+    "xlsx-write"
+  ],
+  "serviceTypes": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-xlsx/releases/download/v0.1.0/modcron-nodes-xlsx-0.1.0.jar",
+          "sha256": "d14906b9e10e5320101d2ad1f5b85e27d87f91a87e2cb5da92fb8d8eec1811bb",
+          "size": 3583892
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-supabase",
+  "name": "Supabase (beta)",
+  "description": "Supabase nodes: select, insert, update, upsert and delete rows and call a database function through the project's REST API, and upload and download files in Storage. A service_role or sb_secret_ key bypasses row level security. Beta: not tried against a real Supabase project.",
+  "family": "supabase",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-supabase",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "supabase",
+    "supabase-storage"
+  ],
+  "serviceTypes": [
+    "supabase-project"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-supabase/releases/download/v0.1.0/modcron-nodes-supabase-0.1.0.jar",
+          "sha256": "ca4792896aa3b6e2d6e278fb1cbcd6b1f29a25d888099761599952dd6e78c80c",
+          "size": 135223
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

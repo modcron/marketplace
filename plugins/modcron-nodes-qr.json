@@ -1,0 +1,47 @@
+{
+  "id": "modcron-nodes-qr",
+  "name": "QR codes (beta)",
+  "description": "Make QR codes from text as PNG or SVG (size, margin, error correction, two colours) and read QR codes, and optionally 1D barcodes, from a PNG or JPEG attachment. Memory-safe at 128 MB. Contains ZXing core (Apache-2.0). Beta: not tried on real phone photos.",
+  "family": "qr",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-qr",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "qr-make",
+    "qr-read"
+  ],
+  "serviceTypes": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-qr/releases/download/v0.1.0/modcron-nodes-qr-0.1.0.jar",
+          "sha256": "b2aa06f2909807890551733c7cd49a66eda35dd93b1a2b5dfbfc0200c5f301c7",
+          "size": 660390
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}
