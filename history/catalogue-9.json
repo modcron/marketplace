@@ -1,0 +1,1778 @@
+{
+  "format": 1,
+  "generated": "2026-12-09T19:42:35Z",
+  "sequence": 9,
+  "expires": "2026-12-23T19:42:35Z",
+  "signedBy": "ede27e7571ab6839",
+  "plugins": [
+    {
+      "id": "modcron-nodes-airtable",
+      "name": "Airtable (beta)",
+      "description": "Read, write and watch the records of Airtable tables: list (view, filter formula, fields, sort, paging), get, create, update and delete records in batches of 10, and Airtable In, a poll trigger on a Last modified time field (nothing sent twice, none skipped across restarts). Keeps to 5 requests a second per base. Beta: checked against a stand-in Airtable, to be confirmed on a real base.",
+      "family": "airtable",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-airtable",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "airtable",
+        "airtable-in"
+      ],
+      "serviceTypes": [
+        "airtable-account"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-airtable/releases/download/v0.1.0/modcron-nodes-airtable-0.1.0.jar",
+              "sha256": "160db6964a648dcdcf8bc780e45066ed12a93c3d61f25734c806d782bce40d78",
+              "size": 134256
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-bluetooth",
+      "name": "Bluetooth Linux (beta)",
+      "description": "Bluetooth Low Energy on Linux through the host's BlueZ: BLE In (adverts), BLE Presence (phones and beacons arriving and leaving) and BLE Decode (BTHome v2 and Victron Instant Readout). Needs a Linux host with BlueZ. Beta: BLE In tested on a Raspberry Pi 5 with real devices, Presence and Decode against stand-ins only. Contains dbus-java and SLF4J (MIT).",
+      "family": "bluetooth",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-bluetooth",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "ble-decode",
+        "ble-in",
+        "ble-presence"
+      ],
+      "serviceTypes": [
+        "bluetooth-adapter"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-bluetooth/releases/download/v0.1.0/modcron-nodes-bluetooth-0.1.0.jar",
+              "sha256": "c83c76ec84b2062a4c4759880052d495795f57b53efd4cb25d8fbba6d52a7ab3",
+              "size": 611543
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-discord",
+      "name": "Discord (beta)",
+      "description": "Discord In receives slash commands, buttons, menus and forms through Discord's interactions endpoint, with every request's Ed25519 signature checked; Discord sends, edits and deletes messages (text, embeds, one file) by webhook, as a bot, or as the answer to an interaction. No Gateway: not ordinary chat. Beta: not tried against the real Discord.",
+      "family": "messaging",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-messaging",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "discord",
+        "discord-in"
+      ],
+      "serviceTypes": [
+        "discord-app",
+        "discord-bot",
+        "discord-webhook"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "modcron-nodes-discord/v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-discord/v0.1.0/modcron-nodes-discord-0.1.0.jar",
+              "sha256": "ba47a6dcdef6c0832a820c9e0868f6a9e27a987cb7d82452ec85c9846beebfbd",
+              "size": 141795
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-email",
+      "name": "Email (beta)",
+      "description": "Mail In (IMAP) receives the new messages of a mailbox, each sent once; Send Email (SMTP) sends text, HTML and attachments. Contains Angus Mail and Jakarta Mail (EPL-2.0 or GPL-2.0 with Classpath Exception) as unmodified, replaceable jars in lib/. Beta: tested against a local test mail server, not a real mail provider.",
+      "family": "messaging",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-messaging",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "email-in",
+        "email-send"
+      ],
+      "serviceTypes": [
+        "email-account"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "modcron-nodes-email/v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-email/v0.1.0/modcron-nodes-email-0.1.0.jar",
+              "sha256": "4ac16762d679c7eced736046ef1df638ce0423d122099a7aff4b5b93173c5504",
+              "size": 987257
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-ftp",
+      "name": "FTP (beta)",
+      "description": "Get, put, list, delete, rename and watch files on FTP and FTPS servers, with streams for large files. Passive mode only. Plain FTP sends the password and files unencrypted; FTPS trusts the JDK's authorities or one certificate by fingerprint. Contains Apache Commons Net and Commons IO (Apache-2.0). Beta: tested against Apache FtpServer and stand-ins, not a real vsftpd, ProFTPD or provider.",
+      "family": "ftp",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-ftp",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "ftp-delete-rename",
+        "ftp-get",
+        "ftp-in",
+        "ftp-list",
+        "ftp-put"
+      ],
+      "serviceTypes": [
+        "ftp-server"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-ftp/releases/download/v0.1.0/modcron-nodes-ftp-0.1.0.jar",
+              "sha256": "e421704b9ddbaf93e8636989847e53f30e37b66c304a7ca8e7af46610ef85191",
+              "size": 1066615
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-google",
+      "name": "Google",
+      "description": "Gmail, Calendar, Drive, Sheets, Contacts, Tasks and any Google API request.",
+      "family": "google",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-google",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "gmail",
+        "gmail-in",
+        "google-api-request",
+        "google-calendar",
+        "google-calendar-in",
+        "google-contacts",
+        "google-drive",
+        "google-drive-in",
+        "google-sheets",
+        "google-tasks"
+      ],
+      "serviceTypes": [
+        "google-account"
+      ],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "published": "2026-12-08",
+          "notes": "",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.4.0/modcron-nodes-google-0.4.0.jar",
+              "sha256": "4071acdae70a58f82368dae3dda750cd3960a2226d89d3c1f2b0d3cfc0c556fb",
+              "size": 177184
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.3.0",
+          "tag": "v0.3.0",
+          "published": "2026-12-06",
+          "notes": "First public release.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.3",
+              "min": "0.3",
+              "testedUpTo": "0.3",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": [
+                "0.3.0-edge.fcf25e1"
+              ]
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.3.0/modcron-nodes-google-0.3.0.jar",
+              "sha256": "3c6ffff057f2c5189df695e071af8e4e84de30a5e5a0c42e9c014a622aede93e",
+              "size": 176915
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-gowa",
+      "name": "WhatsApp (GOWA)",
+      "description": "WhatsApp nodes over a self-hosted GOWA server (go-whatsapp-web-multidevice).",
+      "family": "messaging",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-gowa",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "gowa-request",
+        "whatsapp-chats",
+        "whatsapp-groups",
+        "whatsapp-in",
+        "whatsapp-message",
+        "whatsapp-send",
+        "whatsapp-users"
+      ],
+      "serviceTypes": [
+        "gowa"
+      ],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "published": "2026-12-08",
+          "notes": "",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-gowa/releases/download/v0.4.0/modcron-nodes-gowa-0.4.0.jar",
+              "sha256": "415407d3df8410d041b3b74972d0710c762f42d9de5580ca3994a02ae00279da",
+              "size": 102863
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.3.0",
+          "tag": "v0.3.0",
+          "published": "2026-12-06",
+          "notes": "First public release.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.3",
+              "min": "0.3",
+              "testedUpTo": "0.3",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": [
+                "0.3.0-edge.fcf25e1"
+              ]
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-gowa/releases/download/v0.3.0/modcron-nodes-gowa-0.3.0.jar",
+              "sha256": "3a1b4a55e15850b3c9b1efc748f2a6a74d19c3d681dc0acbdbce9d4d59ea32ec",
+              "size": 102683
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-homeassistant",
+      "name": "Home Assistant (beta)",
+      "description": "Home Assistant In hears state changes and events over the WebSocket API, with a per-entity rate limit, a reconnect with an alarm and a catch-up after a gap; Home Assistant calls actions, reads states, fires events and renders templates. Beta: not tried against a real Home Assistant.",
+      "family": "homeassistant",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-homeassistant",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "home-assistant",
+        "home-assistant-in"
+      ],
+      "serviceTypes": [
+        "home-assistant"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-homeassistant/releases/download/v0.1.0/modcron-nodes-homeassistant-0.1.0.jar",
+              "sha256": "c582f6d4c368c193667b55766f85b6777506912419f15ce79efa9400d33e1877",
+              "size": 148066
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-hubspot",
+      "name": "HubSpot (beta)",
+      "description": "HubSpot CRM records (contacts, companies, deals, tickets, custom objects) through a private app's access token: HubSpot In for new and changed records, and Get, Search, Create, Update, Delete and Associate. Beta: not tried against the real HubSpot; no OAuth in this version.",
+      "family": "hubspot",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-hubspot",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "hubspot-associate",
+        "hubspot-create",
+        "hubspot-delete",
+        "hubspot-get",
+        "hubspot-in",
+        "hubspot-search",
+        "hubspot-update"
+      ],
+      "serviceTypes": [
+        "hubspot-account"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-hubspot/releases/download/v0.1.0/modcron-nodes-hubspot-0.1.0.jar",
+              "sha256": "6aaa2e8b7cef58a6390ecd27688ce56f8d476ac862ea753325e68e3aa1866c1e",
+              "size": 178135
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-influxdb",
+      "name": "InfluxDB (beta)",
+      "description": "Write points to InfluxDB (line protocol, in batches) and query it (Flux on version 2, SQL on version 3) over its HTTP APIs. Beta: tried against a real InfluxDB 2.7; InfluxDB 3 only against a stand-in of its API.",
+      "family": "databases",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-databases",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "influxdb-query",
+        "influxdb-write"
+      ],
+      "serviceTypes": [
+        "influxdb"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "modcron-nodes-influxdb/v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-influxdb/v0.1.0/modcron-nodes-influxdb-0.1.0.jar",
+              "sha256": "863c98669362057ac3f9b9dac29cc7d784790e12f14c981ded47ddb377f8e535",
+              "size": 139678
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-mcp",
+      "name": "MCP client (beta)",
+      "description": "MCP Call calls a tool of any MCP (Model Context Protocol) server from a flow (stateless 2026-07-28 revision, falling back to initialize). Flows as tools for agents is not offered yet. Beta: tried only against the MCP Java SDK test servers.",
+      "family": "mcp",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-mcp",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "mcp-call"
+      ],
+      "serviceTypes": [
+        "mcp-server"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-mcp/releases/download/v0.1.0/modcron-nodes-mcp-0.1.0.jar",
+              "sha256": "c075226fbff8011727fc1d11d484becb1cdbc1949e681aa22ba38b69e9a3b0c5",
+              "size": 170803
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-microsoft",
+      "name": "Microsoft 365",
+      "description": "Mail, calendar, contacts, files, Excel, Teams, To Do, Planner and Graph requests, over Microsoft Graph.",
+      "family": "microsoft",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-microsoft",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "published": "2026-12-08",
+          "notes": "",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.4.0/modcron-nodes-microsoft-0.4.0.jar",
+              "sha256": "a5caa682e8f76145c446c26ae8358f65c29ec2008141dbefc649450a6ae60a44",
+              "size": 196084
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.3.0",
+          "tag": "v0.3.0",
+          "published": "2026-12-06",
+          "notes": "First public release.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.3",
+              "min": "0.3",
+              "testedUpTo": "0.3",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": [
+                "0.3.0-edge.fcf25e1"
+              ]
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.3.0/modcron-nodes-microsoft-0.3.0.jar",
+              "sha256": "158ec9891df86669886827e73c5f1c993f57ca04182bcd59facc13b9bbd9f243",
+              "size": 195858
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-notion",
+      "name": "Notion (beta)",
+      "description": "Notion In (new and edited pages of a database, by polling), and a Notion node to query a database, get, create, update and archive a page, append blocks and search, with an integration token. Beta: not tried against the real Notion.",
+      "family": "notion",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-notion",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "notion",
+        "notion-in"
+      ],
+      "serviceTypes": [
+        "notion-account"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-notion/releases/download/v0.1.0/modcron-nodes-notion-0.1.0.jar",
+              "sha256": "34b8d4b18ac4216e987b00b125623fc2c0d9dc6ba275169cbcb8935bc848f550",
+              "size": 149410
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-openweathermap",
+      "name": "OpenWeatherMap (beta)",
+      "description": "Current weather and forecast for a city name, a city id or coordinates, in the units and language you choose. Uses One Call 3.0 where the API key allows it, else the free endpoints, in one result shape; identical requests are cached briefly. Beta: not tried against the real OpenWeatherMap.",
+      "family": "openweathermap",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-openweathermap",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "openweathermap"
+      ],
+      "serviceTypes": [
+        "openweathermap"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-openweathermap/releases/download/v0.1.0/modcron-nodes-openweathermap-0.1.0.jar",
+              "sha256": "e2dfb026490962c9591c20ca4c2097bde65fe78a6ff20353a3ab41aa9b05f9b8",
+              "size": 129691
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-postgresql",
+      "name": "PostgreSQL (beta)",
+      "description": "PostgreSQL Query runs your SQL with bound parameters; PostgreSQL Listen sends a message for each NOTIFY. Beta: not used in production yet.",
+      "family": "databases",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-databases",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "postgresql-listen",
+        "postgresql-query"
+      ],
+      "serviceTypes": [
+        "postgresql"
+      ],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "tag": "modcron-nodes-postgresql/v0.1.1",
+          "published": "2026-12-08",
+          "notes": "First public release (beta).",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-postgresql/v0.1.1/modcron-nodes-postgresql-0.1.1.jar",
+              "sha256": "6d5a1ab92e03cd889717837127812bc215fcc3ed7b9a66f4aa28ac40bafd1848",
+              "size": 1561071
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-proxmox",
+      "name": "Proxmox VE (beta)",
+      "description": "Manage the virtual machines and containers of a Proxmox VE server through its API with a token: read status, list, power on and off, take and roll back snapshots, and call any other API path. Changes are sent once and never repeated; the certificate is trusted by fingerprint, never by default. Beta: not tried against a real Proxmox server; tested against a stand-in written from the API docs.",
+      "family": "proxmox",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-proxmox",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "proxmox-call",
+        "proxmox-list",
+        "proxmox-power",
+        "proxmox-snapshot",
+        "proxmox-status"
+      ],
+      "serviceTypes": [
+        "proxmox-server"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-proxmox/releases/download/v0.1.0/modcron-nodes-proxmox-0.1.0.jar",
+              "sha256": "41cd822a5e8704055c533f3d55f24469eafca4f933122edb3fd1bb616a047c8a",
+              "size": 160316
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-qr",
+      "name": "QR codes (beta)",
+      "description": "Make QR codes from text as PNG or SVG (size, margin, error correction, two colours) and read QR codes, and optionally 1D barcodes, from a PNG or JPEG attachment. Memory-safe at 128 MB. Contains ZXing core (Apache-2.0). Beta: not tried on real phone photos.",
+      "family": "qr",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-qr",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "qr-make",
+        "qr-read"
+      ],
+      "serviceTypes": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-qr/releases/download/v0.1.0/modcron-nodes-qr-0.1.0.jar",
+              "sha256": "b2aa06f2909807890551733c7cd49a66eda35dd93b1a2b5dfbfc0200c5f301c7",
+              "size": 660390
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-redis",
+      "name": "Redis (beta)",
+      "description": "A Redis node (get, set with expiry and only-if conditions, delete, incr, hash operations, raw commands) and Redis In (subscribe to channels and patterns); its own bounded RESP2 client, TLS supported. Not supported: Cluster, Sentinel, RESP3 client-side caching. Beta: tested against real Redis 6.2 servers only.",
+      "family": "databases",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-databases",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "redis",
+        "redis-in"
+      ],
+      "serviceTypes": [
+        "redis"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "modcron-nodes-redis/v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-redis/v0.1.0/modcron-nodes-redis-0.1.0.jar",
+              "sha256": "3940810f4492717740957e24c94425d836268f866c9e2008408ea0e6e263033d",
+              "size": 84435
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-rss",
+      "name": "RSS and Atom (beta)",
+      "description": "New items of an RSS 2.0, Atom or RSS 1.0 feed, each sent once (Feed In), and a feed read once (Feed Read); optional sign-in for feeds that need one. Contains Rome, JDOM and SLF4J (Apache-2.0 and MIT). Beta: not tried against real feeds.",
+      "family": "rss",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-rss",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "feed-in",
+        "feed-read"
+      ],
+      "serviceTypes": [
+        "feed-sign-in"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-rss/releases/download/v0.1.0/modcron-nodes-rss-0.1.0.jar",
+              "sha256": "e3e0546f6421dab8a1e3e2013f7abc7f7a94f564ca5c5d9ad846d31a35244b2b",
+              "size": 809229
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-s3",
+      "name": "S3 storage (beta)",
+      "description": "Put, get, delete, list, head and copy objects and make presigned URLs on Amazon S3 and S3-compatible services (MinIO, R2, B2, Wasabi), with streams and multipart uploads; S3 In for new objects under a prefix. Signs requests itself, no AWS SDK. Beta: tried against MinIO only.",
+      "family": "s3",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-s3",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "s3",
+        "s3-in"
+      ],
+      "serviceTypes": [
+        "s3-storage"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-s3/releases/download/v0.1.0/modcron-nodes-s3-0.1.0.jar",
+              "sha256": "0e2edcfd784e655f491501d92f2d924c78a20cd3d3b1bea15441d7895fe8260c",
+              "size": 179787
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-shelly",
+      "name": "Shelly (beta)",
+      "description": "Shelly Gen2+ devices (Plus, Pro, Gen3, Gen4) on your own network, no cloud: switch, cover, light, any method, and the device's notifications as a trigger. Beta: tested against a stand-in device built from Shelly's API docs, not on real hardware.",
+      "family": "shelly",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-shelly",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "shelly-call",
+        "shelly-cover",
+        "shelly-in",
+        "shelly-light",
+        "shelly-switch"
+      ],
+      "serviceTypes": [
+        "shelly-device"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-shelly/releases/download/v0.1.0/modcron-nodes-shelly-0.1.0.jar",
+              "sha256": "7ece0b566a096c5bfad10ff308d98163ea572318d63a3f1bc7093d3811d228f1",
+              "size": 150183
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-slack",
+      "name": "Slack (beta)",
+      "description": "Slack In (Events API: signed requests only, answers url_verification, sends message and app_mention events as Modcron messages; a repeat is not sent twice; a mention is sent once, with mentioned true) and Slack Send (post messages with text, Block Kit blocks and threads; upload files, streamed). Needs a Slack app bot token and signing secret, and a server reachable from the internet. Beta: not tried against a real Slack workspace.",
+      "family": "messaging",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-messaging",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "slack-in",
+        "slack-send"
+      ],
+      "serviceTypes": [
+        "slack-bot"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "modcron-nodes-slack/v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-slack/v0.1.0/modcron-nodes-slack-0.1.0.jar",
+              "sha256": "5ba8967182d7cb12b87d52d8ea467ca23d97b51b631d5908de61e1dfb6a63e17",
+              "size": 127216
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-soar",
+      "name": "SOAR (beta)",
+      "description": "Nodes for SOAR, a separate Luumo platform where AI bots work with people: send to a bot, post to a group, run SOAR actions. Needs SOAR 1.1.0 or later. Beta.",
+      "family": "soar",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-soar",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar",
+        "soar-integration"
+      ],
+      "versions": [
+        {
+          "version": "0.5.2",
+          "tag": "v0.5.2",
+          "published": "2026-12-09",
+          "notes": "Fixes: SOAR Action calls each capability only with the method and address SOAR lists (no made-up addresses); reads (List bots, List groups, Read a bot conversation, Download a file, the file as an attachment) are offered next to the actions, and an id SOAR does not list is refused by name; a file over SOAR's 20 MB is refused in words; clearer words in the form when SOAR's list cannot be fetched. Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.5.2/modcron-nodes-soar-0.5.2.jar",
+              "sha256": "9e143c47c7e17d599cc54b9fe1b0bbaa6535acdc6c6f88be1eba1fc045c3a25f",
+              "size": 258780
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.5.1",
+          "tag": "v0.5.1",
+          "published": "2026-12-09",
+          "notes": "Fixes: no read from the start when a send answer has no sequence number; SOAR Request no longer repeats a PUT, PATCH, POST or DELETE after an unknown outcome; teams and all bots in groups are shown as such; no enum read for action parameters. Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.5.1/modcron-nodes-soar-0.5.1.jar",
+              "sha256": "b0fd4d4f61141254977fd45f7e6dfdf5bfbe56f0cee3e975e270f7f32ae18c64",
+              "size": 254208
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.5.0",
+          "tag": "v0.5.0",
+          "published": "2026-12-09",
+          "notes": "Live choices for bots, groups and actions with a parameter form. Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.5.0/modcron-nodes-soar-0.5.0.jar",
+              "sha256": "51a9c57c66e367dfce3d0f06577ade2bee800ae80007249c5c97c86cb53d88a2",
+              "size": 253597
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "published": "2026-12-08",
+          "notes": "First public release (beta).",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.4.0/modcron-nodes-soar-0.4.0.jar",
+              "sha256": "1c456829a665707ec95cd15e4076db2b5ae3826ebc9a21a002ed7a1347e0854c",
+              "size": 229616
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-ssh",
+      "name": "SSH (beta)",
+      "description": "SSH Command runs a command on an SSH server; SFTP reads, writes, lists, deletes, renames and makes files and folders there. From 0.2.0 Modcron can also be an SSH server: SFTP In (uploads start flows), SSH In and SSH Response. Beta: tried against OpenSSH only.",
+      "family": "ssh",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-ssh",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in",
+        "ssh-response"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "tag": "v0.2.0",
+          "published": "2026-12-09",
+          "notes": "Modcron as an SSH server: SFTP In, SSH In and SSH Response. Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.2.0/modcron-nodes-ssh-0.2.0.jar",
+              "sha256": "002ccbf9c08ad49f1e5925779d3f27373e5da3aa9a83ed28f599747d0923843d",
+              "size": 2574627
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.1.1",
+          "tag": "v0.1.1",
+          "published": "2026-12-08",
+          "notes": "First public release (beta).",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.4",
+              "min": "0.4",
+              "testedUpTo": "0.4",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": [
+                "0.3.0-rc1"
+              ]
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.1.1/modcron-nodes-ssh-0.1.1.jar",
+              "sha256": "fa3264c8edb72d9c0a8f3bf61e8f11f47c25a3532a011408f351b6cc34ee6b57",
+              "size": 2503035
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-standard",
+      "name": "Standard nodes",
+      "description": "Modcron's standard nodes: flow control, data handling, files, web and network, scripting, messaging protocols (MQTT) and more.",
+      "family": "standard",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "batch",
+        "change",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-response",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "llm",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream",
+        "stream-buffer",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "llm-endpoint",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "published": "2026-12-09",
+          "notes": "Needs a server with Node API 0.7 or newer. Many new nodes (Sign, File, Regex, Execute Script, TCP and UDP, HTTP Stream In, streams and more) and changes for existing flows: see the release notes.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.4.0/modcron-nodes-standard-0.4.0.jar",
+              "sha256": "73b554553fafc26214dec45e44d88e73fc8d163b2234032ae8007b95f87b8ab8",
+              "size": 39555311
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-supabase",
+      "name": "Supabase (beta)",
+      "description": "Supabase nodes: select, insert, update, upsert and delete rows and call a database function through the project's REST API, and upload and download files in Storage. A service_role or sb_secret_ key bypasses row level security. Beta: not tried against a real Supabase project.",
+      "family": "supabase",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-supabase",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "supabase",
+        "supabase-storage"
+      ],
+      "serviceTypes": [
+        "supabase-project"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-supabase/releases/download/v0.1.0/modcron-nodes-supabase-0.1.0.jar",
+              "sha256": "ca4792896aa3b6e2d6e278fb1cbcd6b1f29a25d888099761599952dd6e78c80c",
+              "size": 135223
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-telegram",
+      "name": "Telegram (beta)",
+      "description": "Telegram In receives what people send your bot; Telegram sends, edits and deletes messages and files. Beta: never tried against the real Telegram yet.",
+      "family": "messaging",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-messaging",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "telegram",
+        "telegram-in"
+      ],
+      "serviceTypes": [
+        "telegram-bot"
+      ],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "tag": "modcron-nodes-telegram/v0.2.0",
+          "published": "2026-12-09",
+          "notes": "A client replaced after a token change is closed only when no call uses it. Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-telegram/v0.2.0/modcron-nodes-telegram-0.2.0.jar",
+              "sha256": "13757de16d3e1137ff5163a81f037eb90409ccfaec4942dadfad217dac5349c9",
+              "size": 133683
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.1.1",
+          "tag": "modcron-nodes-telegram/v0.1.1",
+          "published": "2026-12-08",
+          "notes": "A bot token changed on the running service is used from the next poll or message on, with no reset. Going back to 0.1.0 can deliver one update twice (at-least-once).",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-telegram/v0.1.1/modcron-nodes-telegram-0.1.1.jar",
+              "sha256": "7ab3a0647d23418656f57baccead445658e1240489090dbb096f7c27a67dc08e",
+              "size": 122689
+            }
+          ],
+          "withdrawn": null
+        },
+        {
+          "version": "0.1.0",
+          "tag": "modcron-nodes-telegram/v0.1.0",
+          "published": "2026-12-08",
+          "notes": "First public release (beta).",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.5",
+              "min": "0.5",
+              "testedUpTo": "0.5",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-telegram/v0.1.0/modcron-nodes-telegram-0.1.0.jar",
+              "sha256": "46cbe7ceeedbf512072d6eecc39355431fb233fad314677aeb8e8949717eee41",
+              "size": 119547
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-unifi",
+      "name": "UniFi (beta)",
+      "description": "Work with a UniFi console on your own network through Ubiquiti's official local API (an API key): list sites, devices and clients, read a device or client, restart a device, power-cycle a switch port's PoE, authorize or unauthorize a guest, watch clients or devices join, leave and change, and call any other official path. Changes are sent once and never repeated. Beta: never tried against a real console; tested against a stand-in built from Ubiquiti's published API description.",
+      "family": "unifi",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-unifi",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "unifi-call",
+        "unifi-client",
+        "unifi-device",
+        "unifi-in",
+        "unifi-list"
+      ],
+      "serviceTypes": [
+        "unifi-console"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-unifi/releases/download/v0.1.0/modcron-nodes-unifi-0.1.0.jar",
+              "sha256": "633df8c1e6c7c6a4711d0db15f270d0c103a9b4f6f6e287b2981ed07fe038dd4",
+              "size": 166974
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    },
+    {
+      "id": "modcron-nodes-xlsx",
+      "name": "XLSX (beta)",
+      "description": "Read Excel workbooks (sheet, range, header row, ISO dates; one message per row or a table; bounded in size and refused in words) and write rows into a one-sheet workbook. Contains fastexcel, Aalto XML and Apache Commons (Apache-2.0, BSD-2). Beta: tested on generated workbooks, not on real company files.",
+      "family": "xlsx",
+      "maintainer": {
+        "github": "modcron",
+        "name": "Modcron"
+      },
+      "level": "official",
+      "repository": "modcron/modcron-nodes-xlsx",
+      "licence": "Apache-2.0",
+      "nodeTypes": [
+        "xlsx-read",
+        "xlsx-write"
+      ],
+      "serviceTypes": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "v0.1.0",
+          "published": "2026-12-09",
+          "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+          "compat": {
+            "nodeApi": {
+              "builtFor": "0.7",
+              "min": "0.7",
+              "testedUpTo": "0.7",
+              "max": null
+            },
+            "modcron": {
+              "testedWith": []
+            },
+            "platforms": "any"
+          },
+          "downloads": [
+            {
+              "platform": "any",
+              "url": "https://github.com/modcron/modcron-nodes-xlsx/releases/download/v0.1.0/modcron-nodes-xlsx-0.1.0.jar",
+              "sha256": "d14906b9e10e5320101d2ad1f5b85e27d87f91a87e2cb5da92fb8d8eec1811bb",
+              "size": 3583892
+            }
+          ],
+          "withdrawn": null
+        }
+      ]
+    }
+  ]
+}
