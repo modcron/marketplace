@@ -6,7 +6,7 @@
   catalogue.py build [--out DIR] [--sequence N] [--key-id FP] [--days 14]
                                               assemble DIR/catalogue.json (default dist/); plugins with no version are left out
   catalogue.py add-version ID VERSION --tag T --url U --sha256 H --size N --node-api X.Y
-                          [--tested-up-to X.Y] [--tested-with 0.3.1,...] [--platform any] [--notes TEXT]
+                          [--tested-up-to X.Y] [--tested-with 0.3.1,...] [--platform any] [--notes TEXT] [--native-access]
                           [--published YYYY-MM-DD] [--max X.Y] [--entries DIR]
                                               add a plugin version to its entry (the release script calls this)
   catalogue.py verify CATALOGUE SIG [--keys keys] [--downloads] [--allow-expired]
@@ -80,6 +80,7 @@ def check_entry(e):
         need(na.get('max') is None or API_RE.match(na.get('max')), '%s: compat.nodeApi.max must be major.minor or null' % ver)
         need(isinstance(c.get('modcron', {}).get('testedWith'), list), '%s: compat.modcron.testedWith must be a list' % ver)
         need(c.get('platforms') == 'any' or isinstance(c.get('platforms'), list), '%s: compat.platforms must be "any" or a list' % ver)
+        need(c.get('nativeAccess') is None or isinstance(c.get('nativeAccess'), bool), '%s: compat.nativeAccess must be true or false' % ver)
         d = v.get('downloads') or []
         need(d, '%s: downloads missing' % ver)
         for x in d:
@@ -143,6 +144,7 @@ def cmd_add_version(a):
                     'platforms': a.platform},
          'downloads': [{'platform': a.platform, 'url': a.url, 'sha256': a.sha256, 'size': a.size}],
          'withdrawn': None}
+    if a.native_access: v['compat']['nativeAccess'] = True   # only when the jar's manifest says so (release-plugin.sh reads it)
     e['versions'].append(v)
     errs = check_entry(e)
     if errs: die('; '.join(errs))
@@ -207,6 +209,7 @@ def main():
     s.add_argument('--sha256', required=True); s.add_argument('--size', type=int, required=True); s.add_argument('--node-api', required=True)
     s.add_argument('--tested-up-to'); s.add_argument('--tested-with'); s.add_argument('--platform', default='any')
     s.add_argument('--notes'); s.add_argument('--published'); s.add_argument('--max')
+    s.add_argument('--native-access', action='store_true', help="the jar's manifest says Modcron-Plugin-Native-Access: true")
     s = sub.add_parser('verify'); s.add_argument('catalogue'); s.add_argument('sig')
     s.add_argument('--keys', default=os.path.join(ROOT, 'keys')); s.add_argument('--downloads', action='store_true'); s.add_argument('--allow-expired', action='store_true')
     a = ap.parse_args()

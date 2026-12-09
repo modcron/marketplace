@@ -68,6 +68,8 @@ say "Checking the jar"
 NODE_API_FULL="$(unzip -p "$JAR" META-INF/modcron/node-api-version 2>/dev/null | tr -d '\r\n ' || true)"   # newer jars (Node API 0.4+)
 [ -n "$NODE_API_FULL" ] || NODE_API_FULL="$(manifest Modcron-Node-API-Version)"   # older jars
 NODE_API="$(echo "$NODE_API_FULL" | grep -oE '^[0-9]+\.[0-9]+')"
+NATIVE="$(manifest Modcron-Plugin-Native-Access | tr '[:upper:]' '[:lower:]' | tr -d ' ')"   # true, false or empty
+case "$NATIVE" in true) NATIVE_FLAG=(--native-access) ;; false|"") NATIVE_FLAG=() ;; *) fail "Modcron-Plugin-Native-Access must be true or false, not '$NATIVE'." ;; esac
 [ -n "$NODE_API" ] || fail "no Node API version in the jar"
 OUTSIDE="$(unzip -Z1 "$JAR" | grep -v -E '/$|^com/modcron/|^META-INF/' || true)"
 [ -z "$OUTSIDE" ] || echo "NOTE: entries outside com/modcron and META-INF (bundled libraries? their licences must be in NOTICE):"$'\n'"$(echo "$OUTSIDE" | head -5)"
@@ -86,7 +88,7 @@ if [ "$MODE" = dry ]; then
   cp "$HERE"/plugins/*.json "$SCRATCH/plugins/"; cp "$JAR" "$SCRATCH/assets/$ASSET"
   python3 "$HERE/scripts/catalogue.py" add-version "$ID" "$VERSION" --entries "$SCRATCH/plugins" --tag "$TAG" \
     --url "file://$SCRATCH/assets/$ASSET" --sha256 "$SHA" --size "$SIZE" --node-api "$NODE_API" --tested-with "$TESTED_WITH" \
-    --notes "dry run"
+    --notes "dry run" ${NATIVE_FLAG[@]+"${NATIVE_FLAG[@]}"}
   python3 "$HERE/scripts/catalogue.py" build --entries "$SCRATCH/plugins" --history "$SCRATCH/history" --out "$SCRATCH/dist" --key-id "$KID"
   "$HERE/scripts/sign.sh" "$SCRATCH/dist/catalogue.json"
   python3 "$HERE/scripts/catalogue.py" verify "$SCRATCH/dist/catalogue.json" "$SCRATCH/dist/catalogue.json.sig" --keys "$HERE/keys" --downloads
@@ -106,7 +108,7 @@ URL="https://github.com/$REPOSITORY/releases/download/$TAG/$ASSET"
 mkdir -p "$SCRATCH/back"; gh release download "$TAG" --repo "$REPOSITORY" --pattern "$ASSET" --dir "$SCRATCH/back"
 [ "$(sha256sum "$SCRATCH/back/$ASSET" | cut -d' ' -f1)" = "$SHA" ] || fail "the downloaded asset differs from the built jar; the release exists, do not list it"
 say "Catalogue"
-python3 "$HERE/scripts/catalogue.py" add-version "$ID" "$VERSION" --tag "$TAG" --url "$URL" --sha256 "$SHA" --size "$SIZE" --node-api "$NODE_API" --tested-with "$TESTED_WITH"
+python3 "$HERE/scripts/catalogue.py" add-version "$ID" "$VERSION" --tag "$TAG" --url "$URL" --sha256 "$SHA" --size "$SIZE" --node-api "$NODE_API" --tested-with "$TESTED_WITH" ${NATIVE_FLAG[@]+"${NATIVE_FLAG[@]}"}
 ( cd "$HERE" && python3 scripts/catalogue.py build --key-id "$KID" && scripts/sign.sh dist/catalogue.json )
 SEQ="$(jq .sequence "$HERE/dist/catalogue.json")"
 cp "$HERE/dist/catalogue.json" "$HERE/history/catalogue-$SEQ.json"; cp "$HERE/dist/catalogue.json.sig" "$HERE/history/catalogue-$SEQ.json.sig"
