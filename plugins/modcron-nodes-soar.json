@@ -107,6 +107,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.2",
+      "tag": "v0.5.2",
+      "published": "2026-12-09",
+      "notes": "Fixes: SOAR Action calls each capability only with the method and address SOAR lists (no made-up addresses); reads (List bots, List groups, Read a bot conversation, Download a file, the file as an attachment) are offered next to the actions, and an id SOAR does not list is refused by name; a file over SOAR's 20 MB is refused in words; clearer words in the form when SOAR's list cannot be fetched. Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.5.2/modcron-nodes-soar-0.5.2.jar",
+          "sha256": "9e143c47c7e17d599cc54b9fe1b0bbaa6535acdc6c6f88be1eba1fc045c3a25f",
+          "size": 258780
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

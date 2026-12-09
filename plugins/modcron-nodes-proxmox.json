@@ -1,0 +1,52 @@
+{
+  "id": "modcron-nodes-proxmox",
+  "name": "Proxmox VE (beta)",
+  "description": "Manage the virtual machines and containers of a Proxmox VE server through its API with a token: read status, list, power on and off, take and roll back snapshots, and call any other API path. Changes are sent once and never repeated; the certificate is trusted by fingerprint, never by default. Beta: not tried against a real Proxmox server; tested against a stand-in written from the API docs.",
+  "family": "proxmox",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-proxmox",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "proxmox-call",
+    "proxmox-list",
+    "proxmox-power",
+    "proxmox-snapshot",
+    "proxmox-status"
+  ],
+  "serviceTypes": [
+    "proxmox-server"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-proxmox/releases/download/v0.1.0/modcron-nodes-proxmox-0.1.0.jar",
+          "sha256": "41cd822a5e8704055c533f3d55f24469eafca4f933122edb3fd1bb616a047c8a",
+          "size": 160316
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}
