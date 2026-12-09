@@ -1,0 +1,52 @@
+{
+  "id": "modcron-nodes-unifi",
+  "name": "UniFi (beta)",
+  "description": "Work with a UniFi console on your own network through Ubiquiti's official local API (an API key): list sites, devices and clients, read a device or client, restart a device, power-cycle a switch port's PoE, authorize or unauthorize a guest, watch clients or devices join, leave and change, and call any other official path. Changes are sent once and never repeated. Beta: never tried against a real console; tested against a stand-in built from Ubiquiti's published API description.",
+  "family": "unifi",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-unifi",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "unifi-call",
+    "unifi-client",
+    "unifi-device",
+    "unifi-in",
+    "unifi-list"
+  ],
+  "serviceTypes": [
+    "unifi-console"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-unifi/releases/download/v0.1.0/modcron-nodes-unifi-0.1.0.jar",
+          "sha256": "633df8c1e6c7c6a4711d0db15f270d0c103a9b4f6f6e287b2981ed07fe038dd4",
+          "size": 166974
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

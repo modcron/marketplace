@@ -1,0 +1,52 @@
+{
+  "id": "modcron-nodes-shelly",
+  "name": "Shelly (beta)",
+  "description": "Shelly Gen2+ devices (Plus, Pro, Gen3, Gen4) on your own network, no cloud: switch, cover, light, any method, and the device's notifications as a trigger. Beta: tested against a stand-in device built from Shelly's API docs, not on real hardware.",
+  "family": "shelly",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-shelly",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "shelly-call",
+    "shelly-cover",
+    "shelly-in",
+    "shelly-light",
+    "shelly-switch"
+  ],
+  "serviceTypes": [
+    "shelly-device"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-shelly/releases/download/v0.1.0/modcron-nodes-shelly-0.1.0.jar",
+          "sha256": "7ece0b566a096c5bfad10ff308d98163ea572318d63a3f1bc7093d3811d228f1",
+          "size": 150183
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

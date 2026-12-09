@@ -80,6 +80,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.1",
+      "tag": "v0.5.1",
+      "published": "2026-12-09",
+      "notes": "Fixes: no read from the start when a send answer has no sequence number; SOAR Request no longer repeats a PUT, PATCH, POST or DELETE after an unknown outcome; teams and all bots in groups are shown as such; no enum read for action parameters. Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.5.1/modcron-nodes-soar-0.5.1.jar",
+          "sha256": "b0fd4d4f61141254977fd45f7e6dfdf5bfbe56f0cee3e975e270f7f32ae18c64",
+          "size": 254208
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

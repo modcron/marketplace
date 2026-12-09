@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-airtable",
+  "name": "Airtable (beta)",
+  "description": "Read, write and watch the records of Airtable tables: list (view, filter formula, fields, sort, paging), get, create, update and delete records in batches of 10, and Airtable In, a poll trigger on a Last modified time field (nothing sent twice, none skipped across restarts). Keeps to 5 requests a second per base. Beta: checked against a stand-in Airtable, to be confirmed on a real base.",
+  "family": "airtable",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-airtable",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "airtable",
+    "airtable-in"
+  ],
+  "serviceTypes": [
+    "airtable-account"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-airtable/releases/download/v0.1.0/modcron-nodes-airtable-0.1.0.jar",
+          "sha256": "160db6964a648dcdcf8bc780e45066ed12a93c3d61f25734c806d782bce40d78",
+          "size": 134256
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

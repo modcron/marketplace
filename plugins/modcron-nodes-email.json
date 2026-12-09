@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-email",
+  "name": "Email (beta)",
+  "description": "Mail In (IMAP) receives the new messages of a mailbox, each sent once; Send Email (SMTP) sends text, HTML and attachments. Contains Angus Mail and Jakarta Mail (EPL-2.0 or GPL-2.0 with Classpath Exception) as unmodified, replaceable jars in lib/. Beta: tested against a local test mail server, not a real mail provider.",
+  "family": "messaging",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-messaging",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "email-in",
+    "email-send"
+  ],
+  "serviceTypes": [
+    "email-account"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "modcron-nodes-email/v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-email/v0.1.0/modcron-nodes-email-0.1.0.jar",
+          "sha256": "4ac16762d679c7eced736046ef1df638ce0423d122099a7aff4b5b93173c5504",
+          "size": 987257
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

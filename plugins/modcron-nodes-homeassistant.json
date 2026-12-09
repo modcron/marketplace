@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-homeassistant",
+  "name": "Home Assistant (beta)",
+  "description": "Home Assistant In hears state changes and events over the WebSocket API, with a per-entity rate limit, a reconnect with an alarm and a catch-up after a gap; Home Assistant calls actions, reads states, fires events and renders templates. Beta: not tried against a real Home Assistant.",
+  "family": "homeassistant",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-homeassistant",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "home-assistant",
+    "home-assistant-in"
+  ],
+  "serviceTypes": [
+    "home-assistant"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-09",
+      "notes": "First release (beta). Needs a server with Node API 0.7 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-homeassistant/releases/download/v0.1.0/modcron-nodes-homeassistant-0.1.0.jar",
+          "sha256": "c582f6d4c368c193667b55766f85b6777506912419f15ce79efa9400d33e1877",
+          "size": 148066
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

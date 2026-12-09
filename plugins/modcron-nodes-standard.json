@@ -17,6 +17,8 @@
     "date-time",
     "delay",
     "dns",
+    "execute-script",
+    "file",
     "file-read",
     "file-watch",
     "file-write",
@@ -26,18 +28,26 @@
     "http-in",
     "http-request",
     "http-response",
+    "http-stream-in",
     "join",
     "js-function",
     "llm",
     "mqtt-in",
     "mqtt-out",
     "ping",
+    "regex",
     "router",
     "schedule",
+    "sign",
     "split",
+    "stream",
+    "stream-buffer",
+    "tcp-in",
     "tcp-out",
     "tcp-request",
+    "tcp-response",
     "transform",
+    "udp-in",
     "udp-out",
     "websocket-in",
     "websocket-out",
@@ -48,7 +58,37 @@
   "serviceTypes": [
     "llm-endpoint",
     "mqtt-broker",
-    "secret-key"
+    "script-secret",
+    "secret-key",
+    "signing-key"
   ],
-  "versions": []
+  "versions": [
+    {
+      "version": "0.4.0",
+      "tag": "v0.4.0",
+      "published": "2026-12-09",
+      "notes": "Needs a server with Node API 0.7 or newer. Many new nodes (Sign, File, Regex, Execute Script, TCP and UDP, HTTP Stream In, streams and more) and changes for existing flows: see the release notes.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.4.0/modcron-nodes-standard-0.4.0.jar",
+          "sha256": "73b554553fafc26214dec45e44d88e73fc8d163b2234032ae8007b95f87b8ab8",
+          "size": 39555311
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
 }
