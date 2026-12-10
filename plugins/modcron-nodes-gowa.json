@@ -78,6 +78,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.0",
+      "tag": "v0.5.0",
+      "published": "2026-12-10",
+      "notes": "Long downloads are no longer cut off while they keep moving (a download that stops for the whole time limit ends in words); failures never read \"null\"; a typo in a closed-list field is one problem in the draft check. Needs a server with Node API 0.7 or newer; 0.4.0 stays for older servers.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-gowa/releases/download/v0.5.0/modcron-nodes-gowa-0.5.0.jar",
+          "sha256": "f223fbdff15d9621a1e8c92fc195c789aa62e58a871016f531f5be1464098051",
+          "size": 108742
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

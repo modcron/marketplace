@@ -81,6 +81,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.0",
+      "tag": "v0.5.0",
+      "published": "2026-12-10",
+      "notes": "A 403 that is not a rate limit is never repeated by a node (before, a Gmail send refused this way could go out twice); a 401 is tried once more with the current sign-in; long downloads are no longer cut off while they keep moving; failures never read \"null\"; a typo in a closed-list field is one problem in the draft check. Needs a server with Node API 0.7 or newer; 0.4.0 stays for older servers.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.5.0/modcron-nodes-google-0.5.0.jar",
+          "sha256": "b805a72ad5d09705e0b1e126c77fd2d7cb33dc0e42be212534eb4d828f5c73be",
+          "size": 183390
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

@@ -86,6 +86,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.0",
+      "tag": "v0.5.0",
+      "published": "2026-12-10",
+      "notes": "Microsoft Mail send: recipients are checked as they are really sent (after Extra fields), each To, Cc and Bcc entry is one address (text typed in the field is split on ; or ,), a text holding several addresses is refused in words, and the answer now also says accepted, mailbox, counts, savedToSentItems and graphStatus. All Microsoft calls: a 403 is never repeated; a 401 is tried once more with the current sign-in; long downloads are no longer cut off while they keep moving; failures never read \"null\"; a typo in a closed-list field is one problem in the draft check. Needs a server with Node API 0.7 or newer; 0.4.0 stays for older servers.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.5.0/modcron-nodes-microsoft-0.5.0.jar",
+          "sha256": "f7207b82cfd30d09cdeb406c202b8b4d4248e9646d23989dac422ff45c2bed38",
+          "size": 206590
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
