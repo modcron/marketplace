@@ -1,0 +1,53 @@
+{
+  "id": "modcron-nodes-llm",
+  "name": "LLM and speech (beta)",
+  "description": "Chat models, text to speech and speech to text from OpenAI and the servers that copy its API, Anthropic, Google Gemini, AWS Bedrock and ElevenLabs, on one shared provider service. LLM Completion replaces the standard nodes LLM node; flows made with that node keep running unchanged once this plugin is installed. Beta: never tried against a real provider, only against stand-in servers written from each provider API reference.",
+  "family": "ai",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-llm",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "llm",
+    "llm-completion",
+    "openai-realtime-speech",
+    "speech-to-text",
+    "text-to-speech"
+  ],
+  "serviceTypes": [
+    "llm-endpoint",
+    "llm-provider"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-10",
+      "notes": "First release (beta). Chat models (LLM Completion), Text to Speech, Speech to Text and OpenAI Realtime Speech on one LLM provider service, for OpenAI and compatible servers, Anthropic, Google Gemini, AWS Bedrock and ElevenLabs. Replaces the standard nodes' LLM node: flows made with that node run unchanged once this plugin is installed (the plugin also takes the old node and service as 'LLM (before 0.5)' and 'LLM endpoint (before 0.5)'). Not tried against any real provider, only against stand-ins. Needs a server with Node API 0.8 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.8",
+          "min": "0.8",
+          "testedUpTo": "0.8",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-llm/releases/download/v0.1.0/modcron-nodes-llm-0.1.0.jar",
+          "sha256": "d84c4f345f034dbb2f52657c8bc8aa02259152b16385ba34070152027a33dba1",
+          "size": 320738
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

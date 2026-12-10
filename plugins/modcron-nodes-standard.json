@@ -13,10 +13,12 @@
   "nodeTypes": [
     "batch",
     "change",
+    "compress",
     "csv",
     "date-time",
     "delay",
     "dns",
+    "encrypt",
     "execute-script",
     "file",
     "file-read",
@@ -31,7 +33,6 @@
     "http-stream-in",
     "join",
     "js-function",
-    "llm",
     "mqtt-in",
     "mqtt-out",
     "ping",
@@ -46,6 +47,7 @@
     "tcp-out",
     "tcp-request",
     "tcp-response",
+    "template",
     "transform",
     "udp-in",
     "udp-out",
@@ -56,7 +58,7 @@
     "zip"
   ],
   "serviceTypes": [
-    "llm-endpoint",
+    "age-key-pair",
     "mqtt-broker",
     "script-secret",
     "secret-key",
@@ -86,6 +88,33 @@
           "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.4.0/modcron-nodes-standard-0.4.0.jar",
           "sha256": "73b554553fafc26214dec45e44d88e73fc8d163b2234032ae8007b95f87b8ab8",
           "size": 39555311
+        }
+      ],
+      "withdrawn": null
+    },
+    {
+      "version": "0.5.0",
+      "tag": "v0.5.0",
+      "published": "2026-12-10",
+      "notes": "New: Template (makes a text from the message with {{path}}), Compress (gzip, any size), Encrypt (age, with an Age key pair service). Improved: facts for the draft check's hints; File move and copy can replace in one step; Schedule waits for room and never runs a time twice; HTTP Request says when a streamed answer broke off and what may be sent twice; Stream Buffer and XML changes. Fixed: JS Function memory and false time-limit failures. Moved out: the LLM node is now the LLM plugin: after updating, install the LLM plugin and flows made with the old LLM node run again unchanged. Needs a server with Node API 0.8 or newer; servers on 0.7 keep 0.4.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.8",
+          "min": "0.8",
+          "testedUpTo": "0.8",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.5.0/modcron-nodes-standard-0.5.0.jar",
+          "sha256": "d7e1dadc68df264adc4021764ef3b1f8c6ccb2956bcb2dd2b374f07bb8c59574",
+          "size": 39631379
         }
       ],
       "withdrawn": null
