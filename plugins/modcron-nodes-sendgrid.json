@@ -1,0 +1,48 @@
+{
+  "id": "modcron-nodes-sendgrid",
+  "name": "SendGrid (beta)",
+  "description": "SendGrid Send sends an email through SendGrid's web API with the same field names as Send Email, so a flow can swap one for the other. A send that may have reached SendGrid is never sent again. Beta: not tried against the real SendGrid; tested against a stand-in for its web API.",
+  "family": "messaging",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-messaging",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "sendgrid-send"
+  ],
+  "serviceTypes": [
+    "sendgrid-account"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "modcron-nodes-sendgrid/v0.1.0",
+      "published": "2026-12-10",
+      "notes": "First release (beta). Needs a server with Node API 0.8 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.8",
+          "min": "0.8",
+          "testedUpTo": "0.8",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-sendgrid/v0.1.0/modcron-nodes-sendgrid-0.1.0.jar",
+          "sha256": "db5fc469b59d4c6dd9154ae9e8f35863f08f49c6bc1de919b8b675a99f2db9a6",
+          "size": 127732
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

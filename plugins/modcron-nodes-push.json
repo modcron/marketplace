@@ -1,0 +1,50 @@
+{
+  "id": "modcron-nodes-push",
+  "name": "Push (beta)",
+  "description": "One Push node sends a push notification through Pushover, ntfy or Gotify, each with its own service type for its tokens. Beta: not tried against the real Pushover, ntfy or Gotify; tested against stand-ins for their web APIs.",
+  "family": "messaging",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-messaging",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "push"
+  ],
+  "serviceTypes": [
+    "gotify-server",
+    "ntfy-server",
+    "pushover-account"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "modcron-nodes-push/v0.1.0",
+      "published": "2026-12-10",
+      "notes": "First release (beta). Needs a server with Node API 0.8 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.8",
+          "min": "0.8",
+          "testedUpTo": "0.8",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-push/v0.1.0/modcron-nodes-push-0.1.0.jar",
+          "sha256": "517689e55fa215ce8ad4d21a1f321cdcae7ed45b03f7e05aac91c5f2f0f3f6d6",
+          "size": 124118
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

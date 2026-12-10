@@ -1,0 +1,48 @@
+{
+  "id": "modcron-nodes-mysql",
+  "name": "MySQL and MariaDB (beta)",
+  "description": "A MySQL / MariaDB database service (TLS with the certificate checked, a connection pool, password sign-in) and MySQL Query: your own SQL with values from the message bound to :name parameters, prepared on the server, rows or row count on the message. A result is whole or refused in words, and a statement that may have reached the database is never sent again. Beta: tested against a real MySQL 8.4 and a real MariaDB 11.4 started on loopback; not tried against other versions or managed services. Contains MariaDB Connector/J (LGPL-2.1) as its own unmodified lib/ jar.",
+  "family": "databases",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-databases",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "mysql-query"
+  ],
+  "serviceTypes": [
+    "mysql"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "modcron-nodes-mysql/v0.1.0",
+      "published": "2026-12-10",
+      "notes": "First release (beta). Needs a server with Node API 0.8 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.8",
+          "min": "0.8",
+          "testedUpTo": "0.8",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-mysql/v0.1.0/modcron-nodes-mysql-0.1.0.jar",
+          "sha256": "73aeab43c51a03de9f9b25f0967759ab17af84b8b253821a144b7a333b73ab61",
+          "size": 1072081
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

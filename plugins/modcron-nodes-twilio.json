@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-twilio",
+  "name": "Twilio (beta)",
+  "description": "Twilio Send sends an SMS or WhatsApp text through Twilio's web API, and Twilio Check Signature checks that a request made to an HTTP In node came from Twilio. A send that may have reached Twilio is never sent again. Beta: not tried against the real Twilio; tested against a stand-in for its web API.",
+  "family": "messaging",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-messaging",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "twilio-check-signature",
+    "twilio-send"
+  ],
+  "serviceTypes": [
+    "twilio-account"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "modcron-nodes-twilio/v0.1.0",
+      "published": "2026-12-10",
+      "notes": "First release (beta). Needs a server with Node API 0.8 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.8",
+          "min": "0.8",
+          "testedUpTo": "0.8",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-twilio/v0.1.0/modcron-nodes-twilio-0.1.0.jar",
+          "sha256": "b997daf910d891e64207d5107bb174b06db1593e797308ef9451bcd993e3c8fb",
+          "size": 121828
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}
