@@ -1,0 +1,15 @@
+{
+  "sequence": 1,
+  "nodeTypes": [
+    "buffer",
+    "control",
+    "debug",
+    "gate",
+    "link-in",
+    "link-out",
+    "load-balancer",
+    "manual",
+    "native-function"
+  ],
+  "serviceTypes": []
+}
