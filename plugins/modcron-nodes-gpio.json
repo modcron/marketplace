@@ -1,0 +1,58 @@
+{
+  "id": "modcron-nodes-gpio",
+  "name": "GPIO, I2C, SPI (beta)",
+  "description": "Raspberry Pi and Linux hardware nodes: GPIO In sends a Modcron message for each edge of a line (rising, falling or both, with debounce and pull up or down); GPIO Out sets a line high or low; PWM Out drives a line at 0.1 to 1000 Hz; I2C Read and I2C Write talk to a device on an I2C bus; SPI Transfer exchanges bytes with an SPI device. Lines by BCM number, with a picture of the header in the help. Two nodes on one line, or one address, are refused in words. Needs Node API 0.8 and the server setting modcron.plugins.native-access listing modcron-nodes-gpio (it uses native access to the kernel's GPIO, I2C and SPI devices); in Docker, pass the devices in with devices: and their groups with group_add, never privileged. Beta: tried on a Raspberry Pi 5, not used in production yet. Contains Pi4J (Apache-2.0) and SLF4J (MIT).",
+  "family": "hardware",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-gpio",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "gpio-in",
+    "gpio-out",
+    "i2c-read",
+    "i2c-write",
+    "pwm-out",
+    "spi-transfer"
+  ],
+  "serviceTypes": [
+    "gpio-chip",
+    "i2c-bus",
+    "spi-device"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-11",
+      "notes": "First public release (beta). Tried on a Raspberry Pi 5 (arm64, in a container): GPIO In edges, debounce, pull up/down and a 1179-edge burst with none left out; GPIO Out; a line held by another program said in words and taken up again once free; SPI Transfer in all four modes up to 8 MHz; PWM Out at 50 to 500 Hz and its level at stop; I2C Read. Not tried on hardware: I2C Write. Needs modcron.plugins.native-access to list modcron-nodes-gpio, or every GPIO, I2C and SPI node and service is refused at check.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.8",
+          "min": "0.8",
+          "testedUpTo": "0.8",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": [
+            "edge-4bb7219"
+          ]
+        },
+        "platforms": "any",
+        "nativeAccess": true
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-gpio/releases/download/v0.1.0/modcron-nodes-gpio-0.1.0.jar",
+          "sha256": "8872366435cd77bd0b2c850e65d180b6016b82e9a54ba06ca8f13a605e51844b",
+          "size": 752317
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

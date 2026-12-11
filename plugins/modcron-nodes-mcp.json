@@ -1,7 +1,7 @@
 {
   "id": "modcron-nodes-mcp",
-  "name": "MCP client (beta)",
-  "description": "MCP Call calls a tool of any MCP (Model Context Protocol) server from a flow (stateless 2026-07-28 revision, falling back to initialize). Flows as tools for agents is not offered yet. Beta: tried only against the MCP Java SDK test servers.",
+  "name": "MCP (beta)",
+  "description": "Flows as tools for AI agents, and other MCP servers' tools in flows (Model Context Protocol, streamable HTTP). The MCP endpoint service gives agents an address and a key; each MCP Tool node is one tool, its flow's reply is the result, and MCP Error turns a failure into a tool error in words. MCP Call calls a tool of any MCP server from a flow, its arguments checked against the tool's input schema first, sent once and never again. Beta: the server side (flows as tools) tested with the official MCP SDK clients locally, not against real agents; MCP Call tried against the official MCP SDK's servers, not yet against third-party servers in the wild.",
   "family": "mcp",
   "maintainer": {
     "github": "modcron",
@@ -11,9 +11,12 @@
   "repository": "modcron/modcron-nodes-mcp",
   "licence": "Apache-2.0",
   "nodeTypes": [
-    "mcp-call"
+    "mcp-call",
+    "mcp-error",
+    "mcp-tool"
   ],
   "serviceTypes": [
+    "mcp-endpoint",
     "mcp-server"
   ],
   "versions": [
@@ -40,6 +43,33 @@
           "url": "https://github.com/modcron/modcron-nodes-mcp/releases/download/v0.1.0/modcron-nodes-mcp-0.1.0.jar",
           "sha256": "c075226fbff8011727fc1d11d484becb1cdbc1949e681aa22ba38b69e9a3b0c5",
           "size": 170803
+        }
+      ],
+      "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "published": "2026-12-11",
+      "notes": "Flows as tools for AI agents (beta): the MCP endpoint service, MCP Tool (one trigger per tool) and MCP Error. Speaks the stateless MCP revision 2026-07-28 and the earlier revisions that open with initialize; a key per endpoint, allowed web origins, calls per minute; a tool switched off or redeployed leaves or changes the list at once. Tried with the official MCP SDK clients on a local server, not against real agents. MCP Call and the MCP server service as in 0.1.0. Needs a server with Node API 0.8 or newer; servers on 0.7 keep 0.1.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.8",
+          "min": "0.8",
+          "testedUpTo": "0.8",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-mcp/releases/download/v0.2.0/modcron-nodes-mcp-0.2.0.jar",
+          "sha256": "57c5fbba34f88fbdef23eb9aa865bea11d01da01d16232e9683baddaae20347b",
+          "size": 177782
         }
       ],
       "withdrawn": null

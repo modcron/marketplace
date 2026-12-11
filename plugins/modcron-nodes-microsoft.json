@@ -113,6 +113,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.1",
+      "tag": "v0.5.1",
+      "published": "2026-12-11",
+      "notes": "Requests go through the server's outbound proxy and trust the certificates the server is given (modcron.tls.extra-certificates), as the other plugins do; a refused certificate or proxy is told in the server's own words. Built for Node API 0.7, like 0.5.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.5.1/modcron-nodes-microsoft-0.5.1.jar",
+          "sha256": "040de116158b06f93da93d60619252db6d2d15945e255fbc7390cf560ff0ba03",
+          "size": 207756
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

@@ -134,6 +134,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.3",
+      "tag": "v0.5.3",
+      "published": "2026-12-11",
+      "notes": "Requests go through the server's outbound proxy and trusted certificates; a refused certificate or proxy is told in the server's own words. Built for Node API 0.7, like 0.5.2.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.5.3/modcron-nodes-soar-0.5.3.jar",
+          "sha256": "f0a9ad7572d45ef9c3313e0d721ea97ae391937a008355c22017f133041d6a1d",
+          "size": 260115
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

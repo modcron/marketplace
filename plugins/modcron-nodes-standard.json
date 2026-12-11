@@ -51,6 +51,7 @@
     "transform",
     "udp-in",
     "udp-out",
+    "watchdog",
     "websocket-in",
     "websocket-out",
     "xml",
@@ -115,6 +116,33 @@
           "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.5.0/modcron-nodes-standard-0.5.0.jar",
           "sha256": "d7e1dadc68df264adc4021764ef3b1f8c6ccb2956bcb2dd2b374f07bb8c59574",
           "size": 39631379
+        }
+      ],
+      "withdrawn": null
+    },
+    {
+      "version": "0.6.0",
+      "tag": "v0.6.0",
+      "published": "2026-12-11",
+      "notes": "New: Watchdog (Flow control): sends a message on 'silent' when none has come for a set time. Changed: the large-message limits of JS Function, HTTP Request, Transform, Encrypt, Sign, Hash, Compress, Zip, File Read and File Write now count the working memory, so a 128 MB server refuses a message that is too big in words instead of stopping (see each node's help for the sizes); Zip, Gzip and Compress pack a large attachment with one copy in memory (two passes, so packing it takes about twice as long); HTTP Request has a setting for what a new message does while a stream answer is open, and sends one error with the answer's status and headers when an answer breaks off; Schedule has Run once at start, and a run that cannot be handed on is a counted missed run with the alarm; Stream Buffer sends a complete held piece when the stream fails. Fixed: Encrypt decrypts the ASCII-armoured files it wrongly refused (about one in 24). Needs a server with Node API 0.9 or newer; servers on 0.8 keep 0.5.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.9",
+          "min": "0.9",
+          "testedUpTo": "0.9",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.6.0/modcron-nodes-standard-0.6.0.jar",
+          "sha256": "71631082fdd26fe3a6e3c9ccf496c67fbddfba869fb67601824aaecf79e9c611",
+          "size": 39689428
         }
       ],
       "withdrawn": null

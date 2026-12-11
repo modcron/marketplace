@@ -48,6 +48,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "published": "2026-12-11",
+      "notes": "Fixed: Speech to Text could lose a transcript after the upload when the server was short of working memory; the node now sets the memory aside before it uploads, and sends nothing if the server cannot give it. An answer is no longer refused because memory was short at the moment it arrived (it waits for room, up to the node's time limit). New: LLM Completion can answer as a stream, OpenAI Realtime Speech can stream its audio, and Text to Speech's streamed result follows the end of the audio. Not yet tried against the real services, only against stand-ins. Needs a server with Node API 0.8 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.8",
+          "min": "0.8",
+          "testedUpTo": "0.8",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-llm/releases/download/v0.2.0/modcron-nodes-llm-0.2.0.jar",
+          "sha256": "5e7da8748487fedc76848451aefa361846ad68380e39e281d20d4c6c8f09d877",
+          "size": 344769
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
