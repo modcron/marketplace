@@ -140,6 +140,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.2",
+      "tag": "v0.5.2",
+      "published": "2026-12-12",
+      "notes": "Help and README say where secrets are kept: in the server's encrypted secrets file. No change to how the nodes work. Built for Node API 0.7, like 0.5.1.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.5.2/modcron-nodes-microsoft-0.5.2.jar",
+          "sha256": "2c04b7b15a520f31e1f6c8b1327726a814717e0214fc43ada2b244944ffbbebc",
+          "size": 207767
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

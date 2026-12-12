@@ -13,6 +13,8 @@
   "nodeTypes": [
     "batch",
     "change",
+    "combine-lists",
+    "compare-lists",
     "compress",
     "csv",
     "date-time",
@@ -33,6 +35,7 @@
     "http-stream-in",
     "join",
     "js-function",
+    "list",
     "mqtt-in",
     "mqtt-out",
     "ping",
@@ -143,6 +146,33 @@
           "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.6.0/modcron-nodes-standard-0.6.0.jar",
           "sha256": "71631082fdd26fe3a6e3c9ccf496c67fbddfba869fb67601824aaecf79e9c611",
           "size": 39689428
+        }
+      ],
+      "withdrawn": null
+    },
+    {
+      "version": "0.7.0",
+      "tag": "v0.7.0",
+      "published": "2026-12-12",
+      "notes": "New: List (sort, limit, remove duplicates, aggregate, summarize), Compare Lists, Combine Lists, and Markdown to HTML in Transform. HTTP Response is kept for existing flows and works as before, but is no longer offered for new nodes; HTTP In answers through its reply connector. Changed: CSV counts each row at its measured size, JSON counts a parsed document at its real size, HTTP Request has a new setting Largest JSON answer (MB) and sends a JSON answer nested deeper than 200 levels to the error output as text, JS Function counts a large built text once and refuses a returned value over 16 million characters in words, Sign (Ed25519) help says how large a message it can sign on a 128 MB server. Help and README say where secrets are kept: in the server's encrypted secrets file. Needs a server with Node API 0.10 or newer; servers on 0.9 keep 0.6.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.7.0/modcron-nodes-standard-0.7.0.jar",
+          "sha256": "13c42d31afc29fffbe4e63077d3c17512b88e92cd4fab6d26252f8779088b200",
+          "size": 40020584
         }
       ],
       "withdrawn": null

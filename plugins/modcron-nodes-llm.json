@@ -1,7 +1,7 @@
 {
   "id": "modcron-nodes-llm",
   "name": "LLM and speech (beta)",
-  "description": "Chat models, text to speech and speech to text from OpenAI and the servers that copy its API, Anthropic, Google Gemini, AWS Bedrock and ElevenLabs, on one shared provider service. LLM Completion replaces the standard nodes LLM node; flows made with that node keep running unchanged once this plugin is installed. Beta: never tried against a real provider, only against stand-in servers written from each provider API reference.",
+  "description": "Chat models, text to speech and speech to text from OpenAI and the servers that copy its API, Anthropic, Google Gemini, AWS Bedrock and ElevenLabs, on one shared provider service. LLM Completion replaces the standard nodes LLM node; flows made with that node keep running unchanged once this plugin is installed. The Agent (Agent, Agent Tool, Tool Result) runs a chat model in rounds with tools built as ordinary flows (needs Node API 0.10). Beta: never tried against a real provider, only against stand-in servers written from each provider API reference.",
   "family": "ai",
   "maintainer": {
     "github": "modcron",
@@ -11,11 +11,14 @@
   "repository": "modcron/modcron-nodes-llm",
   "licence": "Apache-2.0",
   "nodeTypes": [
+    "agent",
+    "agent-tool",
     "llm",
     "llm-completion",
     "openai-realtime-speech",
     "speech-to-text",
-    "text-to-speech"
+    "text-to-speech",
+    "tool-result"
   ],
   "serviceTypes": [
     "llm-endpoint",
@@ -72,6 +75,33 @@
           "url": "https://github.com/modcron/modcron-nodes-llm/releases/download/v0.2.0/modcron-nodes-llm-0.2.0.jar",
           "sha256": "5e7da8748487fedc76848451aefa361846ad68380e39e281d20d4c6c8f09d877",
           "size": 344769
+        }
+      ],
+      "withdrawn": null
+    },
+    {
+      "version": "0.3.0",
+      "tag": "v0.3.0",
+      "published": "2026-12-12",
+      "notes": "New: Agent, Agent Tool and Tool Result: a chat model that works in rounds with tools you build as ordinary flows, in all four API styles; a tool call is never made twice, and results are held in the server's working memory (tested on the smallest server). Checked against stand-in model servers, not yet against a real provider account. LLM Completion and the speech nodes are unchanged from 0.2.0. Needs a server with Node API 0.10 or newer; servers on 0.8 or 0.9 keep 0.2.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-llm/releases/download/v0.3.0/modcron-nodes-llm-0.3.0.jar",
+          "sha256": "9301220abeeb998050482abca1256021bf844fb1e7abfcb82d8ece49b529a35a",
+          "size": 432683
         }
       ],
       "withdrawn": null

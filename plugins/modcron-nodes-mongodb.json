@@ -1,0 +1,49 @@
+{
+  "id": "modcron-nodes-mongodb",
+  "name": "MongoDB (beta)",
+  "description": "A MongoDB service and two nodes: MongoDB runs one operation on a collection (find, insert, update, delete or aggregate that only reads), with values from the message bound safely at {\"$param\": \"name\"} placeholders (no operators, regular expressions or code from a message); MongoDB In sends a message for each change of a collection (a change stream; needs a replica set, a one-node one will do, or a sharded cluster) and goes on from its saved place after a restart or an upgrade. Beta: tested against a real mongod 7.0.14; not used in production yet. Contains the MongoDB Java driver (Apache-2.0).",
+  "family": "databases",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-databases",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "mongodb",
+    "mongodb-in"
+  ],
+  "serviceTypes": [
+    "mongodb"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "modcron-nodes-mongodb/v0.1.0",
+      "published": "2026-12-12",
+      "notes": "First public release (beta). Tested against a real mongod 7.0.14: a one-node replica set, a standalone, sign-in, TLS, a host given as an IPv6 literal and a seed list on a single-node replica set. Not tried: an unresolvable name among several seed-list members, Atlas (mongodb+srv), sharded clusters, x.509 or Kerberos sign-in, other MongoDB versions. Needs a server with Node API 0.9 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.9",
+          "min": "0.9",
+          "testedUpTo": "0.9",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-mongodb/v0.1.0/modcron-nodes-mongodb-0.1.0.jar",
+          "sha256": "5a66ce59ca777ccae9dee4c63dcaf3fe698f40c939c2cd50788eac909ad2e81d",
+          "size": 3025563
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

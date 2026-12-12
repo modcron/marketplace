@@ -135,6 +135,33 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.2",
+      "tag": "v0.5.2",
+      "published": "2026-12-12",
+      "notes": "Help and README say where secrets are kept: in the server's encrypted secrets file. No change to how the nodes work. Built for Node API 0.7, like 0.5.1.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.5.2/modcron-nodes-google-0.5.2.jar",
+          "sha256": "ed66e84c6d1e537ee051a6c223e957cf36fa805bd39ba69d6b8e9e101ffb2e38",
+          "size": 184762
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

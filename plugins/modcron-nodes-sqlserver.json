@@ -1,0 +1,48 @@
+{
+  "id": "modcron-nodes-sqlserver",
+  "name": "SQL Server (beta)",
+  "description": "A SQL Server service and SQL Server Query: one statement per message with parameters only (values are never joined into the SQL text), each message in its own transaction or without one, rows and result size bounded. TLS with the server's certificate and host name checked by default; sign-in with a SQL login only (no Windows/Kerberos, NTLM, Entra, access tokens, client certificates or Always Encrypted). Beta: tested against a real SQL Server 2022 Developer edition (16.0.4335.5); not tried against other versions or editions, Azure SQL or clusters. Contains Microsoft mssql-jdbc (MIT), HikariCP (Apache-2.0) and SLF4J (MIT).",
+  "family": "databases",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-databases",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "sqlserver-query"
+  ],
+  "serviceTypes": [
+    "sqlserver"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "modcron-nodes-sqlserver/v0.1.0",
+      "published": "2026-12-12",
+      "notes": "First public release (beta). Tested against a real SQL Server 2022 (16.0.4335.5); not tried against any other version or edition, Azure SQL or a cluster. SQL login only. Needs a server with Node API 0.9 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.9",
+          "min": "0.9",
+          "testedUpTo": "0.9",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-sqlserver/v0.1.0/modcron-nodes-sqlserver-0.1.0.jar",
+          "sha256": "a3c160e861ec9ae1f47a34eeb6fc804fd997c22c9a41708ce582f7a08c7f77c5",
+          "size": 1881260
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}
