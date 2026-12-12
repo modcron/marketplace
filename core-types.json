@@ -1,15 +1,22 @@
 {
-  "sequence": 1,
+  "sequence": 2,
   "nodeTypes": [
     "buffer",
     "control",
     "debug",
+    "dedupe",
     "gate",
     "link-in",
     "link-out",
     "load-balancer",
     "manual",
-    "native-function"
+    "native-function",
+    "store-changed",
+    "store-delete",
+    "store-find",
+    "store-get",
+    "store-put",
+    "store-update"
   ],
   "serviceTypes": []
 }
