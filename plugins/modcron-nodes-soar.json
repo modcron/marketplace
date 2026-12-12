@@ -44,6 +44,22 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -71,6 +87,22 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -98,6 +130,22 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -125,6 +173,22 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -152,6 +216,22 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
       "downloads": [
         {
           "platform": "any",

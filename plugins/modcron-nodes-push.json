@@ -36,6 +36,14 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "push"
+      ],
+      "serviceTypes": [
+        "gotify-server",
+        "ntfy-server",
+        "pushover-account"
+      ],
       "downloads": [
         {
           "platform": "any",

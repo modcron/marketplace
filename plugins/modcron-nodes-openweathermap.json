@@ -34,6 +34,12 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "openweathermap"
+      ],
+      "serviceTypes": [
+        "openweathermap"
+      ],
       "downloads": [
         {
           "platform": "any",

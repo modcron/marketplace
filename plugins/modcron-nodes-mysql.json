@@ -34,6 +34,12 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "mysql-query"
+      ],
+      "serviceTypes": [
+        "mysql"
+      ],
       "downloads": [
         {
           "platform": "any",

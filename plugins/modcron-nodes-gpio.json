@@ -45,6 +45,19 @@
         "platforms": "any",
         "nativeAccess": true
       },
+      "nodeTypes": [
+        "gpio-in",
+        "gpio-out",
+        "i2c-read",
+        "i2c-write",
+        "pwm-out",
+        "spi-transfer"
+      ],
+      "serviceTypes": [
+        "gpio-chip",
+        "i2c-bus",
+        "spi-device"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -73,6 +86,20 @@
         "platforms": "any",
         "nativeAccess": true
       },
+      "nodeTypes": [
+        "gpio-in",
+        "gpio-out",
+        "shift-out",
+        "i2c-read",
+        "i2c-write",
+        "pwm-out",
+        "spi-transfer"
+      ],
+      "serviceTypes": [
+        "gpio-chip",
+        "i2c-bus",
+        "spi-device"
+      ],
       "downloads": [
         {
           "platform": "any",

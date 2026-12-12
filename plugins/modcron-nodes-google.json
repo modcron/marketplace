@@ -45,6 +45,21 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "google-calendar",
+        "google-calendar-in",
+        "google-contacts",
+        "google-drive",
+        "google-drive-in",
+        "gmail",
+        "gmail-in",
+        "google-api-request",
+        "google-sheets",
+        "google-tasks"
+      ],
+      "serviceTypes": [
+        "google-account"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -72,6 +87,21 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "google-calendar",
+        "google-calendar-in",
+        "google-contacts",
+        "google-drive",
+        "google-drive-in",
+        "gmail",
+        "gmail-in",
+        "google-api-request",
+        "google-sheets",
+        "google-tasks"
+      ],
+      "serviceTypes": [
+        "google-account"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -99,6 +129,21 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "google-calendar",
+        "google-calendar-in",
+        "google-contacts",
+        "google-drive",
+        "google-drive-in",
+        "gmail",
+        "gmail-in",
+        "google-api-request",
+        "google-sheets",
+        "google-tasks"
+      ],
+      "serviceTypes": [
+        "google-account"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -126,6 +171,21 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "google-calendar",
+        "google-calendar-in",
+        "google-contacts",
+        "google-drive",
+        "google-drive-in",
+        "gmail",
+        "gmail-in",
+        "google-api-request",
+        "google-sheets",
+        "google-tasks"
+      ],
+      "serviceTypes": [
+        "google-account"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -153,6 +213,21 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "google-calendar",
+        "google-calendar-in",
+        "google-contacts",
+        "google-drive",
+        "google-drive-in",
+        "gmail",
+        "gmail-in",
+        "google-api-request",
+        "google-sheets",
+        "google-tasks"
+      ],
+      "serviceTypes": [
+        "google-account"
+      ],
       "downloads": [
         {
           "platform": "any",

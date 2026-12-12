@@ -35,6 +35,13 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "mongodb-in",
+        "mongodb"
+      ],
+      "serviceTypes": [
+        "mongodb"
+      ],
       "downloads": [
         {
           "platform": "any",

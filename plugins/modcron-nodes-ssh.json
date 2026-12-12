@@ -40,6 +40,13 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "sftp",
+        "ssh-command"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -67,6 +74,16 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in",
+        "ssh-response"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
       "downloads": [
         {
           "platform": "any",

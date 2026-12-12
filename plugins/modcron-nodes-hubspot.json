@@ -40,6 +40,18 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "hubspot-associate",
+        "hubspot-create",
+        "hubspot-delete",
+        "hubspot-get",
+        "hubspot-in",
+        "hubspot-search",
+        "hubspot-update"
+      ],
+      "serviceTypes": [
+        "hubspot-account"
+      ],
       "downloads": [
         {
           "platform": "any",

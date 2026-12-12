@@ -50,6 +50,26 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -77,6 +97,26 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -104,6 +144,26 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -131,6 +191,26 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -158,6 +238,26 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
       "downloads": [
         {
           "platform": "any",

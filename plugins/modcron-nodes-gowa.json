@@ -42,6 +42,18 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "gowa-request",
+        "whatsapp-chats",
+        "whatsapp-groups",
+        "whatsapp-in",
+        "whatsapp-message",
+        "whatsapp-send",
+        "whatsapp-users"
+      ],
+      "serviceTypes": [
+        "gowa"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -69,6 +81,18 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "gowa-request",
+        "whatsapp-chats",
+        "whatsapp-groups",
+        "whatsapp-in",
+        "whatsapp-message",
+        "whatsapp-send",
+        "whatsapp-users"
+      ],
+      "serviceTypes": [
+        "gowa"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -96,6 +120,18 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "gowa-request",
+        "whatsapp-chats",
+        "whatsapp-groups",
+        "whatsapp-in",
+        "whatsapp-message",
+        "whatsapp-send",
+        "whatsapp-users"
+      ],
+      "serviceTypes": [
+        "gowa"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -123,6 +159,18 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "gowa-request",
+        "whatsapp-chats",
+        "whatsapp-groups",
+        "whatsapp-in",
+        "whatsapp-message",
+        "whatsapp-send",
+        "whatsapp-users"
+      ],
+      "serviceTypes": [
+        "gowa"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -150,6 +198,18 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "gowa-request",
+        "whatsapp-chats",
+        "whatsapp-groups",
+        "whatsapp-in",
+        "whatsapp-message",
+        "whatsapp-send",
+        "whatsapp-users"
+      ],
+      "serviceTypes": [
+        "gowa"
+      ],
       "downloads": [
         {
           "platform": "any",

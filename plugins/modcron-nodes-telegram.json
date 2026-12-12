@@ -35,6 +35,13 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "telegram",
+        "telegram-in"
+      ],
+      "serviceTypes": [
+        "telegram-bot"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -62,6 +69,13 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "telegram",
+        "telegram-in"
+      ],
+      "serviceTypes": [
+        "telegram-bot"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -89,6 +103,13 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "telegram",
+        "telegram-in"
+      ],
+      "serviceTypes": [
+        "telegram-bot"
+      ],
       "downloads": [
         {
           "platform": "any",

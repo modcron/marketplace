@@ -38,6 +38,16 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "unifi-call",
+        "unifi-client",
+        "unifi-device",
+        "unifi-in",
+        "unifi-list"
+      ],
+      "serviceTypes": [
+        "unifi-console"
+      ],
       "downloads": [
         {
           "platform": "any",

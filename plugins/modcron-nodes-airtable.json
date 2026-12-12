@@ -35,6 +35,13 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "airtable",
+        "airtable-in"
+      ],
+      "serviceTypes": [
+        "airtable-account"
+      ],
       "downloads": [
         {
           "platform": "any",

@@ -38,6 +38,16 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "ftp-delete-rename",
+        "ftp-get",
+        "ftp-in",
+        "ftp-list",
+        "ftp-put"
+      ],
+      "serviceTypes": [
+        "ftp-server"
+      ],
       "downloads": [
         {
           "platform": "any",

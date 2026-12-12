@@ -35,6 +35,13 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "feed-in",
+        "feed-read"
+      ],
+      "serviceTypes": [
+        "feed-sign-in"
+      ],
       "downloads": [
         {
           "platform": "any",

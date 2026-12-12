@@ -35,6 +35,13 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "influxdb-query",
+        "influxdb-write"
+      ],
+      "serviceTypes": [
+        "influxdb"
+      ],
       "downloads": [
         {
           "platform": "any",

@@ -33,6 +33,11 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "qr-make",
+        "qr-read"
+      ],
+      "serviceTypes": [],
       "downloads": [
         {
           "platform": "any",

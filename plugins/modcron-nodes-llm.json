@@ -42,6 +42,17 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "llm-completion",
+        "llm",
+        "openai-realtime-speech",
+        "speech-to-text",
+        "text-to-speech"
+      ],
+      "serviceTypes": [
+        "llm-endpoint",
+        "llm-provider"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -69,6 +80,17 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "llm-completion",
+        "llm",
+        "openai-realtime-speech",
+        "speech-to-text",
+        "text-to-speech"
+      ],
+      "serviceTypes": [
+        "llm-endpoint",
+        "llm-provider"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -96,6 +118,20 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "agent",
+        "agent-tool",
+        "llm-completion",
+        "llm",
+        "tool-result",
+        "openai-realtime-speech",
+        "speech-to-text",
+        "text-to-speech"
+      ],
+      "serviceTypes": [
+        "llm-endpoint",
+        "llm-provider"
+      ],
       "downloads": [
         {
           "platform": "any",

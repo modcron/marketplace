@@ -35,6 +35,13 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "postgresql-listen",
+        "postgresql-query"
+      ],
+      "serviceTypes": [
+        "postgresql"
+      ],
       "downloads": [
         {
           "platform": "any",

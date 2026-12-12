@@ -35,6 +35,13 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "email-in",
+        "email-send"
+      ],
+      "serviceTypes": [
+        "email-account"
+      ],
       "downloads": [
         {
           "platform": "any",

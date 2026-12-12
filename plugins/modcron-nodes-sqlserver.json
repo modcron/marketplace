@@ -34,6 +34,12 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "sqlserver-query"
+      ],
+      "serviceTypes": [
+        "sqlserver"
+      ],
       "downloads": [
         {
           "platform": "any",

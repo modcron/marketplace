@@ -35,6 +35,13 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "slack-in",
+        "slack-send"
+      ],
+      "serviceTypes": [
+        "slack-bot"
+      ],
       "downloads": [
         {
           "platform": "any",

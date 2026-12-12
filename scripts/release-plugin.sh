@@ -87,7 +87,7 @@ if [ "$MODE" = dry ]; then
   mkdir -p "$SCRATCH/plugins" "$SCRATCH/dist" "$SCRATCH/history" "$SCRATCH/assets"
   cp "$HERE"/plugins/*.json "$SCRATCH/plugins/"; cp "$JAR" "$SCRATCH/assets/$ASSET"
   python3 "$HERE/scripts/catalogue.py" add-version "$ID" "$VERSION" --entries "$SCRATCH/plugins" --tag "$TAG" \
-    --url "file://$SCRATCH/assets/$ASSET" --sha256 "$SHA" --size "$SIZE" --node-api "$NODE_API" --tested-with "$TESTED_WITH" \
+    --url "file://$SCRATCH/assets/$ASSET" --sha256 "$SHA" --size "$SIZE" --node-api "$NODE_API" --types-json "${TYPES_JSON:?TYPES_JSON: file with the type lists read from the jar}" --tested-with "$TESTED_WITH" \
     --notes "dry run" ${NATIVE_FLAG[@]+"${NATIVE_FLAG[@]}"}
   python3 "$HERE/scripts/catalogue.py" build --entries "$SCRATCH/plugins" --history "$SCRATCH/history" --out "$SCRATCH/dist" --key-id "$KID"
   "$HERE/scripts/sign.sh" "$SCRATCH/dist/catalogue.json"
@@ -108,7 +108,7 @@ URL="https://github.com/$REPOSITORY/releases/download/$TAG/$ASSET"
 mkdir -p "$SCRATCH/back"; gh release download "$TAG" --repo "$REPOSITORY" --pattern "$ASSET" --dir "$SCRATCH/back"
 [ "$(sha256sum "$SCRATCH/back/$ASSET" | cut -d' ' -f1)" = "$SHA" ] || fail "the downloaded asset differs from the built jar; the release exists, do not list it"
 say "Catalogue"
-python3 "$HERE/scripts/catalogue.py" add-version "$ID" "$VERSION" --tag "$TAG" --url "$URL" --sha256 "$SHA" --size "$SIZE" --node-api "$NODE_API" --tested-with "$TESTED_WITH" ${NATIVE_FLAG[@]+"${NATIVE_FLAG[@]}"}
+python3 "$HERE/scripts/catalogue.py" add-version "$ID" "$VERSION" --tag "$TAG" --url "$URL" --sha256 "$SHA" --size "$SIZE" --node-api "$NODE_API" --types-json "${TYPES_JSON:?TYPES_JSON: file with the type lists read from the jar}" --tested-with "$TESTED_WITH" ${NATIVE_FLAG[@]+"${NATIVE_FLAG[@]}"}
 ( cd "$HERE" && python3 scripts/catalogue.py build --key-id "$KID" && scripts/sign.sh dist/catalogue.json )
 SEQ="$(jq .sequence "$HERE/dist/catalogue.json")"
 cp "$HERE/dist/catalogue.json" "$HERE/history/catalogue-$SEQ.json"; cp "$HERE/dist/catalogue.json.sig" "$HERE/history/catalogue-$SEQ.json.sig"

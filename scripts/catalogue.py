@@ -71,6 +71,9 @@ def check_entry(e):
         ver = v.get('version', '')
         need(VER_RE.match(ver), 'version %r is not a version servers understand' % ver)
         need(ver not in seen, 'version %s twice' % ver); seen.add(ver)
+        for k in ('nodeTypes', 'serviceTypes'):   # per version, read from the jar itself (catalogue 15 on)
+            l = v.get(k)
+            need(isinstance(l, list) and all(isinstance(x, str) and x for x in l) and len(set(l)) == len(l), '%s: %s must be a list of type ids (read from the jar; [] for none)' % (ver, k))
         need(v.get('tag'), '%s: tag missing' % ver)
         need(re.match(r'^\d{4}-\d{2}-\d{2}$', v.get('published', '') or ''), '%s: published must be YYYY-MM-DD' % ver)
         c = v.get('compat') or {}
@@ -137,11 +140,16 @@ def cmd_add_version(a):
     if not os.path.exists(p): die('no entry %s' % p)
     e = json.load(open(p)); e['_file'] = p
     if any(v['version'] == a.version for v in e['versions']): die('%s %s is listed already (a listed version is never changed: withdraw it, release a new one)' % (a.id, a.version))
+    types = json.load(open(a.types_json))   # one line of jar-types.sh: every node and service type id the jar declares
+    if types.get('jar') and not a.url.endswith('/' + os.path.basename(types['jar'])): die('types file is for %s, the url is %s' % (os.path.basename(types['jar']), a.url))
+    for k in ('nodeTypes', 'serviceTypes'):
+        if not isinstance(types.get(k), list): die('types file has no %s list' % k)
     v = {'version': a.version, 'tag': a.tag, 'published': a.published or datetime.date.today().isoformat(),
          'notes': a.notes or '',
          'compat': {'nodeApi': {'builtFor': a.node_api, 'min': a.node_api, 'testedUpTo': a.tested_up_to or a.node_api, 'max': a.max},
                     'modcron': {'testedWith': [x for x in (a.tested_with or '').split(',') if x]},
                     'platforms': a.platform},
+         'nodeTypes': types['nodeTypes'], 'serviceTypes': types['serviceTypes'],
          'downloads': [{'platform': a.platform, 'url': a.url, 'sha256': a.sha256, 'size': a.size}],
          'withdrawn': None}
     if a.native_access: v['compat']['nativeAccess'] = True   # only when the jar's manifest says so (release-plugin.sh reads it)
@@ -209,6 +217,7 @@ def main():
     s.add_argument('--sha256', required=True); s.add_argument('--size', type=int, required=True); s.add_argument('--node-api', required=True)
     s.add_argument('--tested-up-to'); s.add_argument('--tested-with'); s.add_argument('--platform', default='any')
     s.add_argument('--notes'); s.add_argument('--published'); s.add_argument('--max')
+    s.add_argument('--types-json', required=True, help='file with the jar-types.sh line of this jar: {"jar":..., "nodeTypes":[...], "serviceTypes":[...]}')
     s.add_argument('--native-access', action='store_true', help="the jar's manifest says Modcron-Plugin-Native-Access: true")
     s = sub.add_parser('verify'); s.add_argument('catalogue'); s.add_argument('sig')
     s.add_argument('--keys', default=os.path.join(ROOT, 'keys')); s.add_argument('--downloads', action='store_true'); s.add_argument('--allow-expired', action='store_true')

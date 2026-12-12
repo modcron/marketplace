@@ -37,6 +37,15 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "discord",
+        "discord-in"
+      ],
+      "serviceTypes": [
+        "discord-app",
+        "discord-bot",
+        "discord-webhook"
+      ],
       "downloads": [
         {
           "platform": "any",

@@ -38,6 +38,16 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "shelly-call",
+        "shelly-cover",
+        "shelly-in",
+        "shelly-light",
+        "shelly-switch"
+      ],
+      "serviceTypes": [
+        "shelly-device"
+      ],
       "downloads": [
         {
           "platform": "any",

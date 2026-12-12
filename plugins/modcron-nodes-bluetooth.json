@@ -36,6 +36,14 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "ble-decode",
+        "ble-in",
+        "ble-presence"
+      ],
+      "serviceTypes": [
+        "bluetooth-adapter"
+      ],
       "downloads": [
         {
           "platform": "any",

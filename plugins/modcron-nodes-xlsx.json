@@ -33,6 +33,11 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "xlsx-read",
+        "xlsx-write"
+      ],
+      "serviceTypes": [],
       "downloads": [
         {
           "platform": "any",

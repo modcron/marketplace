@@ -38,6 +38,16 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "proxmox-call",
+        "proxmox-list",
+        "proxmox-power",
+        "proxmox-snapshot",
+        "proxmox-status"
+      ],
+      "serviceTypes": [
+        "proxmox-server"
+      ],
       "downloads": [
         {
           "platform": "any",

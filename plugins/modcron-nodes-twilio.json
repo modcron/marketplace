@@ -35,6 +35,13 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "twilio-check-signature",
+        "twilio-send"
+      ],
+      "serviceTypes": [
+        "twilio-account"
+      ],
       "downloads": [
         {
           "platform": "any",

@@ -37,6 +37,12 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "mcp-call"
+      ],
+      "serviceTypes": [
+        "mcp-server"
+      ],
       "downloads": [
         {
           "platform": "any",
@@ -64,6 +70,15 @@
         },
         "platforms": "any"
       },
+      "nodeTypes": [
+        "mcp-call",
+        "mcp-error",
+        "mcp-tool"
+      ],
+      "serviceTypes": [
+        "mcp-endpoint",
+        "mcp-server"
+      ],
       "downloads": [
         {
           "platform": "any",
