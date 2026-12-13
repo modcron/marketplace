@@ -192,6 +192,8 @@ def cmd_verify(a):
     n = 0
     for p in cat['plugins']:
         errs = check_entry(dict(p, _file=p['id'] + '.json'))
+        if cat['sequence'] < 15:   # per-version type lists are required from catalogue 15 on; older catalogues stay valid
+            errs = [m for m in errs if 'must be a list of type ids (read from the jar' not in m]
         if errs: die('; '.join(errs))
         if a.downloads:
             for v in p['versions']:
