@@ -55,6 +55,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "v0.1.1",
+      "published": "2026-12-13",
+      "notes": "Unpair needs a key that may configure, as Make pairing code does; an Unpair the server refuses answers in words and the pairing stays. Beta, as 0.1.0. Needs Node API 0.11.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.11",
+          "min": "0.11",
+          "testedUpTo": "0.11",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.1.1/modcron-nodes-bridge-0.1.1.jar",
+          "sha256": "64a15bed53cccf783312671f80c114b21c6deb604b3c61365cafddb86b5660f1",
+          "size": 215441
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

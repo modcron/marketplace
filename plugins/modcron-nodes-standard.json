@@ -1,7 +1,7 @@
 {
   "id": "modcron-nodes-standard",
   "name": "Standard nodes",
-  "description": "Modcron's standard nodes: flow control, data handling, files, web and network, scripting, messaging protocols (MQTT) and more. Updating from Standard 0.4.0 installed by hand: the LLM nodes (LLM Completion and the LLM endpoint) belong to the separate LLM plugin from 0.5.0 on, so the update is held while a flow uses them. Remove those nodes from your flows, update Standard, install the LLM and speech plugins, then add the nodes back. Servers that come with the standard nodes in their image are not affected.",
+  "description": "Modcron's standard nodes: flow control, data handling, files, web and network, scripting, messaging protocols (MQTT) and more. Updating from Standard 0.4.0 installed by hand: the LLM nodes (LLM Completion and the LLM endpoint) belong to the separate LLM plugin from 0.5.0 on, so the update is held while a flow uses them. Remove those nodes from your flows, update Standard, install the 'LLM and speech' plugin, then add the nodes back. Servers that come with the standard nodes in their image are not affected.",
   "family": "standard",
   "maintainer": {
     "github": "modcron",
@@ -477,6 +477,90 @@
           "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.8.0/modcron-nodes-standard-0.8.0.jar",
           "sha256": "f4188df8d38cf262dee274c2cb734227f04e7da6749297f0ba84a70c387e2adc",
           "size": 40037339
+        }
+      ],
+      "withdrawn": null
+    },
+    {
+      "version": "0.9.0",
+      "tag": "v0.9.0",
+      "published": "2026-12-13",
+      "notes": "The HTTP Response node is removed: answer a request through the reply connector of HTTP In. A flow that still has an HTTP Response node updates, the node is not started and the draft check says so as a warning, until it is replaced. HTTP In's Reply 'wait' is no longer offered. Sign and Encrypt: Generate key and Replace key need a key that may configure. Fixes in HTTP Request, JS Function, Zip and the refusal words of reservations; see the release notes. Needs Node API 0.11.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.11",
+          "min": "0.11",
+          "testedUpTo": "0.11",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.9.0/modcron-nodes-standard-0.9.0.jar",
+          "sha256": "1d146c45e2bf0b6bc299f1115acc09eea2a5ae2c84c2613d9c4b44ad1db48b29",
+          "size": 40032979
         }
       ],
       "withdrawn": null
