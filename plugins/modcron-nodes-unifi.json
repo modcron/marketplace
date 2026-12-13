@@ -57,6 +57,43 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "v0.1.1",
+      "published": "2026-12-13",
+      "notes": "Reading a page after the first, while items are held, no longer waits for memory: it is refused at once when there is no room, and the list is refused in words. Needs Node API 0.7, as 0.1.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "unifi-call",
+        "unifi-client",
+        "unifi-device",
+        "unifi-in",
+        "unifi-list"
+      ],
+      "serviceTypes": [
+        "unifi-console"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-unifi/releases/download/v0.1.1/modcron-nodes-unifi-0.1.1.jar",
+          "sha256": "b6664fa65f7ae1978b5c9be1bc8f21a324182abb95570c4ef33306eb7277d11a",
+          "size": 168228
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

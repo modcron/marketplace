@@ -51,6 +51,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "v0.1.1",
+      "published": "2026-12-13",
+      "notes": "After a reconnect, reading every state of the instance no longer waits for room while the node holds held-back changes: it is refused at once and tried again after 5, 20 and 45 seconds. README and help name what fits at 128 MB. Needs Node API 0.7, as 0.1.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "home-assistant",
+        "home-assistant-in"
+      ],
+      "serviceTypes": [
+        "home-assistant"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-homeassistant/releases/download/v0.1.1/modcron-nodes-homeassistant-0.1.1.jar",
+          "sha256": "a075db985d6cd5c1d55abaeb5f68bb3cf339211007efde875ce6908f8f5b482f",
+          "size": 149610
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

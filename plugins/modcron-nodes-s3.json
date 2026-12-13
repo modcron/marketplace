@@ -51,6 +51,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "v0.1.1",
+      "published": "2026-12-13",
+      "notes": "A page after the first is read without waiting for memory while objects are held: refused at once when there is no room, and the list is refused in words saying how many objects it holds. Needs Node API 0.7, as 0.1.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "s3",
+        "s3-in"
+      ],
+      "serviceTypes": [
+        "s3-storage"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-s3/releases/download/v0.1.1/modcron-nodes-s3-0.1.1.jar",
+          "sha256": "78bbb1fbdaf2a7cd03aebfedc4072adba00affed1eb6de1ab0445e43c483f99b",
+          "size": 181134
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

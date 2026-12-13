@@ -51,6 +51,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "v0.1.1",
+      "published": "2026-12-13",
+      "notes": "A list that holds records reads the next page without waiting for room: it finds room at once, asks for half as many records, or at one record ends in words that say how much the list holds. Records are counted at 12 times their text on servers with Node API 0.8 or later (was 3 times); the README says what fits at 128 MB. Help and README say where secrets are kept: in the server's encrypted secrets file. Needs Node API 0.7, as 0.1.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "airtable",
+        "airtable-in"
+      ],
+      "serviceTypes": [
+        "airtable-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-airtable/releases/download/v0.1.1/modcron-nodes-airtable-0.1.1.jar",
+          "sha256": "d3a5695c4f26bb0c474dbb6932b90d180adea7db1bb39de80e770509eaf6c235",
+          "size": 135813
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

@@ -93,6 +93,43 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.0",
+      "tag": "v0.3.0",
+      "published": "2026-12-13",
+      "notes": "SSH In answers through its reply connector: wire the flow's answer back to SSH In. SSH Response is kept for old flows and runs as before, but is no longer offered for new nodes. A new refusal when the server is short of working memory for an answer (exit code 75, in words). Flows that use SSH Response update without change (tried on a real server with an SSH client). Needs a server with Node API 0.10 or newer; servers on an older Node API keep 0.2.x.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in",
+        "ssh-response"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.3.0/modcron-nodes-ssh-0.3.0.jar",
+          "sha256": "8c82f76b0482bb56068f743cca4d92dc4b5d63414aac6103ebb328f1caf4da25",
+          "size": 2585585
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

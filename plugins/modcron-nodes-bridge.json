@@ -1,0 +1,60 @@
+{
+  "id": "modcron-nodes-bridge",
+  "name": "Bridge (beta)",
+  "description": "Joins a Modcron server to another Modcron server, or to an app that uses Modcron Bridge for Java, by one paired, encrypted, reliable connection: Bridge pairing (a service), Bridge In, Bridge Out, Bridge Call and Bridge Status. Every message is delivered once, in order per name, and waits across restarts and offline times. Beta: tried on two real servers and on a stand-in engine; not yet tried: attachments, Bridge Status, Unpair, a pairing with an app, a busy Bridge In, wss://, long runs. Known in 0.1.0: Unpair can be run with an Operate key, and on a strictly locked-down server; fixed in 0.1.1. Needs Node API 0.11.",
+  "family": "bridge",
+  "maintainer": {
+    "github": "modcron",
+    "name": "Modcron"
+  },
+  "level": "official",
+  "repository": "modcron/modcron-nodes-bridge",
+  "licence": "Apache-2.0",
+  "nodeTypes": [
+    "bridge-call",
+    "bridge-in",
+    "bridge-out",
+    "bridge-status"
+  ],
+  "serviceTypes": [
+    "bridge-pairing"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "published": "2026-12-13",
+      "notes": "First release (beta). Joins a Modcron server to another Modcron server, or to an app using Modcron Bridge for Java, by one paired, encrypted, reliable connection. Tried on two real servers (pairing, a send, a call answered through Bridge In's reply connector, a stopped listening server under Error, Drop and Wait) and on a stand-in engine with cut links and restarts; not yet tried on real servers: attachments, Bridge Status, Unpair, a pairing with an app, a busy Bridge In, wss://, long runs. Unpair can be run with an Operate key, and on a strictly locked-down server, in this release; until 0.1.1, give Operate keys only to people who may unpair a Bridge. Needs a server with Node API 0.11 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.11",
+          "min": "0.11",
+          "testedUpTo": "0.11",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.1.0/modcron-nodes-bridge-0.1.0.jar",
+          "sha256": "2272aa447b2acc1b4eb859ee7011884d4a7c0d66a31f554f658e82ec85fef78a",
+          "size": 215456
+        }
+      ],
+      "withdrawn": null
+    }
+  ]
+}

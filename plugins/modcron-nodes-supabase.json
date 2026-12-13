@@ -51,6 +51,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "v0.1.1",
+      "published": "2026-12-13",
+      "notes": "Reading the next page while the node already holds data no longer waits for working memory: it finds room at once, asks for less, or ends in words that say how much it holds. Rows are counted at 12 times their text on servers with Node API 0.8 or later (was 3 times). Help and README say where secrets are kept: in the server's encrypted secrets file. Needs Node API 0.7, as 0.1.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "supabase",
+        "supabase-storage"
+      ],
+      "serviceTypes": [
+        "supabase-project"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-supabase/releases/download/v0.1.1/modcron-nodes-supabase-0.1.1.jar",
+          "sha256": "f722ebcb39990ba0424b1f04bd8cf495f6bec47320dfa4122ab54874e33ab0ab",
+          "size": 136470
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

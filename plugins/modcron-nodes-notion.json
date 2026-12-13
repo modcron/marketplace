@@ -51,6 +51,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "v0.1.1",
+      "published": "2026-12-13",
+      "notes": "A query that holds pages never waits for room to read the next one: it finds room at once, asks for fewer results, or ends in words that say how much it holds. Pages are counted at 12 times their text on servers with Node API 0.8 or later, so a big result is refused in words before a 128 MB server runs short. Needs Node API 0.7, as 0.1.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "notion",
+        "notion-in"
+      ],
+      "serviceTypes": [
+        "notion-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-notion/releases/download/v0.1.1/modcron-nodes-notion-0.1.1.jar",
+          "sha256": "b84b41a451021db2f08881eb77e7e8cfc96e346aeaf73fbd9dfbcb8310f2429e",
+          "size": 150802
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
