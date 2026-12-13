@@ -485,7 +485,7 @@
       "version": "0.9.0",
       "tag": "v0.9.0",
       "published": "2026-12-13",
-      "notes": "The HTTP Response node is removed: answer a request through the reply connector of HTTP In. A flow that still has an HTTP Response node updates, the node is not started and the draft check says so as a warning, until it is replaced. HTTP In's Reply 'wait' is no longer offered. Sign and Encrypt: Generate key and Replace key need a key that may configure. Fixes in HTTP Request, JS Function, Zip and the refusal words of reservations; see the release notes. Needs Node API 0.11.",
+      "notes": "The HTTP Response node is removed: answer a request through the reply connector of HTTP In. Before updating, change every flow (running or draft) that uses HTTP Response: the update is refused, in words, while one does. On a server that gets this version with the image instead, the node is not started and the draft check warns. HTTP In's Reply 'wait' is no longer offered. Sign and Encrypt: Generate key and Replace key need a key that may configure. Fixes in HTTP Request, JS Function, Zip and the refusal words of reservations; see the release notes. Needs Node API 0.11.",
       "compat": {
         "nodeApi": {
           "builtFor": "0.11",
