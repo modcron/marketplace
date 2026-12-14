@@ -648,6 +648,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.10.0",
+      "tag": "v0.10.0",
+      "published": "2026-12-14",
+      "notes": "Sign and Encrypt: Generate key and Replace key need what changing a credential needs: a Configure key, or on a locked-down server a whole-server key. A refused growth of working memory in XML parse, YAML parse, CSV parse, File Read and Regex now says which setting asks for less. The help of 29 node types is rewritten in short paragraphs and headings. Needs Node API 0.13; servers on an older Node API keep 0.9.x.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.10.0/modcron-nodes-standard-0.10.0.jar",
+          "sha256": "e85b65c7ffd9a91f2503932591c6e4dc061f4b9cd8280ae9f460b8e4085cb884",
+          "size": 40043212
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

@@ -127,6 +127,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "published": "2026-12-14",
+      "notes": "Unpair needs what changing a credential needs: a Configure key, or on a locked-down server a whole-server key; a strictly locked-down server refuses it. Make pairing code still needs a Configure key. Beta, as 0.1.x. Needs Node API 0.13; servers on an older Node API keep 0.1.2.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.2.0/modcron-nodes-bridge-0.2.0.jar",
+          "sha256": "f636147f706e2e1e3f8d8d4a5ffa06b17909dec7696a1e17816492d8408bad83",
+          "size": 220049
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

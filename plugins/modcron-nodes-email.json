@@ -51,6 +51,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "modcron-nodes-email/v0.2.0",
+      "published": "2026-12-14",
+      "notes": "Added: a Test action on the Email account service (it checks the sending and the receiving side separately, without sending or changing anything), and service status: the account shows as not working when a sign-in is refused, the server cannot be reached or a certificate is not trusted; the next good connection clears it. Error and log words say \"(no encryption)\" instead of \"(none)\". Your accounts and flows keep working as they are. Needs Node API 0.13 (0.1.0 needed 0.7).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "email-in",
+        "email-send"
+      ],
+      "serviceTypes": [
+        "email-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-email/v0.2.0/modcron-nodes-email-0.2.0.jar",
+          "sha256": "70f0ba124e7e6eef899e4ed0abf9cd3406e22f3ac8d97649c01cdcbad2222315",
+          "size": 1010795
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

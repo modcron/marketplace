@@ -267,6 +267,53 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.0",
+      "tag": "v0.6.0",
+      "published": "2026-12-14",
+      "notes": "Added: a Test action on the Microsoft 365 account service (it asks who is signed in; it only reads), and service status: the service shows as not working when a sign-in is refused or needed again, Microsoft Graph or its sign-in address cannot be reached, or a certificate is not trusted; the next good answer clears it. Your services, sign-ins and flows keep working as they are. Needs Node API 0.13.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.6.0/modcron-nodes-microsoft-0.6.0.jar",
+          "sha256": "453d85077091d20357dd644953b8bb691041390ee047757d9e1febc14b24dd18",
+          "size": 215759
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

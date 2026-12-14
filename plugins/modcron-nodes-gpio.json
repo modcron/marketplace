@@ -109,6 +109,48 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.1",
+      "tag": "v0.2.1",
+      "published": "2026-12-14",
+      "notes": "Shift Out: the default bit rate is now 20000 Hz (it was 100000). A node that keeps the default gets the new one; a node that sets its own bit rate keeps it. On an 8-pixel APA102 strip on a Raspberry Pi 5 every frame arrived at 20000 and 40000 Hz, and some were lost from 60000 Hz up. Needs Node API 0.9, as 0.2.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.9",
+          "min": "0.9",
+          "testedUpTo": "0.9",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any",
+        "nativeAccess": true
+      },
+      "nodeTypes": [
+        "gpio-in",
+        "gpio-out",
+        "shift-out",
+        "i2c-read",
+        "i2c-write",
+        "pwm-out",
+        "spi-transfer"
+      ],
+      "serviceTypes": [
+        "gpio-chip",
+        "i2c-bus",
+        "spi-device"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-gpio/releases/download/v0.2.1/modcron-nodes-gpio-0.2.1.jar",
+          "sha256": "fbe779a71e809988cd515b79c4389e92164055cfed87d0e62be560c4ec01da76",
+          "size": 775131
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

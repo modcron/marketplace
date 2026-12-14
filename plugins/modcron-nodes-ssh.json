@@ -203,6 +203,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.0",
+      "tag": "v0.5.0",
+      "published": "2026-12-14",
+      "notes": "The key actions (Generate key, Replace key and Forget host key on SSH Command and SFTP; Rotate host key on SSH In and SFTP In) need what changing a credential needs: a Configure key, or on a locked-down server a whole-server key; a strictly locked-down server refuses them. Needs Node API 0.13; servers on an older Node API keep 0.4.x.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.5.0/modcron-nodes-ssh-0.5.0.jar",
+          "sha256": "639edd3250552c087a674de9cacd007eb0ca4856c268ab7030641d60a639e1be",
+          "size": 2580079
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
