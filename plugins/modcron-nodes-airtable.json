@@ -85,6 +85,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.2",
+      "tag": "v0.1.2",
+      "published": "2026-12-14",
+      "notes": "Every try of a call, the retries after a 429 or a server error too, takes the base's turn at the gate, so a burst with retries stays within Airtable's five requests a second per base. Needs Node API 0.7, as 0.1.1.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "airtable",
+        "airtable-in"
+      ],
+      "serviceTypes": [
+        "airtable-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-airtable/releases/download/v0.1.2/modcron-nodes-airtable-0.1.2.jar",
+          "sha256": "704dce4033af303d3676281bc0f11c43c130f6ed4de17f7166de08f4482eef4f",
+          "size": 135916
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

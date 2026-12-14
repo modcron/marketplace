@@ -91,6 +91,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.2",
+      "tag": "v0.1.2",
+      "published": "2026-12-14",
+      "notes": "Packaging only: the plugin jar now carries the licence and notice files, like the Bridge library's jars. No change to what the nodes do. Beta, as 0.1.1. Needs Node API 0.11.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.11",
+          "min": "0.11",
+          "testedUpTo": "0.11",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.1.2/modcron-nodes-bridge-0.1.2.jar",
+          "sha256": "b30d43b04015671327805c9eec6f9bd8a7ef474b7af3f934de6fbf2fc0885a7e",
+          "size": 219959
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

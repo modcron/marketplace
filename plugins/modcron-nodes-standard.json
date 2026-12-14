@@ -564,6 +564,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.9.1",
+      "tag": "v0.9.1",
+      "published": "2026-12-14",
+      "notes": "XML parse and YAML parse: on a small server, a large document is refused in words instead of stopping the server. JS Function asks for about the memory a returned message really takes, so a big list of records can be returned on a 128 MB server. A 1 MB YAML document of mostly non-Latin text or deeply nested maps may now be refused in words on a 128 MB server. Needs Node API 0.11, as 0.9.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.11",
+          "min": "0.11",
+          "testedUpTo": "0.11",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.9.1/modcron-nodes-standard-0.9.1.jar",
+          "sha256": "ed58cd16d7c1ab68e28cdaf9c594193e9836f2b7208396813cf9b950d41711bc",
+          "size": 40039800
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

@@ -130,6 +130,79 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.1",
+      "tag": "v0.3.1",
+      "published": "2026-12-14",
+      "notes": "Generate key, Replace key and Forget host key (SSH Command, SFTP) and Rotate host key (SSH In, SFTP In) need a key that may configure the namespace; a key that may only operate it is refused. Needs a server with Node API 0.11 or newer; servers on an older Node API keep 0.3.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.11",
+          "min": "0.11",
+          "testedUpTo": "0.11",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in",
+        "ssh-response"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.3.1/modcron-nodes-ssh-0.3.1.jar",
+          "sha256": "5e4aeb4c1be9adc6806d602335f09f1576203445e06ca0c8bc469a0dabf3b0da",
+          "size": 2585762
+        }
+      ],
+      "withdrawn": null
+    },
+    {
+      "version": "0.4.0",
+      "tag": "v0.4.0",
+      "published": "2026-12-14",
+      "notes": "The SSH Response node is removed: answer a command through the reply connector of SSH In. Updating on a running server is refused, in words, while any flow (running or draft) uses SSH Response, and the server keeps the version it has: change that flow first. On a server that gets this version with the image or the jar in the plugins folder, the node is not started and the draft check warns. Needs Node API 0.11.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.11",
+          "min": "0.11",
+          "testedUpTo": "0.11",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.4.0/modcron-nodes-ssh-0.4.0.jar",
+          "sha256": "3bb79dc4abf697b4b39568b638c9d8da24bb312639b342d8ed6e2c074bd96449",
+          "size": 2580025
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
