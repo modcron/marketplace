@@ -51,6 +51,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.2",
+      "tag": "modcron-nodes-postgresql/v0.1.2",
+      "published": "2026-12-14",
+      "notes": "A server that asks for SSPI sign-in is refused in words (it showed as 'no connection came free'). A failure with no message is never shown as 'null'. Help and README say where secrets are kept: in the server's encrypted secrets file. Needs Node API 0.7 or newer (0.1.1 was built for 0.5); servers on an older Node API keep 0.1.1.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "postgresql-listen",
+        "postgresql-query"
+      ],
+      "serviceTypes": [
+        "postgresql"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-postgresql/v0.1.2/modcron-nodes-postgresql-0.1.2.jar",
+          "sha256": "84ba78c0cdeea52d95f2b286fe2f4aae98f6ca986a19a658520da1fce08a24f1",
+          "size": 1566350
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
