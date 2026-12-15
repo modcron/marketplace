@@ -732,6 +732,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.11.0",
+      "tag": "v0.11.0",
+      "published": "2026-12-15",
+      "notes": "JS Function helps you write the script: a new one starts with a short script that works as it is, the Code field has an Insert menu of tested pieces of code, and a short reference sits next to the editor; the palette and canvas show 'JS Function' instead of 'JS f()'. The help of the network nodes, HTML Extract, Hash, Sign, Encrypt, Compress, Zip, Stream, Stream Buffer, CSV and five services is rewritten in short paragraphs; File Read and CSV say 'page'. Known issue: HTTP Request with stream output may lose the last lines already received if the far end drops the connection part-way. Flows and settings keep working. Needs Node API 0.13; servers on an older Node API keep 0.9.x.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.11.0/modcron-nodes-standard-0.11.0.jar",
+          "sha256": "c59610431f4a24034dd23f92a2527528d7943b6cd0592b11150722478d98b3a5",
+          "size": 40047333
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

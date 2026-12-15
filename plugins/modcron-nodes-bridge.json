@@ -163,6 +163,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.0",
+      "tag": "v0.3.0",
+      "published": "2026-12-15",
+      "notes": "Bridge In has a new setting, Arrival details, to see how a message came: None (the default) leaves the payload as sent; In $bridge adds a $bridge key {name, pairing, from, call, id, at} to an object payload; Wrapped puts the payload inside {name, pairing, from, call, id, at, payload}. Flows saved before keep None. Bridge Out and Bridge Call remove a top-level $bridge key before sending. Bridge In no longer warns that nothing is connected to its reply connector. A connecting pairing with no pairing code and no address yet shows 'Not paired yet' (state unpaired) instead of failing, and connects on its own within a few seconds once the code is set. Beta, as 0.2.x: not yet tried in the editor or against a real server with a flow saved by 0.2.0. Needs Node API 0.13 or later; servers on an older Node API keep 0.2.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.3.0/modcron-nodes-bridge-0.3.0.jar",
+          "sha256": "a90c5cfdecd60c125d482068280154154c03682d8c69ac37d0e4b5c078adb8f7",
+          "size": 226061
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
