@@ -239,6 +239,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.0",
+      "tag": "v0.6.0",
+      "published": "2026-12-15",
+      "notes": "SSH In has a new Interactive mode: connect with an ordinary SSH client, type a line, and the flow's answer is printed back followed by a prompt; each line is one message, one line at a time per session, with Greeting, Prompt and Idle limit settings, and a done message when a session ends. Put an Agent behind it to chat from a terminal. SSH In nodes saved before keep Commands mode and behave as before. Proven with library and OpenSSH clients on a 128 MB server with a stand-in model; not tried with Windows or PuTTY clients or with a real model. Needs Node API 0.13 or later; servers on an older Node API keep 0.4.x.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.6.0/modcron-nodes-ssh-0.6.0.jar",
+          "sha256": "d34e9fbec2fd40bd3d17dfb1f099818131296b7bd15e48b3b882354e75ccb4e8",
+          "size": 2605062
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

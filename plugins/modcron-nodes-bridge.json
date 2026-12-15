@@ -199,6 +199,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.4.0",
+      "tag": "v0.4.0",
+      "published": "2026-12-15",
+      "notes": "Used or expired pairing codes are said so in words, once. Unpair tells the other side, which unpairs too, and an unpaired connecting pairing stops dialling until a new pairing code is made on it or pasted into it. A new pairing code pasted into a running connecting pairing pairs again within seconds, without a restart. Bridge Ins added or removed while the pairing is up are seen by the other side within about two seconds. Built on Modcron Bridge for Java 0.2.0. Known issue: after an Unpair both sides say 'not paired: pair again with a new code' instead of who unpaired; a later release fixes the words. Beta, as 0.3.x. Needs Node API 0.13 or later; servers on an older Node API keep 0.2.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.4.0/modcron-nodes-bridge-0.4.0.jar",
+          "sha256": "e098e35aa357a630051b567ec45963fbdd72ddf50c5cc38f281b5886675a7fef",
+          "size": 239913
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

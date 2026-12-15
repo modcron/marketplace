@@ -53,6 +53,41 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "v0.1.1",
+      "published": "2026-12-15",
+      "notes": "Clearer words when the server can't reach the host's Bluetooth service: the error now says to create a host user with the container's user number in the group bluetooth, then restart Modcron; when the adapter is switched off the words also offer bluetoothctl power on, for systems without rfkill. Beta, as 0.1.0. Needs Node API 0.7 or later.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "ble-decode",
+        "ble-in",
+        "ble-presence"
+      ],
+      "serviceTypes": [
+        "bluetooth-adapter"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bluetooth/releases/download/v0.1.1/modcron-nodes-bluetooth-0.1.1.jar",
+          "sha256": "a26300cf3580e674bfd0022da3049b6872a984b10262d6626ab99f8032601cd0",
+          "size": 611861
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

@@ -816,6 +816,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.12.0",
+      "tag": "v0.12.0",
+      "published": "2026-12-15",
+      "notes": "Split has a setting 'Keep the original in each part' and HTML Extract (Split on) 'Keep the HTML in each part': off for new nodes, so a large split uses far less memory; saved nodes keep the old behaviour. Split, HTML Extract, Delay and JS Function now hand their messages on in a way that lets the server send them a few at a time as the flow behind has room. Sizes are written KB, MB and GB. JS Function: the time limit counts only the script's own run (starting the script engine and compiling no longer count), so the first messages after a deploy on a small machine no longer time out. Flows and settings keep working. Known issue: HTTP Request with a streamed answer may lose the last lines already received if the far end drops the connection part-way; the error says how many bytes were passed on. Needs Node API 0.14; servers on Node API 0.13 keep 0.11.x.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.14",
+          "min": "0.14",
+          "testedUpTo": "0.14",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.12.0/modcron-nodes-standard-0.12.0.jar",
+          "sha256": "2018a1196f6e76e8d228b874d3b0d3458871f32e93921873b94236276b155373",
+          "size": 40051127
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
