@@ -235,6 +235,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.4.1",
+      "tag": "v0.4.1",
+      "published": "2026-12-16",
+      "notes": "A fix release. An Unpair is now told to the other side every time (in 0.4.0 the other side sometimes heard only that the connection closed, kept its keys and dialled again, and both sides then said 'not paired'): the side that unpairs waits briefly, at most 2 seconds, for the other side to close. A side that unpaired goes on saying 'Unpaired here'. An Unpair whose keys the server will not remove yet still ends the pairing, and the answer says so. Built on Modcron Bridge for Java 0.2.1. Beta, as 0.4.0. Needs Node API 0.13 or later; servers on an older Node API keep 0.2.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.4.1/modcron-nodes-bridge-0.4.1.jar",
+          "sha256": "4c1e528aada4cd051d9bf5c6ce3066dbaa7ae6ae3a2fd44300309dea447de9eb",
+          "size": 243028
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
