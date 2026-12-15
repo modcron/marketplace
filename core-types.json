@@ -1,5 +1,5 @@
 {
-  "sequence": 7,
+  "sequence": 8,
   "nodeTypes": [
     "buffer",
     "control",
@@ -11,6 +11,9 @@
     "load-balancer",
     "manual",
     "native-function",
+    "node-activity",
+    "server-events",
+    "server-status",
     "store-changed",
     "store-delete",
     "store-find",
