@@ -119,6 +119,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.3",
+      "tag": "v0.1.3",
+      "published": "2026-12-16",
+      "notes": "Sizes are written in MB and KB (KB below 1 MB, exact bytes below 1 KB), never MiB: the Largest download label and help, its range check (1 to 50 MB), the refusal and warning words and the select help. The saved setting is unchanged, so flows keep their value. 1 MB is 1,048,576 bytes. A wording change only; built for Node API 0.7 as 0.1.2. The whole module's tests (64) ran on the wording change; not tried: a real Supabase project (the tests use a stand-in service).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "supabase",
+        "supabase-storage"
+      ],
+      "serviceTypes": [
+        "supabase-project"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-supabase/releases/download/v0.1.3/modcron-nodes-supabase-0.1.3.jar",
+          "sha256": "2569b246fcf4a1f17c4350579b701e9b442b998a95decd25ab0903878370e788",
+          "size": 137887
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

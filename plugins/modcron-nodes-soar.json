@@ -241,6 +241,49 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.4",
+      "tag": "v0.5.4",
+      "published": "2026-12-16",
+      "notes": "A SOAR Action read of more than 2 MB (it was 4 MB) is now refused in words: on a server with a 128 MB heap a read of 4 MB could not be read at all, even when it was alone; at 2 MB such a server can read and hold one. The refusal says how to ask for less: 'Ask for fewer: set a smaller limit in Parameters.' for a read with a limit (Bot messages), or 'SOAR offers no smaller page for this read.' for one without (the bot and group lists). Built on Node API 0.7.0, unchanged from 0.5.3. The whole module's tests (252) ran on the release commit; not tried: a real SOAR server (the tests use recorded answers and a stand-in SOAR).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.5.4/modcron-nodes-soar-0.5.4.jar",
+          "sha256": "3cab0a6dcccd9085418403f678f7331077f8d489ad2d53116eca884b2af5bc8f",
+          "size": 262686
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
