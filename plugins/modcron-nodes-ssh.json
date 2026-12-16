@@ -275,6 +275,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.1",
+      "tag": "v0.6.1",
+      "published": "2026-12-16",
+      "notes": "A sign-in that 0.6.0 let through can now be refused: when a security key's line in Allowed public keys says verify-required, the key must be verified by PIN or fingerprint, and each sign-in with a security key (sk-ssh-ed25519, sk-ecdsa) needs a touch on the key unless its line says no-touch-required; 0.6.0 ignored both options. A refusal names the option in the node log. The draft check names a key type the nodes don't take (such as ssh-dss). ssh without a command to an SSH In in Commands mode says how to give one, instead of 'shell request failed'. Help and README name the key types the nodes take, security keys included. Tested with stand-in keys made by the tests; real security-key hardware was not tried. Built for Node API 0.13 as 0.6.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.6.1/modcron-nodes-ssh-0.6.1.jar",
+          "sha256": "eb16e5c907fe9d0ed81ea5f1fc302e5f1829a3d900ad69bfefda6ff3a2a07b4e",
+          "size": 2614489
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

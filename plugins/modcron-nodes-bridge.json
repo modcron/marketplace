@@ -271,6 +271,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.4.2",
+      "tag": "v0.4.2",
+      "published": "2026-12-16",
+      "notes": "A Bridge Status node no longer misses a state while the server is busy. When the server could not take a state in (it holds as much as its memory allows, or the node is switched off or being deployed again), the state was lost and the node kept showing the old one until the next change; now the latest state is offered again every second until the node takes it, and the log says so once and once more when it gets through. The README says how to build the library first, since the plugin's tests use the library's stand-in Modcron. Built on Modcron Bridge for Java 0.2.1 and Node API 0.13.0. Not tried yet on a real server: a busy server refusing a state; the tests stand in for it. The plugin's whole test suite ran on the release commit.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.4.2/modcron-nodes-bridge-0.4.2.jar",
+          "sha256": "b3a25aa74d2e919b74b40bd2e6c32d0ca3dc449754c1e16f1ec0dcdf0aabdb8f",
+          "size": 245460
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

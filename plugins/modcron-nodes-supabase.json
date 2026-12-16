@@ -85,6 +85,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.2",
+      "tag": "v0.1.2",
+      "published": "2026-12-16",
+      "notes": "A download of known size is held once in memory, not twice: two 50 MB downloads at once no longer run a server with a 128 MB heap out of memory. An answer that ends before the length it announced is reported in words, never delivered as a half file. Tested against a stand-in Supabase service; a real Supabase project was not tried. Built for Node API 0.7 as 0.1.1.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "supabase",
+        "supabase-storage"
+      ],
+      "serviceTypes": [
+        "supabase-project"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-supabase/releases/download/v0.1.2/modcron-nodes-supabase-0.1.2.jar",
+          "sha256": "20edb3013af4e1bfd48da58a58d02f5ee4b9d3d917155995e506c2f25225e5d8",
+          "size": 137755
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

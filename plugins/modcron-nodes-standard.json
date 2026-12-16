@@ -984,6 +984,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.13.1",
+      "tag": "v0.13.1",
+      "published": "2026-12-16",
+      "notes": "Replaces 0.13.0, which was never listed; these notes cover both. Split, HTML Extract, Delay and JS Function send a large result on a few messages at a time, as the flow behind has room, instead of all at once: the rest waits for as long as the nodes behind keep handling messages; if they handle none for the result wait (server setting modcron.inboxes.result-wait, 30 seconds by default) the rest is not sent and the message leaves by the error output, saying how many of how many were sent; if the node is stopped or reset, or a deploy changes it, the wait ends at once in the same way. Each node's own Time limit field is now named for what it bounds (Script, Match, Answer, Lookup, Ping, Publish and Group wait time limit; field keys and saved flows unchanged). JS Function is in a new palette group, Code, with Native Function; saved flows unchanged. HTTP Request with stream output passes on every line that had reached the node when the far end ends the answer early, then the error, whose count says what was passed on. HTTP Request speaks HTTP/1.1 to plain http:// addresses (also in 0.12.1). Known issue: if the far end of an HTTP Request with stream output resets the connection, lines still on the way to the server can be lost; the count in the error stays true. The whole test suite ran against a server with Node API 0.16 before release. Needs Node API 0.16; servers on earlier Node API versions keep 0.12.x.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.16",
+          "min": "0.16",
+          "testedUpTo": "0.16",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.13.1/modcron-nodes-standard-0.13.1.jar",
+          "sha256": "c80cf2d019e0bc7e56750fd86465ee0f3febb38ed029c33312a13fd1249cdeb2",
+          "size": 40055520
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
