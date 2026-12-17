@@ -1068,6 +1068,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.13.3",
+      "tag": "v0.13.3",
+      "published": "2026-12-17",
+      "notes": "Replaces 0.13.1; everything in 0.13.1 is in it, and the File Watch node is fixed twice more. File Watch no longer loses a change that comes while the flow is backed up: the change waits and is sent in order, once, when the flow takes messages again; while it waits, the node's alarm says how many changes wait; at most 10,000 changes wait, and past that a change is dropped and the log and alarm say so. A stop no longer hangs behind a node that is not taking messages: stopping, redeploying or restarting with File Watch behind a node at its inbox limit (a Gate on hold) now ends at once. Changes still waiting at a clean stop are kept (at most 1,000 changes or 256 KB, oldest first) and sent first at the next start; the rest are dropped, and their count is written to the node's log at the stop only, so it cannot be read after a restart. A server that stops uncleanly (a crash, a kill) keeps none. Built for Node API 0.16, as 0.13.1. The whole module's tests ran on this release commit; not tried: a real power cut while changes wait; file systems other than Linux's.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.16",
+          "min": "0.16",
+          "testedUpTo": "0.16",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.13.3/modcron-nodes-standard-0.13.3.jar",
+          "sha256": "2fe7430bd75858f57a2bf065c210d4eb41a2b6c941a10651c9fb414514beee0e",
+          "size": 40065704
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

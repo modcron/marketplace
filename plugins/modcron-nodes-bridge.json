@@ -307,6 +307,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.0",
+      "tag": "v0.5.0",
+      "published": "2026-12-17",
+      "notes": "Needs a server with Node API 0.17 or later; a server with an older Node API stays on 0.4.2. A call into a Bridge In with nothing on its reply connector is refused at once and the caller is told so in words (before, the call was held until its time ran out and failed with 'no answer'); a plain send is taken in as before, and a redeploy that wires the reply connector takes effect from the next call. The four Bridge nodes are listed together under Bridge in the palette. The jar's manifest says which Modcron Bridge for Java version it carries. Built on Modcron Bridge for Java 0.2.1 and Node API 0.17.0. The whole suite ran on this release commit; tried on two real servers with Node API 0.17.0: the refused call, the answered call after a redeploy, and a held Bridge In with a stop under 6 seconds. Beta: attachments, Bridge Status, Unpair and a pairing with an app are not yet tried on real servers.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.17",
+          "min": "0.17",
+          "testedUpTo": "0.17",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.5.0/modcron-nodes-bridge-0.5.0.jar",
+          "sha256": "0ae458713cc1cee7b4d80c2ccc8ab6a4b908a0d34f37645f0b1d2f5cad8e91ca",
+          "size": 246402
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
