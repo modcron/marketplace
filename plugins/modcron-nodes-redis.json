@@ -51,6 +51,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "modcron-nodes-redis/v0.1.1",
+      "published": "2026-12-17",
+      "notes": "Redis In now says when the flow after it is backed up. When the server makes the node wait for room or refuses a notification, the node's alarm says so and one line goes to the node's log; when the notification is taken, the alarm clears and the log says how long it waited. Nothing is lost or sent twice: the node waits with the notification and the ones after it, in order, as before. A stop while a notification waits ends at once. Built for Node API 0.7, as 0.1.0. Each module's whole test suite ran on the commit before its version line; tried against a real local Redis server; not tried: managed cloud database services, and a wait of hours.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "redis-in",
+        "redis"
+      ],
+      "serviceTypes": [
+        "redis"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-redis/v0.1.1/modcron-nodes-redis-0.1.1.jar",
+          "sha256": "ad9dd4d195ebe710f1a026b2027480e1a39266c437bb43bb1ed7493d033e66ef",
+          "size": 87537
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

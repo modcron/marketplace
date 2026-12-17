@@ -85,6 +85,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.2",
+      "tag": "v0.1.2",
+      "published": "2026-12-17",
+      "notes": "An object read into an attachment, or in parts, is held once, not twice for a moment, so Largest object and Part size can be raised on a small server without the read itself ending it; a read that needs more memory than the server can give is refused in words. S3 In with Download on no longer holds a whole page of objects at once: it sends at most 100 objects per poll (in key order it used to send a whole listing at once while holding up to 100 objects uncounted). Sizes are written in MB and KB, never MiB; saved settings are unchanged. Built for Node API 0.7, as 0.1.1. The whole module's tests ran on the commit before the version line; tried on a server with a 128 MB heap against a local S3-compatible stand-in; not tried: the real Amazon S3 or other providers, and two reads at once of objects of about 39 MB or more on a 128 MB server.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "s3",
+        "s3-in"
+      ],
+      "serviceTypes": [
+        "s3-storage"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-s3/releases/download/v0.1.2/modcron-nodes-s3-0.1.2.jar",
+          "sha256": "4bb3763ce41ec6ad79bf14e9933ead7086bf6f5fb98b26f5aa6a7bb90b0bc0f3",
+          "size": 184061
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

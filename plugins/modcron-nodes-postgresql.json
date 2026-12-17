@@ -85,6 +85,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.3",
+      "tag": "modcron-nodes-postgresql/v0.1.3",
+      "published": "2026-12-17",
+      "notes": "PostgreSQL Listen now says when the flow after it is backed up. When the server makes the node wait for room or refuses a notification, the node's alarm says so and one line goes to the node's log; when the notification is taken, the alarm clears and the log says how long it waited. Nothing is lost or sent twice: the node waits with the notification and the ones after it, in order, as before. A stop while a notification waits ends at once. Built for Node API 0.7, as 0.1.2. Each module's whole test suite ran on the commit before its version line; tried against a real local PostgreSQL server; not tried: managed cloud database services, and a wait of hours.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "postgresql-listen",
+        "postgresql-query"
+      ],
+      "serviceTypes": [
+        "postgresql"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-postgresql/v0.1.3/modcron-nodes-postgresql-0.1.3.jar",
+          "sha256": "8a61f0dba09f8f25e4ce1264d43b779d133799e27ad9fe28e1570d37507d3885",
+          "size": 1568302
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

@@ -51,6 +51,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "modcron-nodes-mongodb/v0.1.1",
+      "published": "2026-12-17",
+      "notes": "MongoDB In now says when the flow after it is backed up. When the server makes the node wait for room or refuses a notification, the node's alarm says so and one line goes to the node's log; when the notification is taken, the alarm clears and the log says how long it waited. Nothing is lost or sent twice: the node waits with the notification and the ones after it, in order, as before. A stop while a notification waits ends at once. Built for Node API 0.9, as 0.1.0. Each module's whole test suite ran on the commit before its version line; tried against a real local MongoDB server; not tried: managed cloud database services, and a wait of hours.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.9",
+          "min": "0.9",
+          "testedUpTo": "0.9",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "mongodb-in",
+        "mongodb"
+      ],
+      "serviceTypes": [
+        "mongodb"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-mongodb/v0.1.1/modcron-nodes-mongodb-0.1.1.jar",
+          "sha256": "41becd5bb7e798324cb7b268707573f00b1197b4d2ce98dc6c1f8d89ec14e0dc",
+          "size": 3027572
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

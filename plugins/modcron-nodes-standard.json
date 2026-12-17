@@ -1152,6 +1152,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.14.0",
+      "tag": "v0.14.0",
+      "published": "2026-12-17",
+      "notes": "Needs Node API 0.17 or newer (servers before that keep 0.13.3). It follows 0.13.3 and adds only the palette groups: the standard nodes sit in groups by subject (Basics, Flow control, Code, Data, Files, Web, Network, Security, Stores and Modcron Server), shown within each group as inputs, processing nodes and outputs. The nodes whose job is to send a message somewhere else (File Write, WebSocket Out, MQTT Out, TCP Out, TCP Response, UDP Out) are in their group's outputs, though they also pass the message on. Saved flows are unchanged: only where a node is shown in the palette moves. Tests: the catalogue, facts and help tests on this commit against a server with the palette (65 tests); not tried: the palette with every plugin of the catalogue installed at once.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.17",
+          "min": "0.17",
+          "testedUpTo": "0.17",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.14.0/modcron-nodes-standard-0.14.0.jar",
+          "sha256": "3adb4943c3f6f4d5bf792cccc093130663f7a5429bbd4f7dc791ed778dda8f4b",
+          "size": 40065827
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
