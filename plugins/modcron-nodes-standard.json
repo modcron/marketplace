@@ -1320,6 +1320,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.16.0",
+      "tag": "v0.16.0",
+      "published": "2026-12-18",
+      "notes": "Needs Node API 0.19 or newer (servers before that keep 0.15.0). A secret can be used in any template field as {{secrets.name}}; its value is never shown (words, logs, node output and the HTTP capture show the secret's name). HTTP In and HTTP Stream In can require a caller key (off by default; an upgrade changes nothing): a request without a known key gets 401 before its body is read. A name and password in an HTTP Request URL are sent as Basic authorization. HTTP Request refuses a header with a character a header cannot carry, in words. DNS answers no longer depend on the server's shared background pool. JS Function: a script's own error reads plainly; its memory check no longer lets a stopped script that is slow to let go shield the scripts already running for long. File Watch tells how many waiting changes a stop could not keep. Run: the whole module's tests on the commit before the version line (2,108 tests, no failure, 6 skipped); not tried: secrets with a real outside service, a real outside caller behind callers need a key.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.16.0/modcron-nodes-standard-0.16.0.jar",
+          "sha256": "fd181d717bb5e6d1219fce2149514dfd1f48c2ccfd176655134a84e5b97a4026",
+          "size": 40103181
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

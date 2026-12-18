@@ -182,6 +182,47 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.4.1",
+      "tag": "v0.4.1",
+      "published": "2026-12-18",
+      "notes": "A patch: nothing a flow uses changes. The nodes sit in the palette group of their subject (AI). Saved flows are unchanged: only where a node is shown in the palette moves. Run: compile and the tests that pin the changes, on the commit before the version line (the release commit only sets the version); not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "agent",
+        "agent-tool",
+        "llm-completion",
+        "llm",
+        "tool-result",
+        "openai-realtime-speech",
+        "speech-to-text",
+        "text-to-speech"
+      ],
+      "serviceTypes": [
+        "llm-endpoint",
+        "llm-provider"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-llm/releases/download/v0.4.1/modcron-nodes-llm-0.4.1.jar",
+          "sha256": "494856a4eb5e46e8e7e468e91d18b7418f4e7f2b56f1894d8baf09b817c486ae",
+          "size": 435973
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

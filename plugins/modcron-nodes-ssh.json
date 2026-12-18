@@ -347,6 +347,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.3",
+      "tag": "v0.6.3",
+      "published": "2026-12-18",
+      "notes": "A patch: nothing a flow uses changes. The nodes sit in the palette group of their subject (SSH). Saved flows are unchanged: only where a node is shown in the palette moves. Run: compile and the tests that pin the changes, on the commit before the version line (the release commit only sets the version); not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.6.3/modcron-nodes-ssh-0.6.3.jar",
+          "sha256": "c9d1b58ef2debb99aa5afb65a346978891286158801e3aa963dedf56f564fcec",
+          "size": 2614020
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

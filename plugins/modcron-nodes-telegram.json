@@ -153,6 +153,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.1",
+      "tag": "modcron-nodes-telegram/v0.3.1",
+      "published": "2026-12-18",
+      "notes": "A patch: nothing a flow uses changes. The nodes sit in the palette group of their subject (Messaging). Saved flows are unchanged: only where a node is shown in the palette moves. Run: compile and the tests that pin the changes, on the commit before the version line (the release commit only sets the version); not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "telegram",
+        "telegram-in"
+      ],
+      "serviceTypes": [
+        "telegram-bot"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-telegram/v0.3.1/modcron-nodes-telegram-0.3.1.jar",
+          "sha256": "dbe5f6cb6751b57a4d3f09de775b1dbaefe75a59abb127e19fe7b581adda7d20",
+          "size": 137259
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

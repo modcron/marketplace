@@ -119,6 +119,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "published": "2026-12-18",
+      "notes": "Needs Node API 0.10 or newer. The nodes sit in the palette group Files. Before its service is set up, a node says calmly that it is not set up yet and what is missing, without Java class names. Run: compile and the tests that pin the changes, on the commit before the version line (the release commit only sets the version); not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "s3",
+        "s3-in"
+      ],
+      "serviceTypes": [
+        "s3-storage"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-s3/releases/download/v0.2.0/modcron-nodes-s3-0.2.0.jar",
+          "sha256": "181103b0233f711475c60334d11f30c836c1ecf3d2a2ef91db105b50b258e5f4",
+          "size": 185163
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

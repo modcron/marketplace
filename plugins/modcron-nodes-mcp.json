@@ -124,6 +124,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.1",
+      "tag": "v0.3.1",
+      "published": "2026-12-18",
+      "notes": "A patch: nothing a flow uses changes. The nodes sit in the palette group of their subject (AI). Saved flows are unchanged: only where a node is shown in the palette moves. Run: compile and the tests that pin the changes, on the commit before the version line (the release commit only sets the version); not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "mcp-call",
+        "mcp-error",
+        "mcp-tool"
+      ],
+      "serviceTypes": [
+        "mcp-endpoint",
+        "mcp-server"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-mcp/releases/download/v0.3.1/modcron-nodes-mcp-0.3.1.jar",
+          "sha256": "43b0dc6c0e501a739ec41ef8c062923662b09967fad922707442b106297fee1d",
+          "size": 181126
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

@@ -94,6 +94,43 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.1",
+      "tag": "v0.2.1",
+      "published": "2026-12-18",
+      "notes": "A patch: nothing a flow uses changes. The nodes sit in the palette group of their subject (Files). Saved flows are unchanged: only where a node is shown in the palette moves. Run: compile and the tests that pin the changes, on the commit before the version line (the release commit only sets the version); not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "ftp-delete-rename",
+        "ftp-get",
+        "ftp-in",
+        "ftp-list",
+        "ftp-put"
+      ],
+      "serviceTypes": [
+        "ftp-server"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ftp/releases/download/v0.2.1/modcron-nodes-ftp-0.2.1.jar",
+          "sha256": "af6b58514342542ce2b97e7d7e4101bdcdb60b02a2a98b0df3799311cf6c6cb1",
+          "size": 1069632
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
