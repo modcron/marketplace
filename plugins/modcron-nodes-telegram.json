@@ -119,6 +119,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.0",
+      "tag": "modcron-nodes-telegram/v0.3.0",
+      "published": "2026-12-18",
+      "notes": "Needs Node API 0.10 or newer. Before their service is set up, the nodes say so in words on the node (a calm status such as 'not set up yet' or 'not signed in yet') instead of an error that repeats, with no Java class names, and say where to look (open the service in Settings > Services). Saved flows and sign-ins are kept. A bot service without its token reads 'Telegram is not set up yet: the bot service needs its bot token'; Telegram In waits for the token and starts reading when the service has one, and no longer fails at start. The plugin's whole test suite ran on the commit before the version line, and tests that pin each new sentence; not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "telegram",
+        "telegram-in"
+      ],
+      "serviceTypes": [
+        "telegram-bot"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-telegram/v0.3.0/modcron-nodes-telegram-0.3.0.jar",
+          "sha256": "6a555dce268ca48b63b11ee75b30a916e02dbbece656028ea208fe2688e8859c",
+          "size": 137236
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

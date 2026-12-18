@@ -85,6 +85,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "published": "2026-12-18",
+      "notes": "Needs Node API 0.10 or newer. Before their service is set up, the nodes say so in words on the node (a calm status such as 'not set up yet' or 'not signed in yet') instead of an error that repeats, with no Java class names, and say where to look (open the service in Settings > Services). Saved flows and sign-ins are kept. 'Home Assistant is not set up yet: the service needs its access token'; the node waits for the token instead of trying again every few seconds. The plugin's whole test suite ran on the commit before the version line, and tests that pin each new sentence; not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "home-assistant",
+        "home-assistant-in"
+      ],
+      "serviceTypes": [
+        "home-assistant"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-homeassistant/releases/download/v0.2.0/modcron-nodes-homeassistant-0.2.0.jar",
+          "sha256": "2ed162e917d975a12560f5e6c2243669fcae6775a3b5846458c947b8f0ac4789",
+          "size": 152455
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

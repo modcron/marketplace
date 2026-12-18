@@ -51,6 +51,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "modcron-nodes-slack/v0.2.0",
+      "published": "2026-12-18",
+      "notes": "Needs Node API 0.10 or newer. Before their service is set up, the nodes say so in words on the node (a calm status such as 'not set up yet' or 'not signed in yet') instead of an error that repeats, with no Java class names, and say where to look (open the service in Settings > Services). Saved flows and sign-ins are kept. A bot service without its token reads 'Slack is not set up yet: the bot service needs its Bot User OAuth Token', and the node log says where to find it; Slack In without the app's Signing Secret says so, and its log adds that until then it refuses requests. The plugin's whole test suite ran on the commit before the version line, and tests that pin each new sentence; not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "slack-in",
+        "slack-send"
+      ],
+      "serviceTypes": [
+        "slack-bot"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-slack/v0.2.0/modcron-nodes-slack-0.2.0.jar",
+          "sha256": "608d6e3267b20f07de2f444678abb1be6ec38756c7f5e6a043584bbb8887a55a",
+          "size": 131183
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

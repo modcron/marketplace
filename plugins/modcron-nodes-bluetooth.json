@@ -88,6 +88,41 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.2",
+      "tag": "v0.1.2",
+      "published": "2026-12-18",
+      "notes": "The words in the node log read plainly (no contractions), and no Java class names. The plugin's whole test suite ran on the commit before the version line, and tests that pin each new sentence; not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "ble-decode",
+        "ble-in",
+        "ble-presence"
+      ],
+      "serviceTypes": [
+        "bluetooth-adapter"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bluetooth/releases/download/v0.1.2/modcron-nodes-bluetooth-0.1.2.jar",
+          "sha256": "f05f52e3de32ede62e52662eab520a39a2f0db6dfdd5cf8c1efcfb2130ed0c46",
+          "size": 612694
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

@@ -314,6 +314,53 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.1",
+      "tag": "v0.6.1",
+      "published": "2026-12-18",
+      "notes": "Before their service is set up, the nodes say so in words on the node (a calm status such as 'not set up yet' or 'not signed in yet') instead of an error that repeats, with no Java class names, and say where to look (open the service in Settings > Services). Saved flows and sign-ins are kept. A service not signed in yet says so on the node, and where to sign in (open the service in Settings > Services, button Sign in). The plugin's whole test suite ran on the commit before the version line, and tests that pin each new sentence; not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.6.1/modcron-nodes-microsoft-0.6.1.jar",
+          "sha256": "991e73389358175dff64cd358b3f0efc158e78464a60c4494161fdef2bc2e743",
+          "size": 214703
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

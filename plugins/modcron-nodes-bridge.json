@@ -343,6 +343,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.1",
+      "tag": "v0.5.1",
+      "published": "2026-12-18",
+      "notes": "A fix release on Node API 0.17.0. A connection whose handshake ends just as its pairing stops is now closed by Bridge itself too, not only by the server. A renamed server is called by its new name on the other side from its next connection, with no restart. When the other side has never connected, Bridge Out and Bridge Call say 'the other side is offline', not 'the other side (the other side) is offline'. The tests now cover a call and a send into a Bridge In whose next node's inbox is full: both are held and each is taken once there is room. Built on Modcron Bridge for Java 0.2.1. The full build, with its tests, ran on exactly this commit before release. Not tried yet on a real server: a renamed server, and a redeploy while a connection is mid-handshake.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.17",
+          "min": "0.17",
+          "testedUpTo": "0.17",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.5.1/modcron-nodes-bridge-0.5.1.jar",
+          "sha256": "3123a0fa3e5668775e7de190c1fe41cc6ec32eb53065c49f55e026f474c487a0",
+          "size": 246681
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

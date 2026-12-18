@@ -53,6 +53,41 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "modcron-nodes-push/v0.2.0",
+      "published": "2026-12-18",
+      "notes": "Needs Node API 0.10 or newer. Before their service is set up, the nodes say so in words on the node (a calm status such as 'not set up yet' or 'not signed in yet') instead of an error that repeats, with no Java class names, and say where to look (open the service in Settings > Services). Saved flows and sign-ins are kept. 'Pushover is not set up yet: the service needs its App token' (Gotify and ntfy in the same form). The plugin's whole test suite ran on the commit before the version line, and tests that pin each new sentence; not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "push"
+      ],
+      "serviceTypes": [
+        "gotify-server",
+        "ntfy-server",
+        "pushover-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-push/v0.2.0/modcron-nodes-push-0.2.0.jar",
+          "sha256": "eba1ed1d080ba0527c4f24bddfa2491b2658a21723d113f3ecf976a7a99d9a49",
+          "size": 127676
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

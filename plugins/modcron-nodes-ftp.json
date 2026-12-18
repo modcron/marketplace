@@ -57,6 +57,43 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "published": "2026-12-18",
+      "notes": "Needs Node API 0.10 or newer. Before their service is set up, the nodes say so in words on the node (a calm status such as 'not set up yet' or 'not signed in yet') instead of an error that repeats, with no Java class names, and say where to look (open the service in Settings > Services). Saved flows and sign-ins are kept. The words name 'the FTP server' and its address, without Java class names. The plugin's whole test suite ran on the commit before the version line, and tests that pin each new sentence; not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "ftp-delete-rename",
+        "ftp-get",
+        "ftp-in",
+        "ftp-list",
+        "ftp-put"
+      ],
+      "serviceTypes": [
+        "ftp-server"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ftp/releases/download/v0.2.0/modcron-nodes-ftp-0.2.0.jar",
+          "sha256": "a1605c00fc6bb765ab7cfe6bd8b07a61a2a3a737fc8ddfc449995fda912ede51",
+          "size": 1069721
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

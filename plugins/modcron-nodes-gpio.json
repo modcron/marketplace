@@ -151,6 +151,48 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.2",
+      "tag": "v0.2.2",
+      "published": "2026-12-18",
+      "notes": "When the server has not allowed GPIO access yet, the node says so and how: add modcron-nodes-gpio to the setting modcron.plugins.native-access, then restart the server. No Java class names. The plugin's whole test suite ran on the commit before the version line, and tests that pin each new sentence; not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.9",
+          "min": "0.9",
+          "testedUpTo": "0.9",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any",
+        "nativeAccess": true
+      },
+      "nodeTypes": [
+        "gpio-in",
+        "gpio-out",
+        "shift-out",
+        "i2c-read",
+        "i2c-write",
+        "pwm-out",
+        "spi-transfer"
+      ],
+      "serviceTypes": [
+        "gpio-chip",
+        "i2c-bus",
+        "spi-device"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-gpio/releases/download/v0.2.2/modcron-nodes-gpio-0.2.2.jar",
+          "sha256": "3cebc54863e9223e371b7cbaf816b1c6156f679465b5a0236b44cd4dc843c602",
+          "size": 775066
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

@@ -237,6 +237,48 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.3",
+      "tag": "v0.5.3",
+      "published": "2026-12-18",
+      "notes": "Before their service is set up, the nodes say so in words on the node (a calm status such as 'not set up yet' or 'not signed in yet') instead of an error that repeats, with no Java class names, and say where to look (open the service in Settings > Services). Saved flows and sign-ins are kept. A service not signed in yet says so on the node, and where to sign in (open the service in Settings > Services, button Sign in). The plugin's whole test suite ran on the commit before the version line, and tests that pin each new sentence; not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "google-calendar",
+        "google-calendar-in",
+        "google-contacts",
+        "google-drive",
+        "google-drive-in",
+        "gmail",
+        "gmail-in",
+        "google-api-request",
+        "google-sheets",
+        "google-tasks"
+      ],
+      "serviceTypes": [
+        "google-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.5.3/modcron-nodes-google-0.5.3.jar",
+          "sha256": "3c39a944d581fddbb23a682fe46415cff26c06d74c3c7de3a39f8256d5a5b2e8",
+          "size": 184152
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

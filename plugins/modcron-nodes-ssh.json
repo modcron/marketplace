@@ -311,6 +311,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.2",
+      "tag": "v0.6.2",
+      "published": "2026-12-18",
+      "notes": "Before their service is set up, the nodes say so in words on the node (a calm status such as 'not set up yet' or 'not signed in yet') instead of an error that repeats, with no Java class names, and say where to look (open the service in Settings > Services). Saved flows and sign-ins are kept. Words for a connection not set up yet, without Java class names. The plugin's whole test suite ran on the commit before the version line, and tests that pin each new sentence; not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.6.2/modcron-nodes-ssh-0.6.2.jar",
+          "sha256": "c9eec5735c5caccaac54df56f4e4ebad8c050fe9c52c1cc81610707c0a0ba6b1",
+          "size": 2614018
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

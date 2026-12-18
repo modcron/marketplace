@@ -85,6 +85,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.0",
+      "tag": "modcron-nodes-email/v0.3.0",
+      "published": "2026-12-18",
+      "notes": "Before their service is set up, the nodes say so in words on the node (a calm status such as 'not set up yet' or 'not signed in yet') instead of an error that repeats, with no Java class names, and say where to look (open the service in Settings > Services). Saved flows and sign-ins are kept. An account without an IMAP server, used by Mail In, says 'the account needs an IMAP server (for Mail In)'. The plugin's whole test suite ran on the commit before the version line, and tests that pin each new sentence; not tried: a real server with this plugin and real accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "email-in",
+        "email-send"
+      ],
+      "serviceTypes": [
+        "email-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-email/v0.3.0/modcron-nodes-email-0.3.0.jar",
+          "sha256": "2f03642367429e1f2931e159b9403ef0226e61129f1ad3d13e562adca4366201",
+          "size": 1013330
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

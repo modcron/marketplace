@@ -1236,6 +1236,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.15.0",
+      "tag": "v0.15.0",
+      "published": "2026-12-18",
+      "notes": "Needs Node API 0.18 or newer (servers before that keep 0.14.0). JS Function can read the variables of its node's namespace as vars (read-only; set in Settings > Variables); Template and HTTP Request accept {{vars.name}} in their fields. JS Function stops a script that keeps taking the server's memory, whatever its time limit: when the server's memory runs short (more than 87% still in use after the server has freed what it can; 85% on a server that uses G1), the scripts running then that took a fifth of the server's memory or more since they started are stopped, with their messages going to the error output in words; the node takes the next message as usual. Not caught yet, as the help says: a script that keeps pushing plain numbers onto one array; a script that keeps growing while other work already holds 60% or more of the memory; several scripts that keep growing at the same time on a small server at a raised time limit; there the server can still run out of memory, and keeping the time limit at its default (1 second) avoids them. Help for Split, HTML Extract, Delay and JS Function says how long the rest of a large result waits. Not tried: the memory check on a Raspberry Pi.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.18",
+          "min": "0.18",
+          "testedUpTo": "0.18",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.15.0/modcron-nodes-standard-0.15.0.jar",
+          "sha256": "6b3ac56cde653c361a4d444c4309c9ae1f8a82f0d53c63d0a3f9594a1f11c6d2",
+          "size": 40076819
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
