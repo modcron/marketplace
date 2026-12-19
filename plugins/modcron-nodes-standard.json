@@ -1404,6 +1404,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.17.0",
+      "tag": "v0.17.0",
+      "published": "2026-12-19",
+      "notes": "Needs Node API 0.19 or newer, as 0.16.0. JS Function: when one step of an array, a typed array or an ArrayBuffer would need more working memory than the server can give the script now, the script is ended with a RangeError in words and the node takes the next message as usual; before, such a step could end a small server. The bound follows the server's memory, there is no fixed size, and arrays and buffers that fit are not affected. Still not caught, and named in the JS Function's help: a script that builds one huge text, a script that keeps many medium-sized buffers, and ArrayBuffer.prototype.transfer to a much larger size. Callers need a key, clearer words: a key longer than 256 characters is answered 401 with a sentence that says so; a store of caller keys that cannot be read, and no store chosen, are shown in the node's status and alarm and callers are refused (503) in words. Contains two modified GraalJS classes (UPL-1.0), see NOTICE. Run: the whole module's tests (2,128 tests, no failure, 6 skipped) on the same code before it was rebased onto two test-only commits (the release commit only sets the version), and a check on a real 128 MB server: the unchanged JS Function ended the server for a very large array of numbers, a typed array of 120 MB, an ArrayBuffer of 100 MB, growth by doubling, fill and concat, and this release ended the script in words and served the next message; with two large buffers at once, one of them can be refused in words. Not tried: a real server with a large number of scripts of every shape at once.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.17.0/modcron-nodes-standard-0.17.0.jar",
+          "sha256": "075a20bb52112cc392940ce3db4e37b81452cf3e639375a3bc711db92c39e9af",
+          "size": 40107070
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
