@@ -379,6 +379,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.0",
+      "tag": "v0.6.0",
+      "published": "2026-12-19",
+      "notes": "Needs Node API 0.17 or newer, as 0.5.x did. A large attachment no longer stops a small server: an attachment arriving over a bridge was held in memory up to three times and counted once, and on a server with 128 MB a 25 MB attachment could stop it (every earlier version); now it is held once, counted, and handed to the flow as it is, and a message that finds no room waits or is refused in words. The largest message a pairing takes, when left empty, now follows what all the inboxes of the server can hold together (64 MB only where nothing is counted), and the other side is told, so it refuses a larger message before sending it; a pairing where it is set keeps its value, including one saved with 64. A message that finds no room no longer stops the server: it waits until there is room, so a call can run out of time. A call that is not taken (no room, or refused for now) and then given up by its caller no longer leaves its name answered busy until the next connection. Built on Modcron Bridge for Java 0.2.1 and Node API 0.17.0. Run: the plugin's whole test suite on the code of this release before its last three commits (two test changes and the version line), and a check on a real server with 128 MB (an app on the bridge library, with TLS terminated by nginx): a 25 MB call after a 10 MB one, which stopped the server 10 times in 10 with 0.5.1, was refused in words 10 of 10 with the largest message left empty and the server stayed up 10 of 10 with it set to 64; a call left until its time ran out no longer held its name, 3 of 3; with the release jar, two 25 MB calls at once, 10 times, left the server up each time. Not tried: a real server with many pairings at once.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.17",
+          "min": "0.17",
+          "testedUpTo": "0.17",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.6.0/modcron-nodes-bridge-0.6.0.jar",
+          "sha256": "ef3e08a122dd85991f42ccf7c8ceb8210b6789d589d6ba45103e224cffff52f1",
+          "size": 253394
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
