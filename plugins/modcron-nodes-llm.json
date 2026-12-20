@@ -223,6 +223,47 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.0",
+      "tag": "v0.5.0",
+      "published": "2026-12-20",
+      "notes": "Needs Node API 0.10 or newer, as 0.4.x. Speech to Text: a new field, Words to get right, for names, product names and technical terms the transcript should get right, one per line (it may use {{path}}). Where the provider's API has a list for this, the words are sent as that list: OpenAI's gpt-transcribe (keywords), ElevenLabs (keyterms), Mistral (context_bias); for other OpenAI models, Groq and other compatible servers they are added to the prompt, and for Gemini to the instruction. Words a provider's documentation says it rejects (too long, too many, characters it does not take) are refused in words before anything is sent; an empty field changes nothing. Speech to Text with gpt-transcribe now sends the language as languages, as OpenAI's documentation asks for that model; other models keep language. The provider requests were built from each provider's published documentation and checked against stand-ins in tests, not against the real services. Run: the plugin's tests (233, and the 3 of the limit run: no failure) on the code of this release (the release commit only sets the version). Not tried: any of the providers' real services.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "agent",
+        "agent-tool",
+        "llm-completion",
+        "llm",
+        "tool-result",
+        "openai-realtime-speech",
+        "speech-to-text",
+        "text-to-speech"
+      ],
+      "serviceTypes": [
+        "llm-endpoint",
+        "llm-provider"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-llm/releases/download/v0.5.0/modcron-nodes-llm-0.5.0.jar",
+          "sha256": "0219fd348d87529826f2b62f74bd679a250541c63dbf9a59cb941e520a74d00e",
+          "size": 441839
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

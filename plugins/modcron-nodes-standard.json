@@ -1488,6 +1488,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.17.1",
+      "tag": "v0.17.1",
+      "published": "2026-12-20",
+      "notes": "Needs Node API 0.19 or newer, as 0.17.0. MQTT In: a large message no longer ends the server or gets lost. Before it reads a message of QoS 1 or 2, MQTT In takes room for it from the server's memory for its connections; a message too large for that room is not read and not acknowledged, the connection is closed and made again with a growing wait, and the node's log and status say so once, with the message's size and topic. Before, such a message was read whole: from about 10 MB on a 128 MB server it was acknowledged and then dropped, and from about 20 MB it ended the server. With Keep messages while away on, a message too large for the server no longer ends it at every start: it is refused in words each time and the server stays up; to let the messages that follow it through, remove that client's session at the broker (or connect once with the same client id and a clean session). QoS 0 messages are read as before: one of about 16 to 18 MB or more can still end a 128 MB server. JS Function: the code that stops a script for memory is loaded when the node starts, so stopping a script no longer has to load it while the server is nearly out of memory. Limits are shown in MB and KB (the stored values are unchanged); some messages are written without contractions. Contains two modified GraalJS classes (UPL-1.0) and three modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE. Run: the whole module's tests (2,148, no failure, 6 skipped) on the code of this release (the release commit only sets the version); on a real 128 MB server (server 0.3.214, a local stand-in broker), on the code before its last three commits: a 30 MB message of QoS 1, one node and two at once, refused in words 3 of 3 with the server up each time; with a kept session, three restarts with the server up each time (before: it ended 3 of 3); 5 MB of QoS 1 and 15 MB of QoS 0 delivered 3 of 3; the last three commits are covered by the module's tests and a small-heap test run on the final code.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.17.1/modcron-nodes-standard-0.17.1.jar",
+          "sha256": "b370355b4b6d97566add6542d27e822175ccb4698f2427ff7c8576e975a90662",
+          "size": 40120601
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
