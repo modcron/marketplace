@@ -327,6 +327,49 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.6",
+      "tag": "v0.5.6",
+      "published": "2026-12-20",
+      "notes": "SOAR Bot's downloaded files are read into reserved working memory and attached without a copy. When there is no room for a file, the node says so in words. A patch release; the Node API minimum is unchanged. Run: the whole module's tests on an earlier state of this change (279 run, none failed); the code and its tests compile on the release commit; not tried: a real SOAR server (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.5.6/modcron-nodes-soar-0.5.6.jar",
+          "sha256": "1550f9e5483830583fadd3963f7f265cfdfe30051e1fff5d7083e368e3fedb58",
+          "size": 269479
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

@@ -219,6 +219,45 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.3",
+      "tag": "v0.5.3",
+      "published": "2026-12-20",
+      "notes": "WhatsApp Message downloads and GOWA Request's answer as an attachment are read into reserved working memory and attached without a copy. A file that does not fit in the working memory the server can give now is refused in words, not read. Only a message's first file waits for room; a later file of the same message is refused at once. A patch release; the Node API minimum is unchanged. Run: the whole module's tests on an earlier state of this change (139 run, none failed); the code and its tests compile on the release commit; not tried: a real GOWA server (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "gowa-request",
+        "whatsapp-chats",
+        "whatsapp-groups",
+        "whatsapp-in",
+        "whatsapp-message",
+        "whatsapp-send",
+        "whatsapp-users"
+      ],
+      "serviceTypes": [
+        "gowa"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-gowa/releases/download/v0.5.3/modcron-nodes-gowa-0.5.3.jar",
+          "sha256": "fb4809ac8c1b50c6c29c807e86ff112b3696a0938b419077cba77880bd861dd2",
+          "size": 115554
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

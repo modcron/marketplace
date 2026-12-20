@@ -408,6 +408,53 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.3",
+      "tag": "v0.6.3",
+      "published": "2026-12-20",
+      "notes": "OneDrive/SharePoint file downloads and Outlook mail attachments are read into reserved working memory and attached without a copy. When there is no room, the node says so in words; a later attachment of the same message is refused at once instead of waiting. A patch release; the Node API minimum is unchanged. Run: the whole module's tests on an earlier state of this change (244 run, none failed); the code and its tests compile on the release commit; not tried: real Microsoft 365 accounts (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.6.3/modcron-nodes-microsoft-0.6.3.jar",
+          "sha256": "566c03e0102de4c1d54cbf27ea34412a6865117ac68227c5915de90a5b404c24",
+          "size": 226464
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
