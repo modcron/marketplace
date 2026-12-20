@@ -370,6 +370,49 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.7",
+      "tag": "v0.5.7",
+      "published": "2026-12-21",
+      "notes": "The seven earlier nodes (SOAR Bot, SOAR Bot In, SOAR Messages, SOAR Message In, SOAR Datatable, SOAR Datatable In, SOAR Request) now have their own palette group, SOAR (earlier API), below SOAR; flows are unchanged, and their help says earlier API. A patch release; the Node API minimum is unchanged. Run: the whole module's tests on the code before the version line (281 run, none failed); not tried: a real SOAR server (the tests use stand-ins).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.5.7/modcron-nodes-soar-0.5.7.jar",
+          "sha256": "e20cb296ee39746255db76178a390635e0f967529ba80bf830ea1a97b6b7a4a8",
+          "size": 269537
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

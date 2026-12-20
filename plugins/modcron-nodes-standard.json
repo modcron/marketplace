@@ -1656,6 +1656,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.17.3",
+      "tag": "v0.17.3",
+      "published": "2026-12-21",
+      "notes": "Needs Node API 0.19 or newer, as 0.17.2. Large JSON bodies (HTTP In, HTTP Stream In, WebSocket In, MQTT In) are refused in words instead of stopping the server: the value built from a JSON body is counted from its text against the server's working memory before it is built; a body too large for it is refused (HTTP 503 with Retry-After; WebSocket close 1013 or the busy reply); an MQTT payload at QoS 0 whose value does not fit is dropped with the node's words and an alarm, at QoS 1 and 2 one that could fit later waits at the broker. MQTT In connected over WebSocket (ws:// or wss://) now passes each WebSocket frame on in pieces instead of reading the whole frame into memory first, so a message too large for the server is refused in words, as over a plain connection, instead of the server running out of memory. Contains two modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE. Known: in MQTT In a JSON payload made of one very long text (around 80 MB at 512 MB, up to the parser's limit of 100 million characters) can still stop the server because the parser's working copies of that text are not counted (set Payload as to text); a JS Function script that keeps several big arrays and buffers alive can still stop the server, also at 512 MB. Run: the whole module's tests on the code before the version line: 2,252 run, none failed, 2 skipped; not run: the whole module's tests on the release commit itself.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.17.3/modcron-nodes-standard-0.17.3.jar",
+          "sha256": "6461760b7628aca0fb0aa729895767ccb49111256a47f76df3bade2c876bce20",
+          "size": 40142103
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
