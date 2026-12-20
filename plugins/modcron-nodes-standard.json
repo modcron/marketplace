@@ -1572,6 +1572,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.17.2",
+      "tag": "v0.17.2",
+      "published": "2026-12-20",
+      "notes": "Needs Node API 0.19 or newer, as 0.17.1. MQTT In: before it reads a message of QoS 0, it takes room for it from the server's working memory, and it holds a received message once instead of several times. While other nodes hold that memory, a QoS 0 message waits for it up to 15 seconds, and the messages that follow it on this connection wait with it. A QoS 0 message too large for what the server can give now is not read: the node says its size, its topic and why, instead of the server stopping. A QoS 0 payload read as JSON is not counted against working memory, as before; QoS 1 and 2 are unchanged. XML and YAML written out as an attachment, TCP Request's answer kept as bytes and Stream Buffer's pieces sent on as attachments take their room from the working memory before they are held and are attached without a second copy; with no room the node says so in words. The help's figures for servers with little memory now follow a server that has run a while. Time limits are said with the right number (1 second, not 1 seconds). Contains two modified GraalJS classes (UPL-1.0) and six modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE. Known: a JS Function script that keeps several big arrays and buffers alive can still stop the server, also at 512 MB; a QoS 0 payload that MQTT In reads as JSON is not counted against working memory and can still stop the server, also with 512 MB of heap (a 30 MB payload of many small records was enough); set Payload as to text for such messages and parse it in a later node. Run: the whole module's tests on the release code before its last change (four test names renamed) and before the version line: 2,209 run, none failed, 6 skipped; not run: the whole module's tests on the release commit itself.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.17.2/modcron-nodes-standard-0.17.2.jar",
+          "sha256": "23e86c84907d579191779b9a04536bcd6be72353ab034e853b3047ae67678bd5",
+          "size": 40133152
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
