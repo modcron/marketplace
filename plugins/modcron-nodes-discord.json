@@ -55,6 +55,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "modcron-nodes-discord/v0.1.1",
+      "published": "2026-12-21",
+      "notes": "Needs Node API 0.7 or newer, as 0.1.0. Discord In: when the node cannot check requests because its service key is not usable, a caller is now answered 503 with \"This endpoint is not set up.\" only. The answer no longer includes the service's name or what is wrong with its key; that stays in the node's alarm and log. Run: the whole Discord module's tests (62 run, none failed) on the code of the fix, with the plugin kit as 0.1.0 carried it; not run: the module's tests on the release commit itself; not tried against the real Discord.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "discord",
+        "discord-in"
+      ],
+      "serviceTypes": [
+        "discord-app",
+        "discord-bot",
+        "discord-webhook"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-discord/v0.1.1/modcron-nodes-discord-0.1.1.jar",
+          "sha256": "e453210b43f09486d2a3133e9e0ccebe94eef3ec078698f07013effd3f2aa457",
+          "size": 141926
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
