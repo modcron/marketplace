@@ -1908,6 +1908,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.17.6",
+      "tag": "v0.17.6",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.19 or newer, as 0.17.5. A message too large for the server: on a server that tells nodes when a message can never be taken (one larger than all the flow's inboxes may hold), HTTP In and HTTP Stream In answer such a request 413 (code can-never-fit, no Retry-After) instead of 503 try again later; WebSocket In closes such a message with 1013 and a reason that says it can never fit; MQTT In drops such a message with an alarm that counts the dropped messages and names the topic, and an error in the node's log with the topic and size, and with without loss (QoS 1 and 2) it is acknowledged once and dropped, so the broker no longer offers it again and the messages after it arrive. A message that only finds no room for now is offered again, as before. The caller is never told the server's sizes or settings. On servers that do not tell nodes this, the nodes behave as in 0.17.5. Contains two modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE. Known: in MQTT In a JSON payload made of one very long text (around 80 MB at 512 MB, up to the parser's limit of 100 million characters) can still stop the server because the parser's working copies of that text are not counted (set Payload as to text); a JS Function script that keeps several big arrays and buffers alive can still stop the server, also at 512 MB. Run: the whole module's tests on the code of the fix (2,306 run, none failed, 6 skipped, with the Node API at 0.21.0 on the test path); not run: the whole module's tests on the release commit itself.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.17.6/modcron-nodes-standard-0.17.6.jar",
+          "sha256": "4039d1cf37b5d12a915c8c8ce6205a52d3d287569081f54957f5023df73fc8fb",
+          "size": 40146930
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
