@@ -413,6 +413,50 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.0",
+      "tag": "v0.6.0",
+      "published": "2026-12-21",
+      "notes": "Needs Node API 0.7 or newer, as 0.5.7. New node SOAR Group In: a trigger that sends one message into the flow for each message posted in the chosen SOAR groups, or in every group, from SOAR's event stream. It needs SOAR 1.4.13 or later; in SOAR, in Settings \u203a Modcron, switch on Group messages (events) for the integration; the first deploy starts from now, not from history. All SOAR Group In nodes on one service share one connection to SOAR, and each saves where it stopped reading after every message the flow took, so a restart or a deploy misses nothing and sends nothing twice. Posts made through the integration and SOAR's own messages are left out unless switched on. SOAR Bot (integration) is now shown under that name in the palette, so it is no longer confused with the earlier SOAR Bot. Run: the whole module's tests on the code before the version line (336 run, none failed); checked against answers recorded from a real SOAR 1.4.13; not run against a live SOAR by us.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-group-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.6.0/modcron-nodes-soar-0.6.0.jar",
+          "sha256": "a7d337104431949dc982c1564119fadc02a6deb0ee2df01bafff5ab675911d5e",
+          "size": 308783
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
