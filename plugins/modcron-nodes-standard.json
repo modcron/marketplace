@@ -1824,6 +1824,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.17.5",
+      "tag": "v0.17.5",
+      "published": "2026-12-21",
+      "notes": "Needs Node API 0.19 or newer, as 0.17.4. HTTP Stream In: when the server has no room for a request (no room for another stream, or a whole-body request it cannot take now), the caller is answered 503 with Retry-After: 5 and the node's own sentence, \"The server has no room for this request now; try again later.\" The answer no longer includes the server's sizes, setting names or any other reason; the full reason is written to the node's log. Contains two modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE. Known: in MQTT In a JSON payload made of one very long text (around 80 MB at 512 MB, up to the parser's limit of 100 million characters) can still stop the server because the parser's working copies of that text are not counted (set Payload as to text); a JS Function script that keeps several big arrays and buffers alive can still stop the server, also at 512 MB. Run: the whole module's tests on the code before the version line (2,275 run, none failed, 6 skipped); not run: the whole module's tests on the release commit itself.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.17.5/modcron-nodes-standard-0.17.5.jar",
+          "sha256": "7a8531424771f127e94734f63a7ed2c613d5dbb6cf0482cfe477367302c87310",
+          "size": 40144088
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
