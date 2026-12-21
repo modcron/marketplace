@@ -457,6 +457,52 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.7.0",
+      "tag": "v0.7.0",
+      "published": "2026-12-21",
+      "notes": "Needs Node API 0.7 or newer, as 0.6.0. Two new nodes. SOAR Datatable In (integration): a trigger that sends one message into the flow for each change to the records of a SOAR datatable, or, with a view chosen, for each record that enters the view, leaves it or changes while in it. SOAR Datatable (integration): lists tables, reads a table's fields and views, queries records, reads one record, inserts up to 500 records at once, updates, deletes (to SOAR's trash) and restores; it calls only the addresses SOAR lists for this integration. Both need SOAR 1.4.13 or later; in SOAR, in Settings \u203a Modcron, switch on Datatable changes (events) for the integration. The shared connection for a node on every table depends on SOAR listing tables-wildcard, not on a version. Checked against answers recorded from a real SOAR; not run against a live SOAR by us, and tables-wildcard is checked only against a recorded answer. Run: the whole module's tests on the code before the version line (399 run, none failed); not tried: a live SOAR server.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-group-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-datatable",
+        "soar-integration-datatable-in",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.7.0/modcron-nodes-soar-0.7.0.jar",
+          "sha256": "c784bb5c97156054f013cf87a41f73f7246a0177ad74784b7cc33f0bd71874a7",
+          "size": 339587
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
