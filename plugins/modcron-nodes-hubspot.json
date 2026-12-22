@@ -100,6 +100,45 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.2",
+      "tag": "v0.1.2",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.7 or newer, as 0.1.1. Rebuilt on the newer plugin kit. A JSON answer from the service is now counted by the memory its parsed value really takes, before it is built; an answer the server has no room for is refused in words, and the server no longer stops with an out-of-memory error. There is no longer a fixed 10 MB limit on an answer: an answer the server has room for is read, whatever its size.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "hubspot-associate",
+        "hubspot-create",
+        "hubspot-delete",
+        "hubspot-get",
+        "hubspot-in",
+        "hubspot-search",
+        "hubspot-update"
+      ],
+      "serviceTypes": [
+        "hubspot-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-hubspot/releases/download/v0.1.2/modcron-nodes-hubspot-0.1.2.jar",
+          "sha256": "90940693b49fbe8e90ad170f206ae6830a460b735c91589326999229a648f564",
+          "size": 197976
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

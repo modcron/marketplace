@@ -119,6 +119,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.3",
+      "tag": "v0.1.3",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.7 or newer, as 0.1.2. Rebuilt on the newer plugin kit. A JSON answer from the service is now counted by the memory its parsed value really takes, before it is built; an answer the server has no room for is refused in words, and the server no longer stops with an out-of-memory error. There is no longer a fixed 10 MB limit on an answer: an answer the server has room for is read, whatever its size. A record too large to read now gives one error in words, with the advice to ask for fewer fields; it no longer quotes a fixed limit.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "airtable",
+        "airtable-in"
+      ],
+      "serviceTypes": [
+        "airtable-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-airtable/releases/download/v0.1.3/modcron-nodes-airtable-0.1.3.jar",
+          "sha256": "86f817c36bee3f14a83ed0eb6b1a4f85d82f1e498220bd3005b20123339597a7",
+          "size": 154315
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

@@ -85,6 +85,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.2",
+      "tag": "v0.1.2",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.7 or newer, as 0.1.1. Rebuilt on the newer plugin kit. A JSON answer from the service is now counted by the memory its parsed value really takes, before it is built; an answer the server has no room for is refused in words, and the server no longer stops with an out-of-memory error. There is no longer a fixed 10 MB limit on an answer: an answer the server has room for is read, whatever its size. A page too large to read now gives one error in words, with the advice to use a database with fewer or shorter properties; it no longer quotes a fixed limit.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "notion",
+        "notion-in"
+      ],
+      "serviceTypes": [
+        "notion-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-notion/releases/download/v0.1.2/modcron-nodes-notion-0.1.2.jar",
+          "sha256": "ae8f52bccc934d20119b05012f09f63d5f7ded97c1c8970d116958af0317710c",
+          "size": 169115
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
