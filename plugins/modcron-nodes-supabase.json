@@ -153,6 +153,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.4",
+      "tag": "v0.1.4",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.7 or newer, as 0.1.3. Rebuilt on the newer plugin kit. A JSON answer from the service is now counted by the memory its parsed value really takes, before it is built; an answer the server has no room for is refused in words, and the server no longer stops with an out-of-memory error. There is no longer a fixed 10 MB limit on an answer: an answer the server has room for is read, whatever its size. When a single row is too large to read, the error now says so and suggests asking for fewer columns; it no longer quotes a fixed answer limit. Run: the whole module's tests (66 run, none failed) on the code before the version line, with the plugin kit as this jar carries it; not run: the module's tests on the release commit itself; not tried against a real Supabase.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "supabase",
+        "supabase-storage"
+      ],
+      "serviceTypes": [
+        "supabase-project"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-supabase/releases/download/v0.1.4/modcron-nodes-supabase-0.1.4.jar",
+          "sha256": "6d63edef6071376eaab0d5f4b12b296d77181a4736ddf2bc9468bd41c531c965",
+          "size": 154955
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

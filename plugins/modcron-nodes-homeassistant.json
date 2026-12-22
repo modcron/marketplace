@@ -153,6 +153,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.2",
+      "tag": "v0.2.2",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.10 or newer, as 0.2.1. Rebuilt on the newer plugin kit. A JSON answer from the service is now counted by the memory its parsed value really takes, before it is built; an answer the server has no room for is refused in words, and the server no longer stops with an out-of-memory error. There is no longer a fixed 10 MB limit on an answer: an answer the server has room for is read, whatever its size. The help for Domains and the README no longer quote a 10 MB answer limit or figures for a small server. Run: the whole module's tests (66 run, none failed) on the code before the version line, with the plugin kit as this jar carries it; not run: the module's tests on the release commit itself; not tried against a real Home Assistant.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "home-assistant",
+        "home-assistant-in"
+      ],
+      "serviceTypes": [
+        "home-assistant"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-homeassistant/releases/download/v0.2.2/modcron-nodes-homeassistant-0.2.2.jar",
+          "sha256": "f0d314ceeb8085be5d826b510e59a6144bde9c95fe1a0dad7f7e804286f6cd23",
+          "size": 168510
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
