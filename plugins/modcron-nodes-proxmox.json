@@ -57,6 +57,43 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "v0.1.1",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.7 or newer, as 0.1.0. Rebuilt on the newer plugin kit. A JSON answer from the service is now counted by the memory its parsed value really takes, before it is built; an answer the server has no room for is refused in words, and the server no longer stops with an out-of-memory error. There is no longer a fixed 10 MB limit on an answer: an answer the server has room for is read, whatever its size. Largest answer still limits what one call reads. Words: sizes in the labels, help and refusals are said in MB (the field Largest answer says MB, not MiB; saved flows keep their setting); the token secret's help and the README say the secret is kept in the server's encrypted secrets file. Run: the whole module's tests (83 run, none failed) on the code of the release, with the plugin kit as this jar carries it, and the two test classes added since run on their own; not run: the module's tests on the release commit itself; not tried against a real Proxmox.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "proxmox-call",
+        "proxmox-list",
+        "proxmox-power",
+        "proxmox-snapshot",
+        "proxmox-status"
+      ],
+      "serviceTypes": [
+        "proxmox-server"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-proxmox/releases/download/v0.1.1/modcron-nodes-proxmox-0.1.1.jar",
+          "sha256": "5c282429aad06c11a0499714411c271189f0f42c178c697ff9e06d8f040589dd",
+          "size": 179571
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
