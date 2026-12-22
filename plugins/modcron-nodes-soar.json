@@ -550,6 +550,53 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.8.1",
+      "tag": "v0.8.1",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.7 or newer, as 0.8.0. SOAR Group In, SOAR Datatable In (integration) and SOAR Bot In (integration) now start listening at once: a node added while other SOAR event nodes on the same service were already listening could wait up to about 30 seconds before it started, and messages posted in that time did not reach it; now a new node starts listening within about a second, and the nodes of one deploy share that start. Each of these nodes shows Starting\u2026 until it listens and Listening after; messages posted after it shows Listening reach it. When SOAR answers that it gets too many requests, the node asks again after the time SOAR names, without an alarm. Nodes that were already listening keep their place exactly: nothing is lost or sent twice when another node starts. Checked against answers recorded from a real SOAR and against a stand-in SOAR server; not run against a live SOAR by us.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-group-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-bot-in",
+        "soar-integration-datatable",
+        "soar-integration-datatable-in",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.8.1/modcron-nodes-soar-0.8.1.jar",
+          "sha256": "e833cc2cc1a0af7967e0a75392e9153e47b56e06edcc9a07aed218b2c0075340",
+          "size": 369385
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
