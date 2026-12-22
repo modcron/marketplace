@@ -415,6 +415,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.7.0",
+      "tag": "v0.7.0",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.17 or newer, as 0.6.0; the same pairings keep working (a pairing made on 0.6.0 stays paired). Bridge In counts a message's JSON before it reads it: a list of many small records takes many times its text once it is read. When a message can never be taken, the other side is told so, in words, and gives it up; until now such a message could stop a server with little memory, and the other side then sent it again to the next server. When there is no room now, the other side is told so and sends the message again later. A message the flow can never take is told it is too large as well. When the flow does not take a message, the other side is told in the plugin's own words, which name no sizes of the server; the server's own words go to the server's log. Fixes: a stop or a redeploy no longer hangs when a call is withdrawn while its connection is closing; a connecting pairing whose connection has gone silent connects again at once, instead of after up to 2 seconds; just after a connection opens, a send no longer fails for a name the other side took on while offline; messages to one name that are refused for no room now wait together, with a wait that doubles between tries. Built on Modcron Bridge for Java 0.3.1. Known: on a 512 MB server, JSON of small records of about 8.75 MB is answered no room now every time, so the other side keeps it and tries again until it gives up after 24 hours; on core 0.3.240, JSON of small records of 8 to 8.5 MB on a 512 MB server is refused in words, but the server's working memory can come close to full for a moment while it is refused; on a server before core 0.3.240 (it lacks the engine's change for messages that can never fit), JSON of small records of about 8.5 MB can stop a server with 512 MB of memory, as it did with 0.6.0. Run: the whole suite on the release commit (147 run, none failed); on a real server with 512 MB of memory, events of 4 to 16 MB of small records sent by an app through Bridge In, on this release and on 0.6.0.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.17",
+          "min": "0.17",
+          "testedUpTo": "0.17",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.7.0/modcron-nodes-bridge-0.7.0.jar",
+          "sha256": "4017695200cb3e099c37093f59df961fc63cabd0d747b322e31ca84a2ce06601",
+          "size": 278145
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
