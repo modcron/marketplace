@@ -2076,6 +2076,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.18.1",
+      "tag": "v0.18.1",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.19 or newer, as 0.18.0. HTTP In, HTTP Stream In and WebSocket In: when a node had waited for working memory and then gave the server's refusal on, a message the server can never take was answered as try again later (503, or a WebSocket close with try later) on servers that tell nodes so; it is now answered as too large (413 can-never-fit, or the WebSocket close that says it can never fit), as without the wait. Words: the MQTT In help for QoS 0 now says a message the flow has no room for is dropped; the JS Function memory watch help states which cases it does not catch, without suggesting a change to come; when a node waited for working memory and gave up, its words now say the wait in seconds in full; the README file paragraph speaks of the node, not of the build. Contains two modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.18.1/modcron-nodes-standard-0.18.1.jar",
+          "sha256": "85b87bfb0656a5c1bd8c44d7065bbb555d93c7b0d05438f206a559eaa9c21c10",
+          "size": 40159901
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
