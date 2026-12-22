@@ -1992,6 +1992,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.18.0",
+      "tag": "v0.18.0",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.19 or newer, as 0.17.6. After this update, a JS Function script that holds more than 8 MB in big arrays and buffers while it handles a message fails in words. This applies to every JS Function node, new and existing; with several workers, each message counts on its own. If a script needs more, raise Big arrays and buffers (MB) in the node; 0 means no limit beyond what the server can give. Simple scripts (text, small objects) never come near it. With the node's limit raised, a script alone on the server may keep more big arrays and buffers than the server's working memory holds, as far as the heap has room; two scripts that each keep large arrays at the same time share the server's working memory and together may be refused in words even with a raised setting. JS Function: big arrays and buffers (1 MB or more each) a script makes now stay counted until the script returns, as one reservation for the whole message (a growing array's old copy too); a script that keeps several of them gets an error in words when there is no room, instead of the server stopping with an out-of-memory error; new setting Big arrays and buffers (MB), default 8 MB. MQTT In, HTTP In, HTTP Stream In and WebSocket In now also count, before the value is built, the memory the parser needs to read one very long text in a JSON body; such a body is taken when the server has room and refused in words when it has not. MQTT In now reads a large JSON payload straight from its bytes, so it needs less memory than before; on a 512 MB server a payload of one text of about 80 MB, which stopped earlier versions with an out-of-memory error, is delivered in tests, 3 tries out of 3. Contains two modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE. Known: two scripts that each keep large arrays at the same time may be refused in words, where 0.17 let both run; one very large text made in one step, and ArrayBuffer.prototype.transfer making a buffer larger, are not counted and can still stop the server. Run: the whole module's tests on the code of this release (2,356 run, 1 failed (a test for a server with less than the supported 512 MB), 6 skipped, with Node API 0.21.0 on the test path); the MQTT In long-text change as a whole module on its own head (2,326 run, 1 failed (the same kind of test), 6 skipped); not run: the module's tests on the release commit itself.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.18.0/modcron-nodes-standard-0.18.0.jar",
+          "sha256": "2c8ecd63ed4da6e64850476844a8791f76e6df26244d649d5db3829c513951e1",
+          "size": 40159276
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
