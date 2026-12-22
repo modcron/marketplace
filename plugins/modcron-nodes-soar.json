@@ -503,6 +503,53 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.8.0",
+      "tag": "v0.8.0",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.7 or newer, as 0.7.0. New node SOAR Bot In (integration): a trigger for an address in SOAR. Give the node an address (such as ticket-intake) and an optional description; any SOAR bot allowed to message it can then send to that address with its usual message tool, and each message comes into the flow with the bot's name, the text and any attachments. It needs SOAR 1.4.14 or later, with Messages to its addresses (events) switched on for this integration in Settings > Modcron in SOAR. The node registers its address in SOAR when it starts, if this integration may manage its addresses (Manage its addresses); if not, a SOAR admin can add the address in Settings > Modcron and the node uses it. Modcron never deactivates an address. Two nodes on one server cannot use the same address: the second shows an alarm naming the first. Each node saves where it stopped reading after every message the flow took, so a restart or a deploy misses nothing and sends nothing twice, within SOAR's replay window (7 days by default). SOAR Bot (integration) has a new field Answer as: with an address of this integration, the answer goes back into the same conversation under that address, and Sender is not needed; an address that is not this integration's, or is deactivated, is refused in words and nothing is sent. SOAR Group In and SOAR Datatable In (integration): when SOAR has one kind of event switched off for this integration, only the nodes for that kind wait and show their alarm; the nodes for the other kinds on the same service keep receiving. Checked against answers recorded from a real SOAR; reading the address list without Manage its addresses (SOAR 1.4.15) is checked only against a made-up answer; not run against a live SOAR by us. Run: the whole module's tests on the code before the version line (479 run, none failed); not run: the module's tests on the release commit itself.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-group-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-bot-in",
+        "soar-integration-datatable",
+        "soar-integration-datatable-in",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.8.0/modcron-nodes-soar-0.8.0.jar",
+          "sha256": "a4617e214ff9d5ed0aa30f10845900e1a65a9547edf2dd1ed5a2a76d2003752f",
+          "size": 367171
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
