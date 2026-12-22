@@ -451,6 +451,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.7.1",
+      "tag": "v0.7.1",
+      "published": "2026-12-22",
+      "notes": "Needs Node API 0.17 or newer, as 0.7.0; the same pairings keep working. An attachment the server can never take is now given up as too large, in about a second: the sender is told it will never be taken. Until now the sender was told there was no room now, and kept sending it again until it gave up after 24 hours. This can happen when a pairing takes messages larger than the usual 16 MB. Bridge In also uses much less working memory while it counts a large message's JSON before it reads it; the figures it counts are the same as in 0.7.0. Run: the whole module's tests on the release commit with the plugin's own Node API (159 run, none failed) and with Node API 0.21.0 (159 run, none failed, 6 skipped); on a real server with 512 MB of memory, a 500 MB attachment sent by an app through Bridge In, on this release and on 0.7.0 in turn, and attachments of 10 and 60 MB; not tried between two real machines beyond that.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.17",
+          "min": "0.17",
+          "testedUpTo": "0.17",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.7.1/modcron-nodes-bridge-0.7.1.jar",
+          "sha256": "c0209e5fba89e6c012b1d51b7d0d6786a1573a097d07d17242bb2d3f7cb81be5",
+          "size": 279454
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
