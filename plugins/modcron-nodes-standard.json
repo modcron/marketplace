@@ -2160,6 +2160,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.18.2",
+      "tag": "v0.18.2",
+      "published": "2026-12-25",
+      "notes": "Needs Node API 0.19 or newer, as 0.18.1. MQTT In: a message the node does not read, because the server's connections memory has no room, no longer stalls a kept session or comes back twice. The acknowledgements already queued go out before the connection closes; a message waits at most 10 seconds, and at most half the keepalive, for room its own connection holds; the alarm stays until the next message is taken; the advice in the node log follows why there was no room. The large-block tests of JS Function now run two scripts on one server. Contains two modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.18.2/modcron-nodes-standard-0.18.2.jar",
+          "sha256": "8112c69de3b5d853e94c88fc573cd7313a0fa941aafab0a810598b503055c551",
+          "size": 40164350
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
