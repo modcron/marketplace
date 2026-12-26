@@ -85,6 +85,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.2",
+      "tag": "modcron-nodes-mongodb/v0.1.2",
+      "published": "2026-12-26",
+      "notes": "Built for Node API 0.9, as 0.1.1. Sizes in the nodes' help and messages are written as MB and KB; the limits are the same. Tried as an update in place from 0.1.1 with a restart; not tried: a real operation against a MongoDB server.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.9",
+          "min": "0.9",
+          "testedUpTo": "0.9",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "mongodb-in",
+        "mongodb"
+      ],
+      "serviceTypes": [
+        "mongodb"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-mongodb/v0.1.2/modcron-nodes-mongodb-0.1.2.jar",
+          "sha256": "69addff6a45a6b7d361776f6bad294a0a17d188843cc400de8ae87ac861773a7",
+          "size": 3027566
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
