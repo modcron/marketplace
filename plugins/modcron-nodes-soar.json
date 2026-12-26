@@ -597,6 +597,53 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.8.2",
+      "tag": "v0.8.2",
+      "published": "2026-12-26",
+      "notes": "Needs Node API 0.7 or newer, as 0.8.1. The nodes work as in 0.8.1: the program code in the jar is the same. The README now says \"a server with little memory\" instead of naming a size. Tried as an update in place from 0.8.1 with a restart; not tried: a call to SOAR.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-group-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-bot-in",
+        "soar-integration-datatable",
+        "soar-integration-datatable-in",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.8.2/modcron-nodes-soar-0.8.2.jar",
+          "sha256": "15122659116d26ecb6f75f355934bd569a1936d47c55175f395910c69553deb5",
+          "size": 369386
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }

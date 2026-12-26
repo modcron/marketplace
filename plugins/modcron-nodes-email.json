@@ -153,6 +153,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.2",
+      "tag": "modcron-nodes-email/v0.3.2",
+      "published": "2026-12-26",
+      "notes": "Built for Node API 0.13, as 0.3.1. When an account has no server set for the job, Mail In and Send Email now name the account: \"Email is not set up yet: the account 'x' needs an IMAP server (for Mail In).\" (SMTP for Send Email). Sizes in the nodes' help and messages are written as MB and KB; the limits are the same. Tried as an update in place from 0.3.1 with a restart; not tried: sending or receiving a real email.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "email-in",
+        "email-send"
+      ],
+      "serviceTypes": [
+        "email-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-email/v0.3.2/modcron-nodes-email-0.3.2.jar",
+          "sha256": "8d8a7dafa3da8b00fd77a99c42bccb973521b105211efe88468d12cde3caffae",
+          "size": 1013469
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
