@@ -2244,6 +2244,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.18.3",
+      "tag": "v0.18.3",
+      "published": "2026-12-26",
+      "notes": "Needs Node API 0.19 or newer, as 0.18.2. HTTP In, HTTP Stream In, WebSocket In, TCP In, UDP In, File Watch and MQTT In: a message that can never fit this server and was not taken now gets its own log line, not the line that says the flow is backed up. MQTT In: a broker connection cut while messages were being handed over no longer stops the node from connecting again; a message is acknowledged only while the node is connected, and a message the broker sends again on the same connection before it was acknowledged is handed over once. JS Function: typed arrays and ArrayBuffers of about 0.5 MB or more now count against Big arrays and buffers (MB), and a block the server cannot give waits while the server frees what it can, then is refused in words; a script that holds more than 8 MB of such arrays at once now ends in words that name the setting, where it ran before: raise the setting if the script needs more. Contains three modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.18.3/modcron-nodes-standard-0.18.3.jar",
+          "sha256": "244099dfed439c5977edb0c4ddd50fb5453f656db43c8b35595992e167b0d834",
+          "size": 40172196
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
