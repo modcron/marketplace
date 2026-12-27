@@ -2328,6 +2328,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.18.4",
+      "tag": "v0.18.4",
+      "published": "2026-12-27",
+      "notes": "Needs Node API 0.19 or newer, as 0.18.3. MQTT In with Keep messages while away: a subscription that the broker answers too late no longer makes the node crash and take a message twice, the node connects again instead; a message that the broker sends again on the same connection right after it was acknowledged is acknowledged again and not handed to the flow a second time (shown in tests); a message that waits for room is read once room is given back; a JSON payload that can never be built is acknowledged and dropped with an alarm, so it no longer blocks the connection. MQTT In and MQTT Out: the help for QoS 2 no longer says exactly once. Contains three modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.18.4/modcron-nodes-standard-0.18.4.jar",
+          "sha256": "1304cfd3162280ede5b990468f7c3223e17a76b4b08f239740ba35ff7e7fd765",
+          "size": 40173707
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
