@@ -487,6 +487,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.7.2",
+      "tag": "v0.7.2",
+      "published": "2026-12-28",
+      "notes": "Needs Node API 0.17 or newer, as 0.7.1; the same pairings keep working. A message that is refused because one of its attachments does not match its sha256 no longer ends the connection when the message has a later attachment. The description of Bridge Status now names all four states. Built on Modcron Bridge for Java 0.3.2 and Node API 0.17.0. Run: the plugin's whole test suite on the released code with its own Node API (165 run, none failed) and with Node API 0.21.0 and 0.24.0 (165 run, none failed, 6 skipped each); installed over 0.7.1 on a running server and restarted, on the images of Modcron 0.3.264 and Modcron 0.3.272; and between two real machines with the app on library 0.3.2: pairing, 1,000 messages each way and 20 calls, on both images, none lost and none twice.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.17",
+          "min": "0.17",
+          "testedUpTo": "0.17",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.7.2/modcron-nodes-bridge-0.7.2.jar",
+          "sha256": "8b4535727c0b92b7258c1638f3034c585fc5d21cfdc038af8eb4744bff3fa236",
+          "size": 280371
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
