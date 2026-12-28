@@ -2412,6 +2412,90 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.18.5",
+      "tag": "v0.18.5",
+      "published": "2026-12-28",
+      "notes": "Needs Node API 0.19 or newer, as 0.18.4. MQTT In: a message that arrives while the last node on its broker connection stops is no longer acknowledged and lost without a word (shown in tests); an answer from the broker that cannot be read in place of its answer to the subscription is treated as a lost connection, so the node connects again and no longer crashes (shown in tests); the count in the alarm for dropped messages now goes up at every drop. Unused parameters were removed from the code of some nodes; see the release notes. Contains three modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.19",
+          "min": "0.19",
+          "testedUpTo": "0.19",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.18.5/modcron-nodes-standard-0.18.5.jar",
+          "sha256": "c48abf294c63132605d13ac3d4b1b8ba6a622c1e6bda0c04e30e7373aaafa26c",
+          "size": 40175570
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
