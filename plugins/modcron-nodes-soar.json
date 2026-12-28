@@ -644,6 +644,53 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.8.3",
+      "tag": "v0.8.3",
+      "published": "2026-12-28",
+      "notes": "Needs Node API 0.7 or newer, as 0.8.2. SOAR Group In has a new payload field, senderDisplayName, beside sender, and SOAR Datatable In (integration) has a new field, byDisplayName, beside by. Each holds the name to show for a person or a bot, the name at the time the event was fetched. The fields are null until your SOAR server sends the names (a SOAR that sends them lists the feature display-names in its capabilities), and also for a sender or a change that has no person or bot SOAR knows, for example an integration. sender, by and all other payload fields are as before, so your flows work unchanged. A small clean-up in the plugin's code removes parameters that nothing used; the nodes behave as before. Checked against answers recorded from a SOAR test server and against a stand-in SOAR server; not run against a live SOAR by us. Run: the plugin's whole test suite on the released code (562 run, none failed); tried as an update in place from 0.8.2, from the catalogue, with a restart, on the images of Modcron 0.3.264 and Modcron 0.3.272 (8 of 8 checks passed on each).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-group-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-bot-in",
+        "soar-integration-datatable",
+        "soar-integration-datatable-in",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.8.3/modcron-nodes-soar-0.8.3.jar",
+          "sha256": "9d1531b6dbae837c20b0a69111266eb7a8c9123d5bba2b7b4b3aa5cbf9747635",
+          "size": 370477
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
