@@ -221,6 +221,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.4",
+      "tag": "modcron-nodes-email/v0.3.4",
+      "published": "2026-12-29",
+      "notes": "Mail In keeps its alarm and keeps trying when a mail server, or a proxy in front of it, accepts a connection and closes it at once; before, it lost its alarm after less than a minute and was Hard failed after 8 to 9 minutes. After you update: reset each Mail In that is Hard failed, because the update does not start it again. Needs Node API 0.13 or newer, as Email 0.3.3 did. Run: the Email plugin's 128 tests and 3 checks of the built jar (none failed); not run: a real mail server or a real proxy.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "email-in",
+        "email-send"
+      ],
+      "serviceTypes": [
+        "email-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-email/v0.3.4/modcron-nodes-email-0.3.4.jar",
+          "sha256": "7cb56a3bded9d861f572f46c5bc2bb673794a568622a3f7667cbc6c37f322d74",
+          "size": 1033029
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
