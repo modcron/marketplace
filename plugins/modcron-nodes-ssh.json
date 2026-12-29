@@ -383,6 +383,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.4",
+      "tag": "v0.6.4",
+      "published": "2026-12-29",
+      "notes": "Needs Node API 0.13 or newer, as 0.6.3. SFTP: a value from the message can no longer lead out of the folder that a path setting names. With /srv/in/{{payload.name}} in Path or To, a read of ../../src.txt gave the flow the file /src.txt, a delete removed it, ../.. listed the folder /, ../x.txt was written or moved to /srv, and the node reported success. Now the node refuses a value that brings a .. into the path, or that, after other text, starts the path again from another place (a drive such as C:/, or //host): the message goes to the error output and nothing is sent to the server. A .. typed in the setting itself still works, and a setting that begins with the value still lets the message name any place. Check before you update: a flow that relies on a .. from the message stops working, and there is no setting to turn the check off. Run: the plugin's whole test suite, on the code just before the version number was set (257 tests and 1 check of the jar, none failed), and read, list, write, rename, new folder and delete beside 0.6.3 on Modcron 0.3.272 with a test SFTP server; tried as an update in place from 0.6.3, from the jar, with a restart, on the images of Modcron 0.3.264 and Modcron 0.3.272 (24 of 24 checks passed on each); not tried: other SFTP servers.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.6.4/modcron-nodes-ssh-0.6.4.jar",
+          "sha256": "a9ac42659a6db5e567138300517893f73461e2332010e3d3c24d13350b93c672",
+          "size": 2619093
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
