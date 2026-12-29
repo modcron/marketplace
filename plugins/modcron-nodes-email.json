@@ -187,6 +187,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.3",
+      "tag": "modcron-nodes-email/v0.3.3",
+      "published": "2026-12-29",
+      "notes": "Send Email replaces control characters and line breaks in attachment names and content types, and cuts names to 255 bytes of UTF-8; Mail In gives originalName for a renamed attachment that had the same name as an earlier one. Check before you update: an attachment name with a control character or a line break, or longer than 255 bytes, now reaches the receiver changed, so a flow or a receiver that matches on such a name stops matching. Needs Node API 0.13 or newer, as 0.3.2. Run: the Email module's 121 tests and 3 checks of the built jar (none failed); not run: sending or receiving a real email.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "email-in",
+        "email-send"
+      ],
+      "serviceTypes": [
+        "email-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-email/v0.3.3/modcron-nodes-email-0.3.3.jar",
+          "sha256": "cdba3f63092bcd4dc9c9b96e5b77dd9891542dcf56fe9435851c9c784792727e",
+          "size": 1032893
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
