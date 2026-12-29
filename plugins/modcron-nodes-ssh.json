@@ -419,6 +419,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.5",
+      "tag": "v0.6.5",
+      "published": "2026-12-29",
+      "notes": "Needs Node API 0.13 or newer, as SSH nodes 0.6.4 did. Uses Apache MINA SSHD 2.21.0 (was 2.20.1): it corrects a file handle leak in the SFTP server on an error path and carries upstream's other security fixes. SSH In and SFTP In now offer only the sign-in methods they can answer: public key, and password when switched on. Keyboard-interactive, which never succeeded, is no longer offered; sign-in with a public key or a password is unchanged. A client or server that announces a channel packet size larger than 256 KB is now refused (OpenSSH announces 32 KB; from the library's code, not run). Coming from SSH nodes 0.6.3 or older: read the note of 0.6.4 too, as it can stop a flow that relies on a .. from the message. Run: the plugin's whole test suite on the released code (263 tests and 1 check of the jar, none failed); tried as an update in place with saved flows, with a restart, on Modcron 0.3.264 (from SSH nodes 0.6.3 and from 0.6.4) and Modcron 0.3.284 (from SSH nodes 0.6.4), from the jar and through a test copy of the catalogue (all six runs passed); ssh and sftp from OpenSSH into SSH In and SFTP In, by key and by password, before and after the update on both versions; and the same on a Raspberry Pi 5 with Modcron 0.3.284 (from SSH nodes 0.6.4, by upload). Not tried: any SSH or SFTP server or client other than OpenSSH.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.6.5/modcron-nodes-ssh-0.6.5.jar",
+          "sha256": "c7f10f33c49c0a04cca8f0f43c17573de9d8a3edd21a27114b54363256783348",
+          "size": 2630525
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
