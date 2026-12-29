@@ -11,6 +11,7 @@
   "repository": "modcron/modcron-nodes",
   "licence": "Apache-2.0",
   "nodeTypes": [
+    "attachments",
     "batch",
     "change",
     "combine-lists",
@@ -2577,6 +2578,91 @@
           "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.18.6/modcron-nodes-standard-0.18.6.jar",
           "sha256": "87a2ca14ef3639834258e0c137ec4c03b4a9c8a941e9572523ad3d3ae3af6d9d",
           "size": 40178555
+        }
+      ],
+      "withdrawn": null
+    },
+    {
+      "version": "0.19.0",
+      "tag": "v0.19.0",
+      "published": "2026-12-29",
+      "notes": "Needs Node API 0.24 or newer (standard nodes 0.18.6 needed Node API 0.19); use Modcron 0.3.265 or newer. New: Attachments renames, removes, makes, reads, lists and splits the attachments of a message; the new name of an attachment can come from the message. File Read: with the new setting Result path, the file's details and text go to a path you choose and the rest of the payload stays; without it nothing changes. MQTT In with Keep messages while away: a QoS 2 message that the flow has not yet taken is kept in a file, so it is no longer lost when the server restarts; it may arrive twice if the server stopped just as the flow took it, and a power cut is not covered. Run: 2,824 tests of the standard nodes, 0 failed; updates from the catalogue in containers of Modcron 0.3.264 and 0.3.272 and on a Raspberry Pi 5; every operation of Attachments, and Result path, in the Modcron 0.3.272 container and on the Pi; restarts with 10 QoS 2 messages kept in files, in containers of Modcron 0.3.264 and Modcron 0.3.265: the 10 kept in files arrived once, except after a first upload of the jar under another file name on 0.3.264 (see the release notes). Not tried: a power cut, and Attachments with a mail from Microsoft Graph. Contains three modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.24",
+          "min": "0.24",
+          "testedUpTo": "0.24",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "attachments",
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.19.0/modcron-nodes-standard-0.19.0.jar",
+          "sha256": "96c2f0632218fb17a57a516eac2e52ebd75d3e041309add7b0d7b52dbffe341c",
+          "size": 40236899
         }
       ],
       "withdrawn": null
