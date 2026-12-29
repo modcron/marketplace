@@ -455,6 +455,53 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.4",
+      "tag": "v0.6.4",
+      "published": "2026-12-29",
+      "notes": "Needs Node API 0.13 or newer, as 0.6.3. Microsoft Graph Request: new settings Attachment name and Attachment content type for an answer that is not JSON, such as a file or a mail itself; a node saved without them works as before. Microsoft Mail, get-attachment: files with the same name in one mail now all reach the flow; before, only the last of them did. Microsoft Files: a value from the message can no longer bring a .. segment into Item path, Name or Destination folder, or, after other text in the setting, start with a drive letter or a host; such a message goes to the error output before Graph is called. Check before you update: when a mail has two files with the same name, that name is now the first file, not the last, and the next ones are called image (2).png, image (3).png; a flow that relies on a .. from the message in Microsoft Files stops working, and there is no setting to turn the check off. Run: the plugin's whole test suite on the code of this version (295 tests, none failed); on Modcron 0.3.272 with this jar: Attachment name and Attachment content type, get-attachment with two files of the same name, and .. values in Microsoft Files, all against a stand-in for Microsoft Graph; an update in place from 0.6.3, from the jar and from a test copy of the catalogue, with a restart, on the images of Modcron 0.3.264 and Modcron 0.3.272, with a saved Microsoft Graph Request node and a service that was not signed in: the node kept its settings and gave the same result as before. Not tried: a real Microsoft account.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.6.4/modcron-nodes-microsoft-0.6.4.jar",
+          "sha256": "c907fcfa9cbd2e361d0442f9a7ee5513e135ff6e50badba71bfe89d30c93ab76",
+          "size": 233321
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
