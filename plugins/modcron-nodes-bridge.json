@@ -492,7 +492,7 @@
       "version": "0.7.2",
       "tag": "v0.7.2",
       "published": "2026-12-28",
-      "notes": "Needs Node API 0.17 or newer, as 0.7.1; the same pairings keep working. A message that is refused because one of its attachments does not match its sha256 no longer ends the connection when the message has a later attachment. The description of Bridge Status now names all four states. Built on Modcron Bridge for Java 0.3.2 and Node API 0.17.0. Run: the plugin's whole test suite on the released code with its own Node API (165 run, none failed) and with Node API 0.21.0 and 0.24.0 (165 run, none failed, 6 skipped each); installed over 0.7.1 on a running server and restarted, on the images of Modcron 0.3.264 and Modcron 0.3.272; and between two real machines with the app on library 0.3.2: pairing, 1,000 messages each way and 20 calls, on both images, none lost and none twice.",
+      "notes": "Needs Node API 0.17 or newer, as 0.7.1; the same pairings keep working. A message that is refused because one of its attachments does not match its sha256 no longer ends the connection when the message has a later attachment. The description of Bridge Status now names all four states. Built on Modcron Bridge for Java 0.3.2 and Node API 0.17.0. Run: the plugin's whole test suite on the released code with its own Node API (165 run, none failed) and with Node API 0.21.0 and 0.24.0 (165 run, none failed, 6 skipped each); installed over 0.7.1 on a running server and restarted, on the images of Modcron 0.3.264 and Modcron 0.3.272; and on one machine, a Modcron server and the app over loopback, with the app on library 0.3.2, on the server of Modcron 0.3.264 and of Modcron 0.3.272, started without the images: pairing, 1,000 messages each way and 20 calls, none lost and none twice.",
       "compat": {
         "nodeApi": {
           "builtFor": "0.17",
@@ -520,6 +520,42 @@
           "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.7.2/modcron-nodes-bridge-0.7.2.jar",
           "sha256": "8b4535727c0b92b7258c1638f3034c585fc5d21cfdc038af8eb4744bff3fa236",
           "size": 280371
+        }
+      ],
+      "withdrawn": null
+    },
+    {
+      "version": "0.7.3",
+      "tag": "v0.7.3",
+      "published": "2026-12-29",
+      "notes": "Needs Node API 0.17 or newer, as 0.7.2; the same pairings keep working. Two attachments with the same name, sent by an app in one message or in its answer to a call, are now both kept: a later one gets a free name, such as image (2).png, and the node log says so. Before, only the last one was kept and nothing was logged. Built on Modcron Bridge for Java 0.3.2 and Node API 0.17.0. Run: the plugin's whole test suite on the released code with its own Node API (178 run, none failed) and with Node API 0.21.0 and 0.24.0 (178 run, none failed, 6 skipped each); installed over 0.7.1 and over 0.7.2 on a running server, by file and from the catalogue, and restarted, on the images of Modcron 0.3.264 and Modcron 0.3.272; pairing on one machine, a Modcron server and the app over loopback, with the app on library 0.3.2: 1,000 messages each way and 20 calls, none lost and none twice, on the server of Modcron 0.3.264 and of Modcron 0.3.272, started without the images, and a pairing made on 0.7.2 kept across the update and a restart; and on a Raspberry Pi 5: two servers paired on 0.7.2 updated to 0.7.3 and restarted, their pairing kept.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.17",
+          "min": "0.17",
+          "testedUpTo": "0.17",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.7.3/modcron-nodes-bridge-0.7.3.jar",
+          "sha256": "041b0aedc17eaee60dbfac206db68ebc16333e960344b7da8d2606e494e795da",
+          "size": 283702
         }
       ],
       "withdrawn": null
