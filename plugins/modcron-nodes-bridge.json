@@ -559,6 +559,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.7.4",
+      "tag": "v0.7.4",
+      "published": "2026-12-29",
+      "notes": "Needs Node API 0.17 or newer, as Bridge plugin 0.7.3 did; the same pairings keep working. An attachment name from an app or another server is now cleaned before it is put on the message: control characters are removed, an empty name becomes `attachment`, and a name over 255 bytes is cut (a short extension is kept); `/` stays. No message is refused because of a name. A name that only the cleaning makes equal to another one, also to one of a call's attachments in its answer, gets a free name, such as a (2).png. The node log says what was changed, in one line for each message. Names in log lines and in words sent to the other side are quoted, have their control characters written out and are at most 80 characters. Built on Modcron Bridge for Java 0.3.2 and Node API 0.17.0. Run: the plugin's whole test suite on the released code with its own Node API (202 run, none failed) and with Node API 0.21.0 and 0.24.0 (202 run, none failed, 6 skipped each); installed on a running server, by file and from the catalogue, and restarted, on the images of Modcron 0.3.264 (over Bridge plugin 0.7.1 and over 0.7.3) and Modcron 0.3.284 (over Bridge plugin 0.7.3); pairing on one machine, a Modcron server and the app over loopback, with the app on Modcron Bridge for Java 0.3.2: 1,000 messages each way and 20 calls, none lost and none twice, on the server of Modcron 0.3.264 and of Modcron 0.3.284, started without the images, and a pairing made on Bridge plugin 0.7.3 kept across the update and a restart; and on a Raspberry Pi 5 with Modcron 0.3.284: two servers paired on Bridge plugin 0.7.3, updated to 0.7.4 by file and restarted, their pairing kept. Not run: the Bridge between two real machines; an attachment with such a name on a running server (the tests cover the names); the install from the catalogue on the Raspberry Pi.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.17",
+          "min": "0.17",
+          "testedUpTo": "0.17",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.7.4/modcron-nodes-bridge-0.7.4.jar",
+          "sha256": "e863f756f5c58819d3d21fd7d5d941c6dfede88091f4e358e2deef79847cb44c",
+          "size": 287274
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
