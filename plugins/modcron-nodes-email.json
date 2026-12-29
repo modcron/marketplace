@@ -255,6 +255,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.4.0",
+      "tag": "modcron-nodes-email/v0.4.0",
+      "published": "2026-12-29",
+      "notes": "Mail In keeps trying, with its alarm on, when the mail server cannot be reached, answers \"not now\" or has no such folder; before, it could stop after five failures. It stops only after 5 refused sign-ins, because more tries could lock the account; the node then stays Enabled with the alarm \"Polling has stopped\". A reset of the node starts it again, and so does a deploy that changes the node, a disable and an enable, a restart of the server or an update of the plugin. After you update: reset each Mail In that is Hard failed, because the update does not start it again. Needs Node API 0.13 or newer, as Email 0.3.4 did. Run: the Email plugin's 154 tests and 3 checks of the built jar (none failed); on Modcron 0.3.284 with test mail servers for 30 minutes (eight kinds of trouble, and six refused sign-ins); updated from Email 0.3.2, 0.3.3 and 0.3.4 on Modcron 0.3.264 or 0.3.284 with saved flows, and on a Raspberry Pi 5; not run: a real mail server or a real proxy.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "email-in",
+        "email-send"
+      ],
+      "serviceTypes": [
+        "email-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-email/v0.4.0/modcron-nodes-email-0.4.0.jar",
+          "sha256": "b60211e7173c7a39f213b6c340aea0a721fc70da299b184713c787101c1f88c9",
+          "size": 1035793
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
