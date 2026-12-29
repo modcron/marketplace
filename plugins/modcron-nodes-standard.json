@@ -2666,6 +2666,91 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.19.1",
+      "tag": "v0.19.1",
+      "published": "2026-12-29",
+      "notes": "Needs Node API 0.24 or newer, as standard nodes 0.19.0; use Modcron 0.3.265 or newer. Attachments: its errors show a line break in a name as one sign, also at the start or end of a refused name, and a new name that is too long by its first 40 characters; in the form, If the name exists stands below Content type. JS Function: one sentence of its help is in plainer words. Saved flows do not change. If you update from standard nodes before 0.19.0, do it at a quiet time: the update stops the old standard nodes, and QoS 2 messages that MQTT In holds at that moment can be lost one last time. Run: 2,838 tests of the standard nodes, 0 failed; updates from standard nodes 0.19.0 with a saved flow, by upload and from a copy of the catalogue in containers of Modcron 0.3.264 and 0.3.284, and by upload on a Raspberry Pi 5 with Modcron 0.3.284: the flow gave the same results. Contains three modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.24",
+          "min": "0.24",
+          "testedUpTo": "0.24",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "attachments",
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.19.1/modcron-nodes-standard-0.19.1.jar",
+          "sha256": "6a3ace6d941ed94523352ac184f531243472bac54eb4c19632e3baa22fec5072",
+          "size": 40237254
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
