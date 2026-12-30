@@ -119,6 +119,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.4",
+      "tag": "modcron-nodes-postgresql/v0.1.4",
+      "published": "2026-12-30",
+      "notes": "A statement is no longer sent or committed once the stop wait of a deploy or stop has ended, and each element of a bytea array is now its own attachment (a flow that reads one by the old name needs the new name).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "postgresql-listen",
+        "postgresql-query"
+      ],
+      "serviceTypes": [
+        "postgresql"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-postgresql/v0.1.4/modcron-nodes-postgresql-0.1.4.jar",
+          "sha256": "93024a6c63919ab75a2769ef314f92722db5feffe3f8a8d4f0eee4aa87d5d252",
+          "size": 1569741
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
