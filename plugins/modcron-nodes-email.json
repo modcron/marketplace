@@ -289,6 +289,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.4.1",
+      "tag": "modcron-nodes-email/v0.4.1",
+      "published": "2026-12-30",
+      "notes": "Mail In renews its wait for new mail every minute, so it now contacts the mail server once a minute while it waits, where it did every five minutes. It notices a mail server that goes away without closing the connection after about a minute and a half instead of five and a half (from the code). Send Email no longer says the user or password is wrong when the server only cannot check the sign-in for now. Needs Node API 0.13 or newer, as Email 0.4.0 did. Run: the plugin's 162 tests and 3 checks of the built jar (none failed), and a test mail server that stopped answering on Modcron 0.3.284 (alarm 5 to 57 seconds after the server stopped answering; 240 to 298 with Email 0.4.0); not run: a real mail server or a real proxy.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "email-in",
+        "email-send"
+      ],
+      "serviceTypes": [
+        "email-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-email/v0.4.1/modcron-nodes-email-0.4.1.jar",
+          "sha256": "4db80f68189d551f61a492207bfc9dab9cc49f06610b14cd65985ae2dabcc134",
+          "size": 1036129
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
