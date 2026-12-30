@@ -264,6 +264,47 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.5.1",
+      "tag": "v0.5.1",
+      "published": "2026-12-30",
+      "notes": "Needs Node API 0.10 or newer, as LLM nodes 0.5.0 did. LLM Completion: when Files has a value from the message, such as files:in/{{payload.name}}, the node now refuses a value that makes a part of a path .. (such as ../a.png), a value that is empty or . where the path would then name the folder itself, and a line break inside a path in a line that has other text. The message goes to the error output and nothing is sent to the provider. A line that is one placeholder and nothing else can still give several files, one per line. A file that grows while the node reads it is refused too. OpenAI Realtime Speech: a Text or Style with half a character (an emoji cut in two, for example) is refused, with the reason, before a session is opened. The older types LLM (before 0.5) and LLM endpoint (before 0.5) are no longer offered for new nodes and services; flows that use them run as before. Check before you update: a flow that relies on such a value in Files now gets an error instead. Run: the plugin's own tests (331, none failed), with stand-ins for the providers; updates from LLM nodes 0.5.0 on the image of Modcron 26.12.0, by upload and from a copy of the catalogue, with a restart (LLM Completion and the older LLM node were running after the update and after the restart; no message was sent through them in these two checks); an update by upload on the server of Modcron 26.12.0 with a stand-in provider that refuses a wrong key: LLM Completion and the older LLM node got their answers before the update, after it and after a restart, each with the key saved before the update; on a Raspberry Pi 5 with Modcron 26.12.0, LLM Completion refused ../a.png before any call. Not run: any of the providers' real services.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "agent",
+        "agent-tool",
+        "llm-completion",
+        "llm",
+        "tool-result",
+        "openai-realtime-speech",
+        "speech-to-text",
+        "text-to-speech"
+      ],
+      "serviceTypes": [
+        "llm-endpoint",
+        "llm-provider"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-llm/releases/download/v0.5.1/modcron-nodes-llm-0.5.1.jar",
+          "sha256": "12a780ba16b306899e3d5d3b5ac0dbe5bce4a45b1d0a64a1728237600421f94e",
+          "size": 448959
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
