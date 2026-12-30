@@ -94,6 +94,43 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.2",
+      "tag": "v0.1.2",
+      "published": "2026-12-30",
+      "notes": "Update when no Proxmox node is waiting for a task: an update from Proxmox 0.1.1 that comes during the wait still sends the command again. Corrected: when the server was stopped, or a deploy or a plugin update changed the node, while Power, Snapshot or Call waited for its task, the node sent its command to Proxmox a second time. Now it goes on waiting for the same task and sends nothing again. Needs Node API 0.7 or newer, as Proxmox nodes 0.1.1 did. Check before you update: how long the node waits (\"Wait up to\") now counts from the start of the task, so the time the server was down counts too. Run: the plugin's 127 tests (none failed); on Modcron 26.12.0 with 512 MB of memory for Java, against a stand-in for Proxmox, the three nodes with a stop, a deploy and a plugin update during the wait, and the update from Proxmox 0.1.1 during the wait (the command was sent again); not run: a real Proxmox server.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "proxmox-call",
+        "proxmox-list",
+        "proxmox-power",
+        "proxmox-snapshot",
+        "proxmox-status"
+      ],
+      "serviceTypes": [
+        "proxmox-server"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-proxmox/releases/download/v0.1.2/modcron-nodes-proxmox-0.1.2.jar",
+          "sha256": "2d3e5ca668fc19ec3a94eae6cece28fbfd03d8432c55bb220354cdf4dadd2fc8",
+          "size": 186909
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
