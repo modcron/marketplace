@@ -263,7 +263,7 @@
       "version": "0.5.4",
       "tag": "v0.5.4",
       "published": "2026-12-30",
-      "notes": "Needs Node API 0.7 or newer, as GOWA nodes 0.5.3 did. A path on the GOWA server that holds `..` followed by `;` or `:` (also encoded) is now refused. WhatsApp In now writes a warning in the node log, at most one a minute, when it refuses a call for a missing or wrong signature. Run: the plugin's 160 tests, none failed; tried as an update in place from GOWA nodes 0.5.3 on Modcron 26.12.0, with a restart. Not run: a real GOWA server; the `..;` refusal for a media download is from the code, not run.",
+      "notes": "Needs Node API 0.7 or newer, as GOWA nodes 0.5.3 did. Some paths on the GOWA server that step up a folder in an unusual form are now refused. WhatsApp In now writes a warning in the node log, at most one a minute, when it refuses a call for a missing or wrong signature. Run: the plugin's 160 tests, none failed; tried as an update in place from GOWA nodes 0.5.3 on Modcron 26.12.0, with a restart. Not run: a real GOWA server; the refusal of such paths for a media download is from the code, not run.",
       "compat": {
         "nodeApi": {
           "builtFor": "0.7",
