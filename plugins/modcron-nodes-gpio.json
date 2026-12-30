@@ -193,6 +193,47 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.3",
+      "tag": "v0.2.3",
+      "published": "2026-12-30",
+      "notes": "When a line or device is already taken, the refusal now says who holds it and what to do first, so the node's alarm shows it even when a long text is cut at its end. The GPIO nodes are now in the palette's Hardware group. Needs Node API 0.9 or newer, as GPIO nodes 0.2.2 did. Run: the plugin's 118 tests and 3 jar checks, none failed, 1 skipped, with the code of Modcron 0.3.294; on a Raspberry Pi 5 with the Modcron 26.12.0 image for the Pi, two GPIO In nodes on one line: the second was refused, its alarm showed who holds the line and what to do, and the first still got the line's changes; updating from 0.2.2 on Modcron 26.12.0 without GPIO hardware kept the services. Not run: a signal from wired hardware.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.9",
+          "min": "0.9",
+          "testedUpTo": "0.9",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "gpio-in",
+        "gpio-out",
+        "shift-out",
+        "i2c-read",
+        "i2c-write",
+        "pwm-out",
+        "spi-transfer"
+      ],
+      "serviceTypes": [
+        "gpio-chip",
+        "i2c-bus",
+        "spi-device"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-gpio/releases/download/v0.2.3/modcron-nodes-gpio-0.2.3.jar",
+          "sha256": "6046a92cc54b6349bf2d156235d0574debf36aad2fe7b2b4a64b931871d2bc30",
+          "size": 775513
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
