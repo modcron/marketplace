@@ -49,6 +49,39 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "modcron-nodes-mysql/v0.1.1",
+      "published": "2026-12-30",
+      "notes": "A statement is no longer sent or committed once the stop wait of a deploy or stop has ended.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.8",
+          "min": "0.8",
+          "testedUpTo": "0.8",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "mysql-query"
+      ],
+      "serviceTypes": [
+        "mysql"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-mysql/v0.1.1/modcron-nodes-mysql-0.1.1.jar",
+          "sha256": "6448119cd6c64c8d723dde6d7f72aef120f0fd4614684fd5074a6f192577e135",
+          "size": 1073622
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
