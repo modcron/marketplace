@@ -595,6 +595,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.7.5",
+      "tag": "v0.7.5",
+      "published": "2026-12-30",
+      "notes": "Needs Node API 0.17 or newer, as Bridge plugin 0.7.4 did; the same pairings keep working. A new pairing code that has already expired is now refused as soon as it is pasted, and an earlier pairing goes on as it was, also after a restart. Before, pasting such a code could end a working pairing. The words give the code's expiry and this server's time, so a wrong server clock can be seen. With no earlier pairing and no open code, the pairing says that it is unpaired, and why. When the other end refuses a code as already used or expired, the node log now says so too. When a newer connection replaces an open one, Bridge Status now says down, with the reason \"replaced by a newer connection\", and then up; before, it said up twice. An Unpair made while a connection is opening now reaches the other end, and that connection does not come up. Built on Modcron Bridge for Java 0.3.2 and Node API 0.17.0. Run: the plugin's whole test suite on the released code with its own Node API (219 run, none failed) and with Node API 0.21.0, 0.24.0 and 0.25.0 (219 run, none failed, 6 skipped each); installed over Bridge plugin 0.7.4 on a running server, by file and from a catalogue copy, and restarted, on the images of Modcron 26.12.0 and 0.3.294, with no pairing made there; on one machine, a Modcron server and the app over loopback, the server programs of Modcron 0.3.294 started without an image, with the app on Modcron Bridge for Java 0.3.2: 1,000 messages each way and 20 calls, none lost and none twice, with Bridge plugin 0.7.5 installed by file, and a pairing made on Bridge plugin 0.7.4 kept across the update from the catalogue copy and a restart; on one machine, two Modcron servers with the server programs of Modcron 0.3.294 over ws, updated one at a time, each side first once: the pairing made on Bridge plugin 0.7.4 was kept through the updates and restarts, a message and a call went each way at each step, a message sent while the first server was stopped for its update arrived once, and a third server pasting the used code was refused; and on a Raspberry Pi 5 with the image of Modcron 26.12.0: two servers paired on Bridge plugin 0.7.4, updated to Bridge plugin 0.7.5 by upload one after the other and restarted, their pairing kept, and the code already in use pasted again after its time ran out, which left the pairing up; and on a Raspberry Pi 5 with the same image, three servers on Bridge plugin 0.7.5: a new code, made on the third and not used, pasted into a working pairing after its time ran out was refused at once, with its expiry and the server's time in the server log, and the pairing stayed up, with a message through after the paste. Not run: the Bridge between two real machines; a new expired code pasted where there is no earlier pairing, a connection replaced by a newer one and an Unpair while a connection opens, on a running server (the tests cover them); wss between two servers; an app on Modcron Bridge for Java 0.3.3.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.17",
+          "min": "0.17",
+          "testedUpTo": "0.17",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.7.5/modcron-nodes-bridge-0.7.5.jar",
+          "sha256": "68735cfa62407e227dded67ab73d09c8be619edb35188bfc925483f1282cb78c",
+          "size": 291017
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
