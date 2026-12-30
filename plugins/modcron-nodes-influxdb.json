@@ -51,6 +51,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "modcron-nodes-influxdb/v0.1.1",
+      "published": "2026-12-30",
+      "notes": "Update when no InfluxDB Write node is writing: an update from InfluxDB 0.1.0 that comes in a wait between two requests still writes the first points again. Corrected: when the server was stopped, or a deploy or a plugin update changed the node, in a wait between two requests of one message, InfluxDB Write could write points without a time of their own a second time, at another time. Now such points are not written again: the message goes to the error output, which says how many points were written. Points that all have a time of their own are still written again from the beginning, as they overwrite themselves. Needs Node API 0.7 or newer, as InfluxDB nodes 0.1.0 did. Check before you update: connect the error output of these nodes, so that you see a message that was cut later. Run: the plugin's 119 tests and 3 checks of the built jar (none failed), 5 of them against a real InfluxDB 2.7.11; on Modcron 26.12.0 with 512 MB of memory for Java, against a stand-in for InfluxDB, InfluxDB Write with a stop, a deploy and a plugin update in the wait, and the update from InfluxDB 0.1.0 in the wait (the first points were written again); not run: a real InfluxDB 3.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "influxdb-query",
+        "influxdb-write"
+      ],
+      "serviceTypes": [
+        "influxdb"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-databases/releases/download/modcron-nodes-influxdb/v0.1.1/modcron-nodes-influxdb-0.1.1.jar",
+          "sha256": "0e3ea8842b1791b3bb1dce5ce4e72328b2dfb8995d7a923a4d52b823c70f6208",
+          "size": 164381
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
