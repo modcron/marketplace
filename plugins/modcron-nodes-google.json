@@ -363,6 +363,48 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.0",
+      "tag": "v0.6.0",
+      "published": "2026-12-30",
+      "notes": "Gmail In, Google Calendar In and Google Drive In keep trying, with their alarm on, when Google cannot be reached, answers \"not now\" or refuses a request; before, they could end their polling after five failed polls. They end it only after 5 refused sign-ins; the node then stays Enabled with the alarm \"Polling has stopped\": sign the service in again, then reset the node. They no longer lose mail or changes while Google refuses every call for a time. Before you update, look for Google triggers that are Hard failed: if Gmail In is Hard failed because Google refused every call, first set First run to \"existing\" and Existing mail limit higher than the number of mails missed (it is 50 if not changed), and deploy; otherwise missed mail is not sent. Older mail can be sent again. Needs Node API 0.7 or newer, as Google 0.5.5 did. Run: the Google plugin's 306 tests (none failed); the release jar on Modcron 0.3.284 with a stand-in Google that misbehaved for 30 minutes (39 triggers); updated from Google 0.5.5 on Modcron 26.12.0; not run: real Google.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "google-calendar",
+        "google-calendar-in",
+        "google-contacts",
+        "google-drive",
+        "google-drive-in",
+        "gmail",
+        "gmail-in",
+        "google-api-request",
+        "google-sheets",
+        "google-tasks"
+      ],
+      "serviceTypes": [
+        "google-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.6.0/modcron-nodes-google-0.6.0.jar",
+          "sha256": "40466ee1201490b37ff8415d34fbd9fd48aa9524ec4801378a2fc95bd5443df6",
+          "size": 201047
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
