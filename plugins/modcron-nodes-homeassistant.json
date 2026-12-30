@@ -187,6 +187,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.3",
+      "tag": "v0.2.3",
+      "published": "2026-12-30",
+      "notes": "Answers over 60 MB are now refused in words; before, a very large answer could end a server with 512 MB of memory for Java. This also applies to get states, whatever its filters: to get less, use get state for single entities, or render template. Check before you update: an answer over 60 MB that your server could read before is now refused. Needs Node API 0.10 or newer, as Home Assistant nodes 0.2.2 did. Run: the plugin's 86 tests, none failed; on Modcron 0.3.284 with 512 MB of memory for Java, 60 MB delivered and 95 MB refused by get state, against a stand-in Home Assistant. Not run: a real Home Assistant.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "home-assistant",
+        "home-assistant-in"
+      ],
+      "serviceTypes": [
+        "home-assistant"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-homeassistant/releases/download/v0.2.3/modcron-nodes-homeassistant-0.2.3.jar",
+          "sha256": "fc7174a3c32938dbfb1473bee65f64ad76c93a926d5f6b89acd93ed22d58784a",
+          "size": 169294
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
