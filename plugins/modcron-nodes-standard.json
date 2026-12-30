@@ -2751,6 +2751,91 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.19.2",
+      "tag": "v0.19.2",
+      "published": "2026-12-30",
+      "notes": "Needs Node API 0.24 or newer, as standard nodes 0.19.1 did; use Modcron 0.3.265 or newer. File Read, File Write and File: when File or To has a value from the message, such as files:out/{{payload.name}}, the node now refuses a value that makes a part of the path .. (such as ../b.csv), and a value that is empty or . where the path would then name the folder itself. The message goes to the error output, and the error names the setting and the placeholder. A .. typed in the setting itself still works, and so do values of {{vars.x}} and {{secrets.x}}. MQTT In: a very large message passed on as text could end the server (with 512 MB of memory: 100 MB or more, with a character such as a Chinese one). Now, for a message of 4 MB or more that is not plain ASCII text, MQTT In asks for the memory first. If there is no room, the message is dropped at QoS 0 and waits at the broker at QoS 1 and 2; if this server can never have room for it, it is dropped at QoS 1 and 2 too. The node log and the alarm say so. Attachments: spaces around a new name no longer count towards its limit of 255 bytes. Check before you update: a flow that relies on such a value from the message now gets an error instead; and while other nodes hold much of the memory, MQTT In at QoS 0 drops such a message of 4 MB or more, which standard nodes 0.19.1 took. If you update from standard nodes before 0.19.0, do it at a quiet time: the update stops the old standard nodes, and QoS 2 messages that MQTT In holds at that moment can be lost one last time. Run: 2,900 tests of the standard nodes (none failed, 2 skipped); on a server with 512 MB of memory (Modcron 0.3.284), the nine messages of 100 to 190 MB that ended the server with standard nodes 0.19.1: the server kept running, eight were dropped and one was delivered; updates from standard nodes 0.19.1 on the image of Modcron 26.12.0, by upload and from a copy of the catalogue, with a restart (HTTP In, MQTT In, Change and File Write were running after the update and after the restart; no message was sent through them in these two checks); an update by upload on the server of Modcron 26.12.0 with a broker that asks for a password: MQTT In signed in again after the update and after a restart, and six messages of up to 5 MB arrived once each, at QoS 1 and at QoS 2; on a Raspberry Pi 5 with Modcron 26.12.0, File Write wrote a.txt and refused ../a.txt. Not run: File Write with an empty name on a real server, paths on a Windows server, and a message at QoS 2 that has no room. Contains three modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.24",
+          "min": "0.24",
+          "testedUpTo": "0.24",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "attachments",
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.19.2/modcron-nodes-standard-0.19.2.jar",
+          "sha256": "0933524e1558dad794f9402084cece2a8ec76cefaf8d790634fd9a192cc0f2b1",
+          "size": 40244504
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
