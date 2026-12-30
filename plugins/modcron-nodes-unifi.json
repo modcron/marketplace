@@ -131,6 +131,43 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "published": "2026-12-30",
+      "notes": "UniFi In keeps trying through trouble, with its alarm on, where it used to end its polling after five failures: when the console cannot be reached, answers \"not now\" or needs something changed (the account may not do this, no such site, a setting), it tries again by itself. Only a refused API key ends the polling, after 5 polls in a row: the node stops polling and its alarm stays; then reset the node. Answers over 60 MB are now refused in words. Needs Node API 0.7 or newer, as UniFi nodes 0.1.2 did. Check before you update: a flow that gets an answer over 60 MB from UniFi now gets an error instead. Run: the plugin's 113 tests and 1 check of the built jar (none failed); on Modcron 0.3.294 with 512 MB of memory for Java, against a stand-in console: 14 kinds of trouble for 30 minutes each at the same time, then recovery (75 checks, none failed), and UniFi Call with an answer of 60 MB delivered, 60 MB and 1 byte and 95 MB refused in words, the server stayed up; updates from UniFi nodes 0.1.2 on the image of Modcron 26.12.0, by upload and from a copy of the catalogue, with a restart (the five UniFi nodes ran before, after the update and after the restart); an update by upload with a stand-in console that refuses a wrong API key: calls with the right key worked before the update, after it and after a restart; on a Raspberry Pi 5 with Modcron 26.12.0, a new UniFi client (a device) that appeared while the server was down was sent on after the update and the restart. Not run: a real UniFi console.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "unifi-call",
+        "unifi-client",
+        "unifi-device",
+        "unifi-in",
+        "unifi-list"
+      ],
+      "serviceTypes": [
+        "unifi-console"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-unifi/releases/download/v0.2.0/modcron-nodes-unifi-0.2.0.jar",
+          "sha256": "c3398cc0eb73fc6a038781acde930e66623a650e9874a25b4e9682a44983c9ad",
+          "size": 188829
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
