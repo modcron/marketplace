@@ -136,7 +136,7 @@
       "version": "0.2.2",
       "tag": "v0.2.2",
       "published": "2026-12-28",
-      "notes": "Needs Node API 0.10 or newer, as 0.2.1. FTP Get, FTP Put, FTP List and FTP Delete/Rename: a value from the message can no longer lead out of the folder that a path setting names. With /srv/in/{{payload.name}} in Path or To, the name ../x.txt was written or moved to /srv, and ../../src.txt deleted /src.txt, and the node reported success. Now the node refuses a value that brings a .. into the path, or that, after other text, starts the path again from another place (a drive such as C:/, or //host): the message goes to the error output and nothing is sent to the server. A .. typed in the setting itself still works, and a setting that begins with the value still lets the message name any place. Check before you update: a flow that relies on a .. from the message stops working, and there is no setting to turn the check off. Run: the plugin's whole test suite, on the code just before the version number was set (161 tests and 5 checks of the jar, none failed), and put, rename and delete beside 0.2.1 on Modcron 0.3.272 with a test FTP server; tried as an update in place from 0.2.1, from the jar, with a restart, on the images of Modcron 0.3.264 and Modcron 0.3.272 (18 of 18 checks passed on each); not tried: other FTP servers.",
+      "notes": "Needs Node API 0.10 or newer, as 0.2.1. FTP Get, FTP Put, FTP List and FTP Delete/Rename: a value from the message can no longer lead out of the folder that a path setting names. With /srv/in/{{payload.name}} in Path or To, the name ../x.txt was written or moved to /srv, and ../../src.txt deleted /src.txt, and the node reported success. Now the node refuses a value that brings a .. into the path, or that, after other text, starts the path again from another place (a drive such as C:/, or //host): the message goes to the error output and nothing is sent to the server. A .. typed in the setting itself still works, and a setting that begins with the value still lets the message name any place. Check before you update: a flow that relies on a .. from the message stops working, and there is no setting to turn the check off. Run: the plugin's whole test suite, on the code just before the version number was set (161 tests and 5 checks of the jar, none failed), and put, rename and delete beside 0.2.1 on Modcron 0.3.272 with a test FTP server; tried as an update in place from 0.2.1, from the jar, with a restart, on the images of Modcron 0.3.264 and Modcron 0.3.272 (18 of 18 checks passed on each); not tried: other FTP servers. Known issue in this version: a refused folder listing of FTP In keeps one FTP connection; after as many refused listings as the service allows connections (3 by default), FTP In gets none, also once the folder is back, and other FTP nodes on the same service can get none. FTP In also stops polling after five failures. Before you update: reset FTP In if it is the only node on its service; otherwise restart the server (run on FTP nodes 0.2.2 on Modcron 0.3.284; FTP nodes 0.2.1 and earlier not run). Corrected in FTP nodes 0.3.0: update the plugin. In the same tests, updating to FTP nodes 0.3.0 on the running server brought a stuck FTP In back without a reset or a restart.",
       "compat": {
         "nodeApi": {
           "builtFor": "0.10",
@@ -165,6 +165,43 @@
           "url": "https://github.com/modcron/modcron-nodes-ftp/releases/download/v0.2.2/modcron-nodes-ftp-0.2.2.jar",
           "sha256": "324420d9d2addf4f4aaf84e3459ca99ac6f7265c103e29d755eac9b83b979f7c",
           "size": 1091275
+        }
+      ],
+      "withdrawn": null
+    },
+    {
+      "version": "0.3.0",
+      "tag": "v0.3.0",
+      "published": "2026-12-30",
+      "notes": "Needs Node API 0.10 or newer, as FTP nodes 0.2.2 did. FTP In no longer stops polling after five failures: it keeps trying with its alarm on, and stops only when the sign-in is refused 5 times in a row (then reset the node). When the server cannot be reached it tries again at most every minute; when it answers \"try later\" the waits grow to at most 15 minutes; when something needs a change (a folder that is not there, a setting) it tries again every 5 minutes or so and goes on by itself once that is put right. Also fixed: a refused folder listing kept its FTP connection, so after as many refused listings as the service allows connections (3 by default) FTP In got none, also once the folder was back, and other FTP nodes on the same service could get none. Updating to FTP nodes 0.3.0 alone brings a stuck FTP In back, with no reset and no restart. Check before you update: a trigger that used to show as Hard failed for a lasting error now stays Enabled with an alarm, so watch the alarms. Run: the plugin's 184 tests and 5 checks of the built jar (none failed); with the release jar on Modcron 0.3.284 and a stand-in FTP server, 11 kinds of trouble for 30 minutes each at the same time, then recovery (63 checks, none failed); tried as an update in place from FTP nodes 0.2.2 with a stuck FTP In on Modcron 0.3.284, 0.3.294 and 26.12.0 (it came back each time), and on the image of Modcron 26.12.0, by upload and from the catalogue, with a restart (FTP Get, FTP List and FTP Delete/Rename kept running, the service and its secret were kept: 6 of 6 checks passed by upload, 8 of 8 from the catalogue); not run: a real FTP server, or an update from FTP nodes 0.2.1 or earlier.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "ftp-delete-rename",
+        "ftp-get",
+        "ftp-in",
+        "ftp-list",
+        "ftp-put"
+      ],
+      "serviceTypes": [
+        "ftp-server"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ftp/releases/download/v0.3.0/modcron-nodes-ftp-0.3.0.jar",
+          "sha256": "df49bdfe24149233e850686b7b406d66f16146119c9afd0b6184c9a5096060a8",
+          "size": 1122631
         }
       ],
       "withdrawn": null

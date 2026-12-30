@@ -695,7 +695,7 @@
     {
       "version": "0.9.0",
       "tag": "v0.9.0",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "notes": "Needs Node API 0.7 or newer, as SOAR 0.8.3 did. Corrects a fault in SOAR 0.8.3: when two or more SOAR event nodes use the same service, resetting, disabling, or changing and deploying the one that started first could silence all of them, while they said Listening and showed no alarm; the update brings them back without a restart. The triggers now keep trying with an alarm when SOAR cannot be reached or answers with something else than its events, and go on from where they stopped; only a refused key stops them, after five refusals in a row. An empty or odd answer, as a proxy can send while SOAR is away, no longer loses events, and SOAR Datatable In no longer takes an empty answer for an empty view. SOAR Bot In (integration) starts once SOAR is back. A group, table or address that SOAR did not know for a while is followed again by itself, and what was posted in it meanwhile is read. Your flows and settings stay as they are. Checked against a stand-in SOAR server and recorded answers; not run against a live SOAR by us. Run: the plugin's whole test suite on the released code (634 run, none failed); tried as an update in place from SOAR 0.8.3, by upload and from the catalogue, with a restart, on the images of Modcron 0.3.264 and 0.3.284 (all checks passed: 11 by upload and 13 from the catalogue on each), and by upload on a Raspberry Pi 5 with Modcron 0.3.284.",
       "compat": {
         "nodeApi": {
