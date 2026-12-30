@@ -47,6 +47,38 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.1",
+      "tag": "v0.1.1",
+      "published": "2026-12-30",
+      "notes": "Needs Node API 0.7 or newer, as XLSX nodes 0.1.0 did. XLSX Read and XLSX Write: when File has a value from the message, such as files:out/{{payload.name}}, the node now refuses a value that makes a part of the path .. (such as ../a.xlsx), and a value that is empty or . where the path would then name the folder itself. The message goes to the error output, and the error names the setting and the placeholder. A .. typed in the setting itself still works, and so do values of {{vars.x}} and {{secrets.x}}; names such as a..xlsx are not refused. Check before you update: a flow that relies on such a value from the message now gets an error instead. Also in this version: the nodes are in the Data group of the palette, and sizes are shown in MB and KB. Run: the plugin's own tests (104, none failed); with the release jar on Modcron 26.12.0 on a Raspberry Pi 5, XLSX Write wrote a.xlsx and refused ../a.xlsx; tried as an update in place from XLSX nodes 0.1.0 on the image of Modcron 26.12.0, by upload and from a copy of the catalogue, with a restart (XLSX Read and XLSX Write were running after the update and after the restart; no workbook was read or written in these two checks). Not run: XLSX Read with a refused value on a real server.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "xlsx-read",
+        "xlsx-write"
+      ],
+      "serviceTypes": [],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-xlsx/releases/download/v0.1.1/modcron-nodes-xlsx-0.1.1.jar",
+          "sha256": "45058d14152640252cfcb6447867eae6ca9202a7e8d2474ea05aac9cd8e40ad5",
+          "size": 3588867
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
