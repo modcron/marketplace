@@ -785,6 +785,53 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.9.2",
+      "tag": "v0.9.2",
+      "published": "2026-12-30",
+      "notes": "Update when no SOAR Bot node is waiting for a reply: an update from SOAR 0.9.1 that comes in a pause of that wait still sends the bot the message again. Corrected: when the server was stopped, or a deploy or a plugin update changed the node, in a pause while SOAR Bot (ask) or SOAR Bot (integration) waited for the reply, the node could send the bot the same message a second time. Now it goes on waiting for the reply to the same message. Corrected: SOAR Datatable In with a refused key tries for as long as the releases before SOAR 0.9.0 did (SOAR 0.9.1 ended its polling after five refusals) and goes on by itself once the key is changed; SOAR Group In, SOAR Datatable In (integration) and SOAR Bot In (integration) do not end their polling on a refused key (SOAR 0.9.1 ended its polling after five refusals) and take a corrected key without a reset. Check before you update: the time limit counts from the send, so the time the server was down counts too. A wrong key is now tried longer, by the integration event nodes without an end. Needs Node API 0.7 or newer. Checked against a stand-in SOAR; not run against a live SOAR by us. Run: the plugin's whole test suite (725 run, none failed) and, on Modcron 26.12.0, a refused and then corrected key and a stop in a wait for a reply.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "soar-bot",
+        "soar-bot-in",
+        "soar-datatable",
+        "soar-datatable-in",
+        "soar-group-in",
+        "soar-integration-action",
+        "soar-integration-bot",
+        "soar-integration-bot-in",
+        "soar-integration-datatable",
+        "soar-integration-datatable-in",
+        "soar-integration-group",
+        "soar-message-in",
+        "soar-messages",
+        "soar-request"
+      ],
+      "serviceTypes": [
+        "soar-integration",
+        "soar"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-soar/releases/download/v0.9.2/modcron-nodes-soar-0.9.2.jar",
+          "sha256": "ad452b14cc793cba9f730dae4a87975e22bf05c239f6b57c7c9b4e3e8155a128",
+          "size": 401497
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
