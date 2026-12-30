@@ -119,6 +119,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.3",
+      "tag": "v0.1.3",
+      "published": "2026-12-30",
+      "notes": "Update when no Notion node is sending: an update from Notion 0.1.2 that comes between two requests still sends the message again. Corrected: when the server was stopped, or a deploy or a plugin update changed the node, between two requests of one message, create page and append blocks with more than 100 blocks could make the page or send the first blocks a second time. Now nothing is sent again: the message goes to the error output, which says how much was sent. Needs Node API 0.7 or newer, as Notion nodes 0.1.2 did. Check before you update: connect the error output of these nodes, so that you see a message that was cut later. Run: the plugin's 129 tests (none failed); on Modcron 26.12.0 with 512 MB of memory for Java, against a stand-in for Notion, with a stop, a deploy and a plugin update between two requests, and the update from Notion 0.1.2 at a wait between two requests (the message was sent again); not run: Notion itself.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "notion",
+        "notion-in"
+      ],
+      "serviceTypes": [
+        "notion-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-notion/releases/download/v0.1.3/modcron-nodes-notion-0.1.3.jar",
+          "sha256": "cec0c1c70b89f5582c4a19a1794dede61400707f41118a4d4bf814b04dc11b67",
+          "size": 173280
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
