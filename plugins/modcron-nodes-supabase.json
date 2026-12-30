@@ -187,6 +187,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.1.5",
+      "tag": "v0.1.5",
+      "published": "2026-12-30",
+      "notes": "Answers over 60 MB are now refused in words; before, a very large answer could end a server with 512 MB of memory for Java. A select first asks for fewer rows per request. After a change or a function call, the error says it may or may not have been carried out. Downloads have their own limit. Check before you update: an answer over 60 MB that your server could read before is now refused. Needs Node API 0.7 or newer, as Supabase nodes 0.1.4 did. Run: the plugin's 86 tests, none failed; on Modcron 0.3.284 with 512 MB of memory for Java, 60 MB delivered and 95 MB refused, against a stand-in Supabase. Not run: a real Supabase.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "supabase",
+        "supabase-storage"
+      ],
+      "serviceTypes": [
+        "supabase-project"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-supabase/releases/download/v0.1.5/modcron-nodes-supabase-0.1.5.jar",
+          "sha256": "e611f73336057755d8f90aadcb55ec2be155d035fe84d060e19a19620fcf6f9c",
+          "size": 155500
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
