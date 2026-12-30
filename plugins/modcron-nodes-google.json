@@ -405,6 +405,48 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.1",
+      "tag": "v0.6.1",
+      "published": "2026-12-30",
+      "notes": "Gmail In, Google Calendar In and Google Drive In go on by themselves after you sign a service in again; in Google 0.6.0 they ended their polling after 5 polls and needed a reset. They still stop after 5 sign-ins that Google itself refuses: then sign the service in again and reset the node. If you update from Google 0.5.5 or older, first look for Google triggers that are Hard failed: if Gmail In is Hard failed because Google refused every call, first set First run to \"existing\" and Existing mail limit higher than the number of mails missed (it is 50 if not changed), and deploy; otherwise missed mail is not sent. Older mail can be sent again. Needs Node API 0.7 or newer, as Google 0.6.0 did. Run: the Google plugin's 309 tests (none failed); the released file on Modcron 26.12.0 with a stand-in Google; updated from Google 0.6.0 and 0.5.5 on Modcron 0.3.294 and 26.12.0; not run: real Google.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "google-calendar",
+        "google-calendar-in",
+        "google-contacts",
+        "google-drive",
+        "google-drive-in",
+        "gmail",
+        "gmail-in",
+        "google-api-request",
+        "google-sheets",
+        "google-tasks"
+      ],
+      "serviceTypes": [
+        "google-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.6.1/modcron-nodes-google-0.6.1.jar",
+          "sha256": "6952fc31317672963369a21189b0dc6cf4036d0b0474df9cc56b4966b83f7498",
+          "size": 201471
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
