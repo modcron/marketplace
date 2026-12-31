@@ -323,6 +323,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.4.2",
+      "tag": "modcron-nodes-email/v0.4.2",
+      "published": "2026-12-31",
+      "notes": "When the mail server refuses the sign-in, Mail In now tries 5 times over about 8 minutes and then goes on by itself as soon as the account is corrected, with no reset. Needs Node API 0.13 or newer, as Email 0.4.1 did. Run: the plugin's 164 tests and 3 checks of the built jar (none failed), and a Modcron 26.12.0 server with a test mail server, beside Email 0.4.1 and 0.3.4; not run: a real mail server or a real proxy.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "email-in",
+        "email-send"
+      ],
+      "serviceTypes": [
+        "email-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-email/v0.4.2/modcron-nodes-email-0.4.2.jar",
+          "sha256": "d59968aa5de2a601483a0c2a2ebeb34b5d488f77923f61e9d536fbbc4e9590ad",
+          "size": 1062530
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
