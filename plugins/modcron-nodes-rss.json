@@ -51,6 +51,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "published": "2026-12-31",
+      "notes": "Feed In keeps trying, with its alarm on, when the feed cannot be read; before, it could end its polling after five failures. Only a refused sign-in (401), with Check every at 1 or 2 minutes, still ends it, after 5 tries; correct the Feed sign-in service and it goes on by itself. Needs Node API 0.7 or newer, as RSS nodes 0.1.0 did. Run: the plugin's 72 tests and 4 checks of the built jar (none failed) with Node API 0.25.0; refused and corrected sign-ins on Modcron 26.12.0 against a stand-in; not run: a real feed site.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "feed-in",
+        "feed-read"
+      ],
+      "serviceTypes": [
+        "feed-sign-in"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-rss/releases/download/v0.2.0/modcron-nodes-rss-0.2.0.jar",
+          "sha256": "4ae7f781cbbf5e888c405a5398fc8077d3466d29c3d8b64b2c5f0e3b16f7d93d",
+          "size": 867682
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
