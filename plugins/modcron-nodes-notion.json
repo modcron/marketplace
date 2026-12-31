@@ -153,6 +153,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "published": "2026-12-31",
+      "notes": "Notion In no longer ends its polling over an outage, a refused request or a missing token: it keeps trying, raises its alarm and goes on by itself when that is put right. Only a refused sign-in can end the polling, and a corrected token is used without a reset. Answers over 60 MB are now refused in words; Notion 0.1.2 delivered one of 61 MB on an idle server, on Modcron 0.3.284 with 512 MB of memory for Java. If you update from Notion 0.1.2 or earlier, update when no Notion node is creating a page or appending blocks. Needs Node API 0.7 or newer, as Notion nodes 0.1.3 did. Run: the plugin's 139 tests (none failed), with Node API 0.24.0; on Modcron 26.12.0 with 512 MB of memory for Java, against a stand-in for Notion, a refused, a corrected and a removed token, the update from Notion 0.1.3, and answers of just under 60 MB (delivered) and 61 MB (refused); not run: Notion itself.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "notion",
+        "notion-in"
+      ],
+      "serviceTypes": [
+        "notion-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-notion/releases/download/v0.2.0/modcron-nodes-notion-0.2.0.jar",
+          "sha256": "2ffd7aee606b861b7f24a09593137cd11fc3da4197a0267e07e189c87fe9d0e3",
+          "size": 202214
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
