@@ -139,6 +139,45 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "published": "2026-12-31",
+      "notes": "HubSpot In no longer ends its polling over an outage, a refused request or a missing token: it keeps trying, raises its alarm and goes on by itself when that is put right. Only a refused sign-in can end the polling, and a corrected token is used without a reset. Answers over 60 MB are now refused in words; HubSpot 0.1.2 delivered one of 61 MB on an idle server, on Modcron 0.3.284 with 512 MB of memory for Java. Needs Node API 0.7 or newer, as HubSpot nodes 0.1.2 did. Run: the plugin's 138 tests (none failed), with Node API 0.24.0; on Modcron 26.12.0 with 512 MB of memory for Java, against a stand-in for HubSpot, a refused, a corrected and a removed token, the update from HubSpot 0.1.2, and answers of just under 60 MB (delivered) and 61 MB (refused); not run: HubSpot itself.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "hubspot-associate",
+        "hubspot-create",
+        "hubspot-delete",
+        "hubspot-get",
+        "hubspot-in",
+        "hubspot-search",
+        "hubspot-update"
+      ],
+      "serviceTypes": [
+        "hubspot-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-hubspot/releases/download/v0.2.0/modcron-nodes-hubspot-0.2.0.jar",
+          "sha256": "5ad1b3e3182f29e41df7cc264fbef8b3546d4c0f781fb26f1b04bab82d98d493",
+          "size": 227545
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
