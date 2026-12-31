@@ -196,6 +196,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.3",
+      "tag": "v0.3.3",
+      "published": "2026-12-31",
+      "notes": "Update when no MCP Call node is calling a tool: an update from MCP 0.3.2 that comes while the node waits to close its session still calls the tool again. Corrected: with MCP servers that open a session, MCP Call could call a tool a second time when the server was stopped, or a deploy or a plugin update changed the node, while it waited to close the session after the call. Now the session is closed in one try, without a wait; if that fails, the result still leaves the node. Needs Node API 0.10 or newer, as MCP 0.3.2 did. Check before you update: nothing needs to be changed. Run: the plugin's 146 tests and 1 check of the built jar (none failed); on Modcron 26.12.0 with 512 MB of memory for Java, against a stand-in for an MCP server that opens sessions, MCP Call with a stop, a deploy and a plugin update after the call, and the update from MCP 0.3.2 in the wait (the tool was called again); not run: a real MCP server of another maker.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "mcp-call",
+        "mcp-error",
+        "mcp-tool"
+      ],
+      "serviceTypes": [
+        "mcp-endpoint",
+        "mcp-server"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-mcp/releases/download/v0.3.3/modcron-nodes-mcp-0.3.3.jar",
+          "sha256": "f00b729d26fff97565a2e38376f6ab5d54a19607fbb8a295c7ba2321ea7a4184",
+          "size": 182794
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
