@@ -205,6 +205,43 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.2",
+      "tag": "v0.3.2",
+      "published": "2026-12-31",
+      "notes": "Needs Node API 0.10 or newer, as FTP nodes 0.3.0 did. FTP In no longer gives up on a refused sign-in after 5 looks: it tries 5 times over about 22 minutes when it looks every 60 seconds, and at every look when it looks every 150 seconds or less often. A password that is corrected or set in the service is used at the next look or message, with no reset, also after FTP In has stopped trying; it then goes on from its saved place. If the service has no password and the server refuses the sign-in, the alarm or the error says so. The update starts FTP In again, so one that had stopped tries again with no reset. If the password was right all along, reset the node. There is no release 0.3.1. Run: the plugin's 208 tests and 5 checks of the built jar (none failed); with the release jar on Modcron 26.12.0 and a stand-in FTP server, looking every 5 seconds: a wrong and a missing password, put right after 3 and after 11 minutes (FTP In went on within 3 seconds each time, each file sent once), and updates from FTP nodes 0.3.0 and 0.2.2 with the password missing; tried as an update in place on the images of Modcron 26.12.0 and edge 0.3.294, by upload and from a catalogue, with a restart (FTP In, FTP Get, FTP List and FTP Delete/Rename kept running, the service and its password were kept: 8 of 8 checks passed by upload, 10 of 10 from the catalogue, each time); an update from an unreleased version and a missing password on a Raspberry Pi 5; not run: a real FTP server, or an update from FTP nodes 0.2.1 or earlier.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "ftp-delete-rename",
+        "ftp-get",
+        "ftp-in",
+        "ftp-list",
+        "ftp-put"
+      ],
+      "serviceTypes": [
+        "ftp-server"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ftp/releases/download/v0.3.2/modcron-nodes-ftp-0.3.2.jar",
+          "sha256": "9435de3cda0e15bdcea73825b4876b7eb645350915657787fcf360069efde70b",
+          "size": 1150860
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
