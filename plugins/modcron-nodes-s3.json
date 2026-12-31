@@ -187,6 +187,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.1",
+      "tag": "v0.3.1",
+      "published": "2026-12-31",
+      "notes": "Corrected: a web page answered in the storage service's place (a proxy's maintenance page) could be passed on as the object; an answer without an ETag is now an error, and S3 In with Download compares the ETag with the list's. A web page that has an ETag of its own still passes get and head, with a warning in the node log when it does not look like S3's. Check before you update: a service that sends no ETag is now refused. Needs Node API 0.10 or newer, as S3 nodes 0.3.0 did. Run: the plugin's 150 tests and 3 checks of the built jar (none failed) on the code of this release, with Node API 0.25.0; not run: Amazon S3 or any other real provider.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "s3",
+        "s3-in"
+      ],
+      "serviceTypes": [
+        "s3-storage"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-s3/releases/download/v0.3.1/modcron-nodes-s3-0.3.1.jar",
+          "sha256": "f8801aaa031d13fa5573ceb117b730763e2900d11ed764115fb7dc2863dec0f4",
+          "size": 232889
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
