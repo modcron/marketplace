@@ -153,6 +153,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.3.0",
+      "tag": "v0.3.0",
+      "published": "2026-12-31",
+      "notes": "S3 In keeps trying, with its alarm on, when S3 cannot be reached, throttles or needs something changed; before, it could end its polling after five failures. Only a refused key answered with 401 (Amazon S3 itself answers 403), with a check interval under 150 seconds, still ends it, after 5 tries; correct the secret key and it goes on by itself (a corrected access key ID needs a deploy). A web page in place of an answer is now an error; before, it could be taken for success. Corrected: an upload in parts cut by a stop, a deploy or a plugin update while it waited to try a part again left its parts at the service. Check before you update: a put or a delete answered with anything but an empty body is now an error. Needs Node API 0.10 or newer, as S3 nodes 0.2.0 did. Run: the plugin's 136 tests and 3 checks of the built jar (none failed) with Node API 0.25.0; refused and corrected keys on Modcron 26.12.0 against a stand-in and a real MinIO; not run: Amazon S3 or any other real provider.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "s3",
+        "s3-in"
+      ],
+      "serviceTypes": [
+        "s3-storage"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-s3/releases/download/v0.3.0/modcron-nodes-s3-0.3.0.jar",
+          "sha256": "461c7e83d44f6e9e809d1a2b3f46ac0566c106ce44d938a1f7401407d8cff65d",
+          "size": 231920
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
