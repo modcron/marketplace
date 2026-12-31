@@ -187,6 +187,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.4.0",
+      "tag": "modcron-nodes-telegram/v0.4.0",
+      "published": "2026-12-31",
+      "notes": "Update when no Telegram node is sending a long text: an update from Telegram 0.3.1 that comes in a wait between two parts still sends the first parts again. Corrected: a stop, a deploy or a plugin update in such a wait could send the first parts twice; now the message goes to the error output. Telegram In keeps trying, with its alarm on, when Telegram cannot be reached or cannot serve now; before, it could end its polling after five failures. Only a refused bot token (401) still ends it, after 5 tries; correct the token and it goes on by itself. If you use Split long text, connect the error output of these nodes. Check before you update: a getUpdates answer is counted at more working memory. Needs Node API 0.10 or newer, as Telegram nodes 0.3.1 did. Run: the plugin's 91 tests (none failed) with Node API 0.25.0; on Modcron 26.12.0 against a stand-in; not run: Telegram itself.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.10",
+          "min": "0.10",
+          "testedUpTo": "0.10",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "telegram",
+        "telegram-in"
+      ],
+      "serviceTypes": [
+        "telegram-bot"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-messaging/releases/download/modcron-nodes-telegram/v0.4.0/modcron-nodes-telegram-0.4.0.jar",
+          "sha256": "8586053b2575f79709a81806a3710aa8e503ce47674b0cb2105d03b35d5567cc",
+          "size": 185870
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
