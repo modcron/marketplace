@@ -1,7 +1,7 @@
 {
   "id": "modcron-nodes-bridge",
   "name": "Bridge (beta)",
-  "description": "Joins a Modcron server to another Modcron server, or to an app that uses Modcron Bridge for Java, by one paired, encrypted, reliable connection: Bridge pairing (a service), Bridge In, Bridge Out, Bridge Call and Bridge Status. Every message is delivered once, in order per name, and waits across restarts and offline times. Beta: tried on two real servers and on a stand-in engine; not yet tried: attachments, Bridge Status, Unpair, a pairing with an app, a busy Bridge In, wss://, long runs. Known in 0.1.0: Unpair can be run with an Operate key, and on a strictly locked-down server; fixed in 0.1.1. Needs Node API 0.11.",
+  "description": "Joins a Modcron server to another Modcron server, or to an app that uses Modcron Bridge for Java, by one paired, encrypted connection: Bridge pairing (a service), Bridge In, Bridge Out, Bridge Call and Bridge Status. Messages keep their order per name and wait across restarts and offline times. Beta. The newest release needs Node API 0.17 or newer; what each release was run on, and what was not run, is in its own notes.",
   "family": "bridge",
   "maintainer": {
     "github": "modcron",
