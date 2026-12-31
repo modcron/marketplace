@@ -631,6 +631,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.7.6",
+      "tag": "v0.7.6",
+      "published": "2026-12-31",
+      "notes": "Needs Node API 0.17 or newer, as Bridge plugin 0.7.5 did; the same pairings keep working. When the server has no memory to send a message on to the other end, Bridge Status now says \"the server has no memory to send now\" instead of saying that the connection is closed. The connection is still ended and opened again, as before. A server that connects shows these words on a Modcron version with Node API 0.25; a server that listens shows them only from a later Modcron version, and until then says that the connection closed. Built on Modcron Bridge for Java 0.3.2 and Node API 0.17.0. Run: the plugin's whole test suite on the released code with its own Node API (225 run, none failed, 2 skipped), with Node API 0.21.0 and 0.24.0 (225 run, none failed, 8 skipped each) and with Node API 0.25.0 (225 run, none failed, 6 skipped); installed over Bridge plugin 0.7.4 on a running server, by file and from a catalogue copy, and restarted, on the images of Modcron 26.12.0 and 0.3.294, with no pairing made there; on one machine, a Modcron server and the app over loopback, the server programs of Modcron 26.12.0, of Modcron 0.3.294 and of a test version made before Modcron 26.12.3100, started without an image, with the app on Modcron Bridge for Java 0.3.2: 1,000 messages each way and 20 calls, none lost and none twice, with Bridge plugin 0.7.6 installed by file, and a pairing made on the Bridge plugin that came with the server (0.7.4, on that test version 0.7.5) kept across the update from the catalogue copy and a restart; two Modcron servers on one machine over ws, with the server programs of each of those three versions, updated one at a time, each side first once: the pairing was kept through the updates and restarts, a message and a call went each way at each step, a message sent while the first server was stopped for its update arrived once, and a third server pasting the used code was refused; and on a Raspberry Pi 5 with the image of Modcron 26.12.0: two servers paired on Bridge plugin 0.7.4, updated to Bridge plugin 0.7.6 by upload one after the other and restarted, their pairing kept, with a message, a call and Bridge Status up at each step; and on Modcron 26.12.3101, over the Bridge plugin 0.7.5 that comes with it: installed by file and from a catalogue copy on its image, and restarted, with no pairing made there; and on one machine, its server programs started without an image, the app on Modcron Bridge for Java 0.3.2 over loopback: 1,000 messages each way and 20 calls, none lost and none twice, with Bridge plugin 0.7.6 installed by file, and a pairing made on 0.7.5 kept across the update from the catalogue copy and a restart. Not run: two Modcron servers with each other, or a Raspberry Pi, on Modcron 26.12.3101; the Bridge between two real machines; the new words on a running server (only the tests show them, against stand-ins); wss between two servers; an app on Modcron Bridge for Java 0.3.3; an expired pairing code.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.17",
+          "min": "0.17",
+          "testedUpTo": "0.17",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "bridge-call",
+        "bridge-in",
+        "bridge-out",
+        "bridge-status"
+      ],
+      "serviceTypes": [
+        "bridge-pairing"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-bridge/releases/download/v0.7.6/modcron-nodes-bridge-0.7.6.jar",
+          "sha256": "328f9da0dd1b8c0c47c0f41a92e126d3034f75433c57924517eff16b61b8540e",
+          "size": 292575
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
