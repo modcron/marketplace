@@ -2836,6 +2836,91 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.20.0",
+      "tag": "v0.20.0",
+      "published": "2026-12-31",
+      "notes": "Needs Node API 0.24 or newer, as standard nodes 0.19.2 did; use Modcron 0.3.265 or newer. Check when you update: (1) in HTTP Request headers and HTTP In answer headers, a {{value}} inside quotes that come directly after an equals sign, as in filename=\"{{payload.name}}\", is now escaped: if you escaped it yourself there, remove that; keep your own escaping everywhere else in a header. (2) A CSV number too large to be read as a number, such as 1e400, stays text: Filter, comparing it as a number, and List's sum send the message to their error output. (3) MQTT In at QoS 1 and 2: a message larger than the server's connections memory can give one connection is now acknowledged and dropped, with an alarm, and the messages behind it arrive; before, it held them all up, and with Keep messages while away the broker kept it. (4) WebSocket In (listen mode) closes with code 1009, not 1013, when a message can never fit this server. (5) Alarms and log lines say \"the flow has no room\" where they said backed up or busy. (6) JS Function on Intel Macs: the plugin no longer carries GraalVM's native helper library there; we did not try an Intel Mac. MQTT In and MQTT Out: when the broker refuses the sign-in, both try 5 times, over about 6 minutes, then stop trying, and an alarm says what to do; after you correct the password in the service, they go on by themselves. A refused client id or subscription no longer makes MQTT In fail. MQTT In at QoS 2 with Keep messages while away: a message no longer arrives twice after a refused sign-in and a corrected password, and after a changed client id the messages still on disk go to the flow. JSON numbers too large for a 64-bit float become the text of their digits, not \"Infinity\". Transform: very large texts in its JSON parse wait for room or are refused, where the server could end before. JS Function: GraalVM JavaScript 25.0.5.1. If you update from standard nodes before 0.19.0, do it at a quiet time: the update stops the old standard nodes, and QoS 2 messages that MQTT In holds at that moment can be lost one last time. Run: 3,067 tests of the standard nodes (none failed, 6 skipped); on servers with 512 MB of memory for Java, among others: an update by upload from standard nodes 0.19.2 on the server of Modcron 26.12.0 with a broker that asks for a password, and a restart: MQTT In signed in again by itself, and six messages of up to 5 MB arrived once each, at QoS 1 and at QoS 2; refused sign-ins and corrected passwords. Not run on a server, among others: the memory changes, the reconnecting of WebSocket In, the escaped header values, a broker that speaks only MQTT 3.1. More in the release notes. Contains three modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.24",
+          "min": "0.24",
+          "testedUpTo": "0.24",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "attachments",
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.20.0/modcron-nodes-standard-0.20.0.jar",
+          "sha256": "241384cfbedf72e1fa5394f04985946e2c47a182a706d21f21dc38c38f70d9d8",
+          "size": 40196887
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
