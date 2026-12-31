@@ -3006,6 +3006,91 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.21.1",
+      "tag": "v0.21.1",
+      "published": "2026-12-31",
+      "notes": "Needs Modcron 26.12.3113 or newer. JS Function: a script stopped while it waits for the server (for example for a store) no longer holds up the time limits of other scripts and the memory check; before, endless loops beside it could hold every shared thread for up to 10 minutes. Check when you update: a script stopped while it waits for the server, and still waiting 5 seconds later, gets a warning in the node log and one more sentence at the end of its error, saying how much later it ended. Run: the standard nodes' tests on the code of this release (3,142 tests, 0 failed); on released Modcron 26.12.0 with a test version of the standard nodes with this change: four endless loops beside a stopped script that waits in a store's write, 4 of 4 stopped while it waits, none with the version before. Not run: this release on a real server of Modcron 26.12.3113. More in the release notes. Contains three modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.27",
+          "min": "0.27",
+          "testedUpTo": "0.27",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "attachments",
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.21.1/modcron-nodes-standard-0.21.1.jar",
+          "sha256": "dd17796e488e5359cd4e5cf3d958c125b9e3bed3059e91ccbb112fb154e4ab9a",
+          "size": 40207481
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
