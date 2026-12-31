@@ -502,6 +502,53 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.7.2",
+      "tag": "v0.7.2",
+      "published": "2026-12-31",
+      "notes": "Update when no Microsoft Mail node is adding files: an update from Microsoft 0.6.4 that comes in a wait between two files still adds the first files again. Needs Node API 0.13 or newer, as Microsoft 0.6.4 did. Mail, Files, Calendar, Contacts and To Do triggers no longer end their polling after five failures: they keep trying with their alarm on. Only a refused sign-in ends the polling, no sooner than before, and a new sign-in starts it again. Microsoft Files now refuses some names and destination folders from a message that it passed on before. Corrected: when the server was stopped, or a deploy or a plugin update changed the node, in a wait between two files, Microsoft Mail (add-attachment) could add the first files to the draft a second time. Now nothing is added again: the message goes to the error output, which says how many files were added. Check before you update: a trigger that showed as Hard failed for a missing folder or a lasting error now stays Enabled with an alarm, so watch the alarms. Connect the error output of these nodes, so that you see a message that was cut later. The plugin's 369 tests: none failed, with Node API 0.24. Run on a Modcron 26.12.0 server with a stand-in for Microsoft: the update from 0.6.4, a restart, refused and new sign-ins, and add-attachment stopped half way. Not run: a real Microsoft account.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "ms-calendar",
+        "ms-calendar-in",
+        "ms-contacts",
+        "ms-contacts-in",
+        "ms-excel",
+        "ms-files",
+        "ms-files-in",
+        "ms-graph",
+        "ms-mail",
+        "ms-mail-in",
+        "ms-planner",
+        "ms-teams",
+        "ms-todo",
+        "ms-todo-in",
+        "ms-users"
+      ],
+      "serviceTypes": [
+        "microsoft-365"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-microsoft/releases/download/v0.7.2/modcron-nodes-microsoft-0.7.2.jar",
+          "sha256": "209dd0c8ab27bb02e6b096e8a619c22feda215c31588f35e4868c40743a2e767",
+          "size": 243910
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
