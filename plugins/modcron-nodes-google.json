@@ -447,6 +447,48 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.2",
+      "tag": "v0.6.2",
+      "published": "2026-12-31",
+      "notes": "If you update from Google 0.5.5 or older, first look for Google triggers that are Hard failed: if Gmail In is Hard failed because Google refused every call, first set First run to \"existing\" and Existing mail limit higher than the number of mails missed (it is 50 if not changed), and deploy; otherwise missed mail is not sent. Older mail can be sent again. Gmail In, Google Calendar In and Google Drive In go on by themselves after a new sign-in, also when Google had refused the sign-in 5 times; in Google 0.6.1 they needed a reset too. The 5 tries are now spread over about 22 minutes with an interval of 60 seconds, at least as long as Google 0.5.5 went on trying; at 150 seconds or more they do not end their polling. Needs Node API 0.7 or newer, as Google 0.6.1 did. Run: the Google plugin's 325 tests (none failed); the released file on Modcron 26.12.0 with a stand-in Google, and on a Raspberry Pi 5; updated from Google 0.6.1 and 0.5.5 on Modcron 26.12.0; not run: real Google.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "google-calendar",
+        "google-calendar-in",
+        "google-contacts",
+        "google-drive",
+        "google-drive-in",
+        "gmail",
+        "gmail-in",
+        "google-api-request",
+        "google-sheets",
+        "google-tasks"
+      ],
+      "serviceTypes": [
+        "google-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-google/releases/download/v0.6.2/modcron-nodes-google-0.6.2.jar",
+          "sha256": "b208c46f4d33235285556f343c14ddc6e099eba2211520738b8b7cea3ada0f0e",
+          "size": 204354
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
