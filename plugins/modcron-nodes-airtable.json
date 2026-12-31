@@ -187,6 +187,40 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "published": "2026-12-31",
+      "notes": "Airtable In no longer ends its polling over an outage, a refused request or a missing token: it keeps trying, raises its alarm and goes on by itself when that is put right. Only a refused sign-in can end the polling, and a corrected token is used without a reset. Answers over 60 MB are now refused in words; Airtable 0.1.3 delivered one of 75 MB on an idle server, on Modcron 0.3.284 with 512 MB of memory for Java. If you update from Airtable 0.1.3 or earlier, update when no Airtable node is creating records. Needs Node API 0.7 or newer, as Airtable nodes 0.1.4 did. Run: the plugin's 130 tests (none failed), with Node API 0.24.0; on Modcron 26.12.0 with 512 MB of memory for Java, against a stand-in for Airtable, a refused, a corrected and a removed token, the update from Airtable 0.1.4, and answers of just under 60 MB (delivered) and 61 MB (refused); not run: Airtable itself.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "airtable",
+        "airtable-in"
+      ],
+      "serviceTypes": [
+        "airtable-account"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-airtable/releases/download/v0.2.0/modcron-nodes-airtable-0.2.0.jar",
+          "sha256": "18deb6e4c8eb392b60f6256295adf7ee2cddbf569988783ad77efb396914a8e9",
+          "size": 187310
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
