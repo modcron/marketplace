@@ -168,6 +168,43 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.2.1",
+      "tag": "v0.2.1",
+      "published": "2026-12-31",
+      "notes": "UniFi In now makes its 5 tries of a refused API key over a longer time and, when the UniFi console service is changed, goes on by itself; at a Poll interval of 150 seconds or more it does not end its polling. Built for Node API 0.7.0. Run: the plugin's 118 tests and 1 check of the built jar, none failed; on Modcron 26.12.0 with 512 MB of memory for Java, against a stand-in console, a wrong, a corrected and a second wrong key at a Poll interval of 10 and of 150 seconds; an update from 0.2.0, then a server restart, with the API key kept. Not run: a real UniFi console.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.7",
+          "min": "0.7",
+          "testedUpTo": "0.7",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "unifi-call",
+        "unifi-client",
+        "unifi-device",
+        "unifi-in",
+        "unifi-list"
+      ],
+      "serviceTypes": [
+        "unifi-console"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-unifi/releases/download/v0.2.1/modcron-nodes-unifi-0.2.1.jar",
+          "sha256": "52161904d33780a6f0b7ccbd561114bac2e82918c4126191e948ede7071acccf",
+          "size": 215552
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
