@@ -2921,6 +2921,91 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.21.0",
+      "tag": "v0.21.0",
+      "published": "2026-12-31",
+      "notes": "Needs Modcron 26.12.3113 or newer. JS Function scripts can write entries to the flow's logs, listed in a new Logs field. Also has four changes made after 0.20.0; check these when you update: MQTT In at QoS 2 now hands confirmed messages to the flow when \"Keep messages while away\" is turned off, and its alarm and error lines say \"can never fit\" instead of \"can never be taken\". Run: the standard nodes' tests on the release commit (3,135 tests, 0 failed), and writing to a log from JS Function on a real server, with an earlier version of this release's code. Not run on a real server, among others: a log of the server and a full disk. More in the release notes. Contains three modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.27",
+          "min": "0.27",
+          "testedUpTo": "0.27",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "attachments",
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.21.0/modcron-nodes-standard-0.21.0.jar",
+          "sha256": "46bfd6287fc0908806139441e8f05170ff4ba0a8f0982b75634c4944d4738619",
+          "size": 40204931
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
