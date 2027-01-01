@@ -491,6 +491,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.7",
+      "tag": "v0.6.7",
+      "published": "2027-01-01",
+      "notes": "Only words have changed: the texts about the generated key of a service of the whole server now say that a level for the whole server is needed. What the nodes do is unchanged. Needs Node API 0.13 or newer.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.6.7/modcron-nodes-ssh-0.6.7.jar",
+          "sha256": "1ba38e5870c319d5a7fda49aedd4b0d46fd6c16ae03dc0f9d0d6e32c2c3fa91e",
+          "size": 2632527
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
