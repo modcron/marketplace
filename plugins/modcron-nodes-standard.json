@@ -3176,6 +3176,91 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.20.2",
+      "tag": "v0.20.2",
+      "published": "2027-01-01",
+      "notes": "Needs Node API 0.24 or newer, as standard nodes 0.20.0 did; use Modcron 0.3.265 or newer. Check when you update: (1) MQTT In at QoS 2: if you turn \"Keep messages while away\" off to get rid of old messages, those that MQTT In had confirmed to the broker and the flow had not taken go to the flow now; before, they were deleted. One the flow took before may arrive twice. (2) MQTT In: the alarm and the error lines in the node log about a message that is too large for this server say \"can never fit\" instead of \"can never be taken\": change a program that looks for the old words. (3) JS Function: a script stopped while it waits for the server, and still waiting 5 seconds later, gets a warning in the node log and one more sentence at the end of its error, saying how much later it ended. Fixed: JS Function: a script stopped while it waits for the server (for example for a store) no longer holds up the time limits of other scripts and the memory check; before, endless loops beside it could hold every shared thread for up to 10 minutes. HTTP Request: after a call to a server that ends its connections without saying so, such as an older device, fails with \"header parser received no bytes\", every later call to that server gets a new connection. The call that failed is not sent again: check at the server whether it was carried out. JS Function, also: a script that starts while the memory watch has asked for a full garbage collection does not wait for it. Run: 3,103 tests of the standard nodes (none failed, 2 skipped); on released Modcron 26.12.0 with only this jar: four endless loops beside a stopped script that waits in a store's write, 4 of 4 stopped while it waits, none with the version before; on servers with 512 MB of memory for Java, among others: the setting turned off with 13 messages waiting on disk, all 20 arrived once, 3 of 3 runs; numbered calls to a stand-in for such a device, at most one failed in each of 5 runs, none sent twice; the update from standard nodes 0.20.0 on Modcron 26.12.0 and 26.12.3101. Not run on a server: the change in the memory watch's wait. Not run: a real device of this kind. More in the release notes. Contains three modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.24",
+          "min": "0.24",
+          "testedUpTo": "0.24",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "attachments",
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.20.2/modcron-nodes-standard-0.20.2.jar",
+          "sha256": "7d27ad487b73c09ae06a355a5739a729bcb8de9e5b21fa320d672cb5cc346161",
+          "size": 40201818
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
