@@ -455,6 +455,42 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.6.6",
+      "tag": "v0.6.6",
+      "published": "2027-01-01",
+      "notes": "Needs Node API 0.13 or newer, as SSH nodes 0.6.5 did. SFTP In and SSH In with a password allowed: a changed password now counts from the next sign-in; in 0.6.5, the old one kept signing in and the new one was refused until the node was reset. While the password's secret is missing, empty or cannot be read, every password sign-in is refused. Connections that are already open stay open (reset the node to close them). Sign-in with a public key is unchanged. Run: the plugin's whole test suite on the code of this release (268 tests and 1 check of the jar, none failed); on Modcron 26.12.0 with a jar built from this code, ssh and sftp from OpenSSH into SSH In and SFTP In, with the secret changed, emptied, removed and set again with no deploy and no reset. Not tried: any SSH or SFTP server or client other than OpenSSH; a password secret that cannot be read, on a real server (in the tests only).",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.13",
+          "min": "0.13",
+          "testedUpTo": "0.13",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "sftp",
+        "sftp-in",
+        "ssh-command",
+        "ssh-in"
+      ],
+      "serviceTypes": [
+        "ssh"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes-ssh/releases/download/v0.6.6/modcron-nodes-ssh-0.6.6.jar",
+          "sha256": "20dbbf8ccdc876c29ee606b04e55b2b91206e8f075a2c0cab1d3a087259a5df3",
+          "size": 2632469
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
