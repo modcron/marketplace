@@ -3091,6 +3091,91 @@
         }
       ],
       "withdrawn": null
+    },
+    {
+      "version": "0.21.2",
+      "tag": "v0.21.2",
+      "published": "2027-01-01",
+      "notes": "Needs Modcron 26.12.3113 or newer. JS Function: the script time limit leaves out the time a server makes the script wait for its turn to compute; on other servers nothing changes. Run: the standard nodes' tests on the code of this release (3,161 tests, 0 failed); on released Modcron 26.12.0 with a test version of the standard nodes with this change: scripts ended exactly as with the standard nodes of Modcron 26.12.0. Not run: this release on a real server of Modcron 26.12.3113. More in the release notes. Contains three modified GraalJS classes (UPL-1.0) and seven modified Eclipse Paho files (EPL-2.0 / EDL-1.0), see NOTICE.",
+      "compat": {
+        "nodeApi": {
+          "builtFor": "0.27",
+          "min": "0.27",
+          "testedUpTo": "0.27",
+          "max": null
+        },
+        "modcron": {
+          "testedWith": []
+        },
+        "platforms": "any"
+      },
+      "nodeTypes": [
+        "attachments",
+        "batch",
+        "change",
+        "combine-lists",
+        "compare-lists",
+        "compress",
+        "csv",
+        "date-time",
+        "delay",
+        "dns",
+        "encrypt",
+        "execute-script",
+        "file",
+        "file-read",
+        "file-watch",
+        "file-write",
+        "filter",
+        "hash",
+        "html-extract",
+        "http-in",
+        "http-request",
+        "http-stream-in",
+        "join",
+        "js-function",
+        "list",
+        "mqtt-in",
+        "mqtt-out",
+        "ping",
+        "regex",
+        "router",
+        "schedule",
+        "sign",
+        "split",
+        "stream-buffer",
+        "stream",
+        "tcp-in",
+        "tcp-out",
+        "tcp-request",
+        "tcp-response",
+        "template",
+        "transform",
+        "udp-in",
+        "udp-out",
+        "watchdog",
+        "websocket-in",
+        "websocket-out",
+        "xml",
+        "yaml",
+        "zip"
+      ],
+      "serviceTypes": [
+        "age-key-pair",
+        "mqtt-broker",
+        "script-secret",
+        "secret-key",
+        "signing-key"
+      ],
+      "downloads": [
+        {
+          "platform": "any",
+          "url": "https://github.com/modcron/modcron-nodes/releases/download/v0.21.2/modcron-nodes-standard-0.21.2.jar",
+          "sha256": "8b5538f75c09d42692873e22b1cdedca0565123180358b6da77d9efda9a362de",
+          "size": 40212160
+        }
+      ],
+      "withdrawn": null
     }
   ]
 }
